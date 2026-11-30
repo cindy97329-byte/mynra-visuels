@@ -18,7 +18,7 @@ ACCROCHES
 TEXTE SLIDE PAR SLIDE (7 SLIDES ; SEULE LA SLIDE 1 DIFFÈRE ENTRE RÉSEAUX)
 -------------------------------------------------------------------------
 1. Instagram : « Plus de 5 ans de conseil financier » / « Voici les 3 lignes de ton relevé qu'on regarde en premier. » — TikTok : « Tu lis ton relevé en diagonale ? Commence par ces 3 lignes. » — Encadré : « Ton relevé · dans cet ordre · 10 min » : 1 Les frais · 2 Les prélèvements flous · 3 Le virement d'épargne.
-2. « 10 minutes, une fois par mois. » — « ~~Pas de tableau.~~ Juste ton appli bancaire. »
+2. « 10 minutes, une fois par mois. » — « Pas de tableau. Juste ton appli bancaire. » (sans barre)
 3. Ligne 1 — « Les frais de ta banque. » — « Tenue de compte, carte, commissions. Ce sont souvent les plus faciles à réduire. » — Relevé (exemple fictif), ligne « Cotisation carte » surlignée — Annotation : « Cherche les lignes « frais », « cotisation », « commission ». »
 4. Ligne 2 — « Les prélèvements que tu ne reconnais pas tout de suite. » — « Un nom flou, c'est souvent un abonnement oublié. » — ligne « Nom peu clair · réf. 0412 » surlignée — Annotation : « Un nom qui ne te dit rien ? Cherche-le avant de le laisser passer. »
 5. Ligne 3 — « Ton virement d'épargne. » — « Est-il automatique ? Part-il juste après la paie ? » — ligne « Virement vers épargne » surlignée — Annotation : « S'il n'apparaît pas en début de mois, c'est la ligne à programmer. »
@@ -82,3 +82,9 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 30/11/2026 (Agent 01, 8 h 49). Écarts : (1) accroche Instagram « 5 ans de conseil financier » → « Plus de 5 ans de conseil financier » (formulation exacte du positionnement). (2) Slide 2 sur fond crème (au lieu de blanc implicite) pour rythmer un carrousel majoritairement blanc. (3) Ajout d'une annotation pratique par ligne (où chercher) et des compléments des 3 verbes (« un geste commercial sur les frais », etc.) pour une vraie valeur actionnable. (4) Légende : « Pas de tableau, juste ton appli bancaire » ajouté (objection « tableau »).
+
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+---------------------------------------------------------------------------
+- Slide 2 : « Pas de tableau. » n'est plus barré (la barre inversait le sens).
+- Slide 1 Instagram : apostrophe typographique « qu’on ».
+- Slide 6 : chiffres 1, 2, 3 agrandis et passés en crème avec un filet doré (contraste).

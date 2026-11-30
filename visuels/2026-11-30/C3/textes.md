@@ -20,7 +20,7 @@ TEXTE SLIDE PAR SLIDE (6 SLIDES ; SEULE LA SLIDE 1 DIFFÈRE ENTRE RÉSEAUX)
 1. Budget Express — Instagram : « Commencé demain, terminé le 14 décembre. Ton budget réglé avant les fêtes. » — TikTok : « Tu n'as pas le temps en décembre ? 30 minutes par jour, 14 jours. » — Bandeau : « 14 jours · 30 min max / jour · 1 email chaque matin ».
 2. Comment ça marche — « Budget Express » — « 14 jours · 14 actions concrètes · 30 minutes maximum par jour » — « Un email chaque matin te dit quoi faire. »
 3. Ton mois de décembre — « Commencé demain, terminé le 14. » — calendrier du 1er au 14 décembre — « Au programme, entre autres : abonnements, frais bancaires, contrats, épargne automatique. »
-4. « ~~Pas un cours.~~ ~~Pas de tableau.~~ ~~Pas de privation.~~ » — « Tu agis directement dans ton appli bancaire et tes contrats. »
+4. Rubrique « Ce que ce n’est pas » : « ~~Un cours.~~ ~~Un tableau.~~ ~~La privation.~~ » — « Tu agis directement dans ton appli bancaire et tes contrats. »
 5. Le prix — « 45 € » — « Paiement unique » — « Une seule optimisation pertinente peut parfois couvrir le prix du programme, selon ta situation. »
 6. Budget Express — « 14 jours, 45 €. » — « ↑ Lien dans la bio » — « Ta première action arrive demain matin. »
 
@@ -85,3 +85,9 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 30/11/2026 (Agent 01, 8 h 49). Écarts : (1) Slide 3 : les exemples d'actions ne sont pas placés dans des cases datées (le contenu jour par jour du programme n'est pas documenté : éviter d'inventer un ordre) ; ils figurent sous le calendrier, « entre autres ». (2) Slide 2 sur fond beige (non précisé dans le brief). (3) Titres TikTok rédigés par l'Agent 02.
+
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+---------------------------------------------------------------------------
+- Slide 4 : triple négation supprimée, mots barrés « Un cours. Un tableau. La privation. ».
+- Slide 1 : surtitre « BUDGET EXPRESS » passé en crème, souligné d'un filet doré (contraste).
+- Validité : rappel conservé, publication uniquement le 30/11 aux horaires prévus.

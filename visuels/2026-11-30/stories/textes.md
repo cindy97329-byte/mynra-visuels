@@ -8,7 +8,7 @@ MYNRA — 30/11/2026 — Stories Instagram (4)
 ORDRE, TEXTE EXACT ET HORAIRES
 ------------------------------
 1. **12 h 30** — `2026-11-30_story01` (crème, « Sondage ») : « Dernier jour de novembre » / « Décembre commence demain. » / « Tu as prévu un budget pour les fêtes ? » / « Réponds « oui » ou « pas encore » en message. »
-2. **12 h 45** — `2026-11-30_story02` (blanc, « Quiz ») : « Nouveau · Le numéro de décembre » / « Les 5 dépenses qu'on oublie. » / 1 Les repas et apéros en plus · 2 Les trajets des fêtes · 3 Les petits cadeaux imprévus · 4 Les abonnements qui se renouvellent en janvier · 5 Les soldes de janvier / « Laquelle oublies-tu le plus ? » / « La liste complète est dans la dernière publication. »
+2. **12 h 45** — `2026-11-30_story02` (blanc, « Quiz ») : « Nouveau · Le numéro de décembre » / « Les 5 dépenses qu'on oublie. » / 1 Les repas et apéros en plus · 2 Les trajets des fêtes · 3 Les petits cadeaux imprévus · 4 Les abonnements qui se renouvellent en janvier · 5 Les soldes de janvier / « Laquelle oublies-tu le plus ? » / « Le détail de chaque dépense est dans la publication du jour. »
 3. **18 h 25** — `2026-11-30_story03` (beige, « Défi du soir ») : « 10 min ce soir » / « Ouvre ton relevé et regarde la ligne 1 : » / « les frais de ta banque. » / « Fait ? Dis-le en message : « fait ». »
 4. **20 h 50** — `2026-11-30_story04` (taupe, « Le programme ») : « Budget Express » / « Du 1er au 14 décembre. » / calendrier 1 → 14 / « 14 jours, 45 €. » / « Ta première action arrive demain matin. » / « Lien dans la bio ».
 
@@ -33,3 +33,8 @@ FICHE SON (STORIES)
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Idée de stories du 30/11/2026 (Agent 01). Écarts : (1) story 2 ne reprend pas une capture de C1 : liste des 5 dépenses redessinée (le partage natif de la publication reste possible par Cindy) ; (2) story 3 sur fond beige au lieu de blanc (variété des fonds) ; (3) story 1 : « Dernier jour de novembre » ; (4) interactions doublées d'une réponse en message pour fonctionner sans autocollant.
+
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+---------------------------------------------------------------------------
+- Story 4 : surtitre « BUDGET EXPRESS » et « 45 € » passés en crème (45 € souligné d'un filet doré).
+- Story 2 : « Le détail de chaque dépense est dans la publication du jour. »

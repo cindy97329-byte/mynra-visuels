@@ -86,7 +86,7 @@ BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 30/11/2026 (Agent 01, 8 h 49). Écarts : (1) Slide 3 : les exemples d'actions ne sont pas placés dans des cases datées (le contenu jour par jour du programme n'est pas documenté : éviter d'inventer un ordre) ; ils figurent sous le calendrier, « entre autres ». (2) Slide 2 sur fond beige (non précisé dans le brief). (3) Titres TikTok rédigés par l'Agent 02.
 
-CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 20
 ---------------------------------------------------------------------------
 - Slide 4 : triple négation supprimée, mots barrés « Un cours. Un tableau. La privation. ».
 - Slide 1 : surtitre « BUDGET EXPRESS » passé en crème, souligné d'un filet doré (contraste).

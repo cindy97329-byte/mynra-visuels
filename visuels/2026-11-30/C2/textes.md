@@ -83,7 +83,7 @@ BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 30/11/2026 (Agent 01, 8 h 49). Écarts : (1) accroche Instagram « 5 ans de conseil financier » → « Plus de 5 ans de conseil financier » (formulation exacte du positionnement). (2) Slide 2 sur fond crème (au lieu de blanc implicite) pour rythmer un carrousel majoritairement blanc. (3) Ajout d'une annotation pratique par ligne (où chercher) et des compléments des 3 verbes (« un geste commercial sur les frais », etc.) pour une vraie valeur actionnable. (4) Légende : « Pas de tableau, juste ton appli bancaire » ajouté (objection « tableau »).
 
-CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 20
 ---------------------------------------------------------------------------
 - Slide 2 : « Pas de tableau. » n'est plus barré (la barre inversait le sens).
 - Slide 1 Instagram : apostrophe typographique « qu’on ».

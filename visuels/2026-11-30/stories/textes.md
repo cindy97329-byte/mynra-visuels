@@ -34,7 +34,7 @@ BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Idée de stories du 30/11/2026 (Agent 01). Écarts : (1) story 2 ne reprend pas une capture de C1 : liste des 5 dépenses redessinée (le partage natif de la publication reste possible par Cindy) ; (2) story 3 sur fond beige au lieu de blanc (variété des fonds) ; (3) story 1 : « Dernier jour de novembre » ; (4) interactions doublées d'une réponse en message pour fonctionner sans autocollant.
 
-CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 25
+CORRECTIONS DE RELECTURE (Agent 01, 30/11/2026 10 h 19) APPLIQUÉES À 10 h 20
 ---------------------------------------------------------------------------
 - Story 4 : surtitre « BUDGET EXPRESS » et « 45 € » passés en crème (45 € souligné d'un filet doré).
 - Story 2 : « Le détail de chaque dépense est dans la publication du jour. »

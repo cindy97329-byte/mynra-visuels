@@ -18,11 +18,11 @@ ACCROCHES
 TEXTE SLIDE PAR SLIDE
 ---------------------
 1. Instagram : « L'info est gratuite. Ce qui manque, c'est l'ordre. » — « Astuces argent : pourquoi on ne les applique presque jamais. » / TikTok : « Tu enregistres des astuces argent sans jamais les appliquer ? » — « Lis la suite avant d'en enregistrer une autre. »
-2. « Tes enregistrements · illustration » (grille) — « Ce n'est pas un manque d'information. C'est qu'on ne sait jamais par laquelle commencer. »
+2. « Tes enregistrements · illustration » (grille) — « Ce n'est pas un manque d'information. C'est qu'on ne sait jamais par où commencer. »
 3. « Chaque matin, un email te dit quoi faire. Une seule action. » — téléphone : « Boîte de réception » ; « Budget Express · ce matin · Ton action du jour · Aujourd'hui : 1 action, 30 minutes maximum. » — en petit : « Aperçu illustratif de l'email quotidien. »
 4. « 14 jours » — Abonnements · Frais bancaires · Contrats · Épargne automatique — « Dans le bon ordre, sur tes propres comptes. »
 5. « Ce que ce n'est pas » — barrés : « Un cours. » « Un tableau. » « La privation. » — « 30 minutes maximum par jour. »
-6. « Budget Express » — « 14 jours 45 € » — « Lien dans la bio. » — « Ta première action arrive demain matin. »
+6. « Budget Express » — « 14 jours · 45 € » — « Lien dans la bio. » — « Ta première action arrive demain matin. »
 
 LÉGENDE INSTAGRAM EXACTE
 ------------------------
@@ -80,3 +80,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 01/12/2026 (Agent 01, 8 h 50). Écarts : (1) slide 1 TikTok : sous-titre « Lis la suite avant d'en enregistrer une autre. » ajouté (donne une raison de lire la slide 2) ; slide 1 Instagram : sous-titre « Astuces argent : pourquoi on ne les applique presque jamais. » (mot-clé) ; (2) slide 2 : grille « enregistrements » ajoutée (illustration, aucun chiffre) ; (3) slide 3 : heure de l'email remplacée par « ce matin » (aucune heure d'envoi inventée) + mention « Aperçu illustratif » ; (4) slide 4 : « Pendant 14 jours » mis en scène par un grand « 14 jours » au lieu d'une phrase.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 01/12/2026 10 h 00) APPLIQUÉES À 10 h 05
+-----------------------------------------------------------------------------------------
+- Verdict VALIDÉ. Recommandations appliquées : slide 2 « par où commencer » ; slide 6 « 14 jours · 45 € ».

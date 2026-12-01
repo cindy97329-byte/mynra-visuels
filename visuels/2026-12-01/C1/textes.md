@@ -83,3 +83,8 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 1 du 01/12/2026 (Agent 01, 8 h 50). Écarts : (1) légende : « 10 minutes ce soir, et tu profites des fêtes sans mauvaise surprise » → « 10 minutes ce soir, pour profiter des fêtes… » (pas de résultat affirmé) ; (2) Reel : 3 s couverture, 2,6 s par visuel, 3,6 s fin (19,6 s) au lieu d'environ 2 s, pour laisser lire chaque ligne ; (3) slide 1 : étiquette cadeau dessinée ajoutée (le brief demandait « beaucoup d'espace » : elle occupe le bas de la couverture, sans texte supplémentaire important) ; (4) slide 2 : ticket « exemple » ajouté pour rendre visible l'absence de total ; (5) étapes déjà faites cochées mais non barrées (une barre se lit comme « à ne pas faire », remarque de relecture du 30/11).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 01/12/2026 10 h 00) APPLIQUÉES À 10 h 05
+-----------------------------------------------------------------------------------------
+- Verdict VALIDÉ. Recommandation appliquée : slide 7, « Réponds OUI ou PAS ENCORE en commentaire. » agrandi et passé en blanc (contraste) ; Reel remonté avec la slide corrigée.
+- Information prise en compte : le fichier source mynra_liste_doree.wav n'est pas programmé (seul le MP4 l'est).

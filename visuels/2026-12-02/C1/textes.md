@@ -29,7 +29,7 @@ LÉGENDE INSTAGRAM EXACTE (REEL)
 -------------------------------
 Prime de fin d'année : la règle des 3 parts.
 
-Une prime de fin d'année, une prime de Noël ou un 13ᵉ mois qui arrive sans plan peut vite se fondre dans les dépenses de décembre. Avant qu'il arrive, décide de trois parts : une part plaisir choisie à l'avance, une part épargne programmée le jour même du versement, et une part pour les dépenses de janvier.
+Une prime de fin d'année, une prime de Noël ou un 13ᵉ mois qui arrive sans plan peut vite se fondre dans les dépenses de décembre. Avant que cet argent arrive, décide de trois parts : une part plaisir choisie à l'avance, une part épargne programmée le jour même du versement, et une part pour les dépenses de janvier.
 
 Les proportions dépendent de ta situation ; ce qui compte, c'est de décider avant. 10 minutes dans ton appli bancaire suffisent pour programmer le virement.
 
@@ -83,3 +83,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 1 du 02/12/2026 (Agent 01, 8 h 48). Écarts : (1) « Décide où il va avant qu'il arrive » → « Décide où va cet argent avant qu'il arrive » et slide 2 « il arrive » → « cet argent arrive » (« il » était ambigu après « une prime ») ; (2) légende : « finit souvent fondu » → « peut vite se fondre » (pas de généralisation affirmée) et ajout de « prime de Noël » (mot-clé du brief) ; (3) Reel : 3 s couverture, 2,6 à 3 s par visuel, 3,5 s fin (20,3 s) au lieu d'environ 2 s, pour laisser lire les slides 5 et 6 ; (4) la barre 3 parts apparaît aussi en petit sur la couverture (repère visuel du concept dès 0 s).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 02/12/2026 09 h 56) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Légende Instagram : « Avant qu'il arrive, décide de trois parts » → « Avant que cet argent arrive, décide de trois parts » (« il » ambigu). Slides, Reel, titre et légende TikTok inchangés.

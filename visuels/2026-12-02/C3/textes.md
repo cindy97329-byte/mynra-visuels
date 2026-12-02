@@ -87,3 +87,8 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 02/12/2026 (Agent 01, 8 h 48). Écarts : (1) slide 4 : le titre « La page du programme. » est séparé du détail (même texte) pour la lisibilité ; (2) mention « Écrans simplifiés, à titre d'illustration » ajoutée sur les slides 2 à 5 (les écrans ne sont pas des captures réelles) ; (3) écran 1 : bio réelle du 02/12 transmise par Cindy, sans émojis ni lien exact (URL non connue) ; (4) écran 2 : les autres boutons du Linktree sont neutres, sans texte (contenu exact non connu) ; (5) écran 4 : objet d'email « Budget Express · Jour 1 » générique (objet réel non connu) ; (6) légende TikTok raccourcie par rapport à la légende Instagram.
+
+RELECTURE (relecteur indépendant, 02/12/2026 09 h 56)
+-----------------------------------------------------
+- Instagram (Reel) : conforme.
+- TikTok : CORRECTIONS — action avant validation : Cindy confirme que la bio TikTok porte un lien cliquable vers le Linktree (et le texte de bio montré en slide 2). Visuels non modifiés : la slide 2 montre la bio Instagram transmise par Cindy et porte « Écrans simplifiés, à titre d'illustration ». Si le lien TikTok manque, le C3 n'est programmé que sur Instagram (option proposée à Cindy dans la demande de validation).

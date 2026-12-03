@@ -7,17 +7,17 @@ MYNRA — 03/12/2026 — STORIES INSTAGRAM
 
 STORY 1 — 12 h 30 (après le Reel C1) — `2026-12-03_story01.png`
 --------------------------------------------------------------
-- Texte exact : « Question du jour » — « Tu as déjà lu ton relevé annuel de frais bancaires ? » — « Réponds au sondage ↓ »
-- Interaction : sondage « Oui / C'est quoi ? » — **à ajouter par Cindy dans l'application** (Buffer ne crée pas d'autocollant sondage). Sans sondage, l'image reste lisible ; la ligne « Réponds au sondage ↓ » suppose l'autocollant : si la story part en automatique sans sondage, elle invite à répondre sans support.
+- Texte exact : « Question du jour » — « Tu as déjà lu ton relevé annuel de frais bancaires ? » — « Réponds-nous en message. »
+- Interaction : sondage « Oui / C'est quoi ? » — **à ajouter par Cindy dans l'application** (Buffer ne crée pas d'autocollant sondage). Si la story part en automatique sans sondage, elle reste juste : elle invite à répondre en message privé (réponse à la story).
 
 STORY 2 — 20 h 50 (après le Reel C3) — `2026-12-03_story02.png`
 --------------------------------------------------------------
-- Texte exact : « Budget Express » — « Rien à noter. Une action par jour. » — carte « Budget Express · 14 jours · 45 € » — « Le lien est juste ici ↓ »
-- Interaction : autocollant lien vers Budget Express (même lien que le bouton Budget Express du Linktree) — **à ajouter par Cindy dans l'application** (Buffer ne crée pas d'autocollant lien).
+- Texte exact : « Budget Express » — « Rien à noter. Une action par jour. » — carte « Budget Express · 14 jours · 45 € » — « Lien dans la bio, bouton Budget Express. »
+- Interaction : autocollant lien vers Budget Express (même lien que le bouton Budget Express du Linktree) — **à ajouter par Cindy dans l'application** (Buffer ne crée pas d'autocollant lien). Sans autocollant, la story reste juste : elle renvoie au lien en bio.
 
 APPEL À L'ACTION
 ----------------
-Story 1 : répondre au sondage. Story 2 : autocollant lien vers Budget Express. Un seul par story.
+Story 1 : répondre (message, ou sondage si Cindy l'ajoute). Story 2 : lien en bio, bouton Budget Express (ou autocollant lien si Cindy l'ajoute). Un seul par story.
 
 FICHE SON
 ---------
@@ -28,4 +28,9 @@ AUCUN HASHTAG. Aucun prénom, aucune photo, aucun monogramme.
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
-Séquence de stories du 03/12 (Agent 01, 8 h 49). Écarts : ajout de « Question du jour » et « Réponds au sondage ↓ » (story 1) et de « Le lien est juste ici ↓ » (story 2) pour guider vers l'autocollant.
+Séquence de stories du 03/12 (Agent 01, 8 h 49). Écarts : ajout de « Question du jour » et « Réponds-nous en message. » (story 1) et de « Lien dans la bio, bouton Budget Express. » (story 2).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 03/12/2026 09 h 54) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Story 1 : « Réponds au sondage ↓ » → « Réponds-nous en message. » (juste même sans autocollant ajouté).
+- Story 2 : « Le lien est juste ici ↓ » → « Lien dans la bio, bouton Budget Express. » (juste même sans autocollant lien).

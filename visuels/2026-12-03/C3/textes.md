@@ -62,7 +62,7 @@ Aucune statistique. Offre exacte : 45 €, 14 jours, un email par jour à partir
 FICHE SON
 ---------
 **Instagram (Reel)**
-- Titre : « MYNRA — Sans tableau » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : piano électrique rythmé, nappe claire, basse ronde, kick léger et charleston, 108 BPM, Sol maj7 – Mi m7 – Do maj9 – Ré sus4, 22,0 s, -16 LUFS, fondu final).
+- Titre : « MYNRA — Sans tableau » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : piano électrique rythmé, nappe claire, basse ronde, kick léger et charleston, 108 BPM, Sol maj7 – Mi m7 – Do maj9 – Ré sus4, 22,0 s, -16 LUFS, fondu final ; piste audio du MP4 : AAC 44,1 kHz, 192 kb/s).
 - Plateforme : intégrée au fichier MP4. Référence : `visuels/2026-12-03/C3/2026-12-03_C3_ig_reel.mp4` et `mynra_sans_tableau.wav`.
 - Raison : ambiance « commercial, confiant et léger, sans agressivité » du brief.
 - Statut : pertinent (œuvre originale ; aucun titre tiers vérifié dans la veille sonore du 03/12).
@@ -83,3 +83,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 03/12/2026 (Agent 01, 8 h 49). Écarts : (1) slide 3 : « Chez MYNRA, on part d'une idée simple » en surtitre, la vision en citation ; (2) slide 4 : « Rien à noter, rien à installer. » placé sous le titre, l'email en conclusion ; (3) slide 6 : ajout d'une mini-boîte de réception générique illustrant « l'email reste dans ta boîte » ; (4) slide 7 : « Le programme » en surtitre de la carte offre ; (5) légende TikTok resserrée.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 03/12/2026 09 h 54) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Piste audio du MP4 réencodée de 96 kHz en 44,1 kHz (AAC 192 kb/s), image copiée sans réencodage : conforme à la limite « AAC, 48 kHz maximum » des Reels (API Instagram utilisée par Buffer). Composition, durée et visuels inchangés.

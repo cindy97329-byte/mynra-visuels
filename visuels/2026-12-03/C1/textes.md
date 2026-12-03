@@ -62,7 +62,7 @@ Aucune statistique. Information factuelle (non statistique) : envoi annuel en ja
 FICHE SON
 ---------
 **Instagram (Reel) et TikTok (vidéo) — même fichier**
-- Titre : « MYNRA — La loupe » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : piano électrique en arpèges, nappe douce, basse ronde, kick léger et charleston discret, 100 BPM, Ré m9 – Si♭ maj7 – Fa maj7 – Do 6, 21,2 s, normalisée à -16 LUFS, fondu final).
+- Titre : « MYNRA — La loupe » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : piano électrique en arpèges, nappe douce, basse ronde, kick léger et charleston discret, 100 BPM, Ré m9 – Si♭ maj7 – Fa maj7 – Do 6, 21,2 s, normalisée à -16 LUFS, fondu final ; piste audio du MP4 : AAC 44,1 kHz, 192 kb/s).
 - Plateforme : intégrée au fichier MP4 (aucune bibliothèque utilisée). Référence : `visuels/2026-12-03/C1/2026-12-03_C1_ig_reel.mp4` et `mynra_loupe.wav`.
 - Raison : ambiance « éducatif, sobre et rythmé, tempo moyen » demandée par le brief ; tempo compatible avec 2,8 à 3,4 s par visuel.
 - Statut : pertinent (œuvre originale ; ni tendance ni en progression : la veille sonore du 03/12 ne vérifie aucun titre tiers autorisé pour l'usage commercial).
@@ -77,3 +77,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 1 du 03/12/2026 (Agent 01, 8 h 49). Écarts : (1) slide 7 : ajout d'une ligne d'appui « Les 4 lignes à regarder, prêtes pour janvier. » (sans second appel à l'action) ; (2) slide 3 : la phrase est répartie en 3 niveaux typographiques avec une boîte de réception générique ; (3) légende TikTok : version resserrée de la légende du brief (même contenu, sans la phrase « il arrive au milieu des emails ») ; (4) Reel : 21,2 s (3 s couverture, 2,8 à 3,4 s par visuel) pour laisser lire la slide 5, plus longue.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 03/12/2026 09 h 54) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Piste audio du MP4 réencodée de 96 kHz en 44,1 kHz (AAC 192 kb/s), image copiée sans réencodage : conforme à la limite « AAC, 48 kHz maximum » des Reels (API Instagram utilisée par Buffer). Composition, durée et visuels inchangés.

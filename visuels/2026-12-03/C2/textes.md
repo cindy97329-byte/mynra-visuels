@@ -62,7 +62,7 @@ Aucune statistique. Aucune marque de banque, aucun montant.
 FICHE SON
 ---------
 **Instagram (Reel)**
-- Titre : « MYNRA — Prévenue » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : nappe douce, piano électrique en arpèges espacés, basse ronde, sans batterie, 72 BPM, Mi♭ maj9 – Do m7 – La♭ maj7 – Si♭ sus4, 20,8 s, -16 LUFS, fondu final).
+- Titre : « MYNRA — Prévenue » · Artiste : MYNRA (composition originale générée par code par l'Agent 02 le 03/12/2026 : nappe douce, piano électrique en arpèges espacés, basse ronde, sans batterie, 72 BPM, Mi♭ maj9 – Do m7 – La♭ maj7 – Si♭ sus4, 20,8 s, -16 LUFS, fondu final ; piste audio du MP4 : AAC 44,1 kHz, 192 kb/s).
 - Plateforme : intégrée au fichier MP4. Référence : `visuels/2026-12-03/C2/2026-12-03_C2_ig_reel.mp4` et `mynra_prevenue.wav`.
 - Raison : ambiance « éducatif, posé et rassurant, tempo lent » du brief ; soutient l'idée de soulagement (« être prévenue »).
 - Statut : pertinent (œuvre originale ; aucun titre tiers vérifié dans la veille sonore du 03/12).
@@ -83,3 +83,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 03/12/2026 (Agent 01, 8 h 49). Écarts : (1) slide 2 : « 3 alertes, 5 minutes, dans ton appli bancaire » mis en bandeau chiffré « 3 alertes · 5 minutes · 1 appli : la tienne » (même sens : rien à installer) ; (2) slide 6 : la parenthèse « (regarde ta grille tarifaire) » devient une ligne à part « Regarde ta grille tarifaire. » ; (3) slide 7 : ligne d'appui « 3 alertes, 5 minutes, une seule fois. » ; (4) légende TikTok resserrée.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 03/12/2026 09 h 54) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Piste audio du MP4 réencodée de 96 kHz en 44,1 kHz (AAC 192 kb/s), image copiée sans réencodage : conforme à la limite « AAC, 48 kHz maximum » des Reels (API Instagram utilisée par Buffer). Composition, durée et visuels inchangés.

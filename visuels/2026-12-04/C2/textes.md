@@ -21,7 +21,7 @@ TEXTE SLIDE PAR SLIDE (IDENTIQUE REEL INSTAGRAM ET CARROUSEL TIKTOK)
 2. Rubrique « La méthode MYNRA » — « Chez MYNRA, on ne compte pas sur la volonté : on change le réglage. » — « 3 réglages, 5 minutes. »
 3. Rubrique « Réglage 1 » — « 1. Supprime ta carte enregistrée sur les 2 ou 3 sites où tu achètes le plus. » — « Devoir la saisir te laisse le temps de réfléchir. »
 4. Rubrique « Réglages 2 et 3 » — « 2. Désactive l'achat en un clic et les achats intégrés dans tes applis. » — « 3. Coupe les notifications de promotions des applis de shopping. » — interrupteurs désactivés : « Carte enregistrée », « Achat en un clic · achats intégrés », « Notifications de promotions ».
-5. « Tu achètes toujours tes cadeaux. » — « Juste plus par réflexe. » — « Enregistre-le avant tes achats de Noël. »
+5. « Tu achètes toujours tes cadeaux. » — « Mais tu ne les achètes plus par réflexe. » — « Enregistre-le avant tes achats de Noël. »
 
 LÉGENDE INSTAGRAM EXACTE (REEL)
 -------------------------------
@@ -31,7 +31,7 @@ Si acheter en ligne te prend une seconde, ce n'est pas un manque de volonté : t
 
 Supprime ta carte enregistrée sur les 2 ou 3 sites où tu achètes le plus. Désactive l'achat en un clic et les achats intégrés dans tes applis. Coupe les notifications de promotions des applis de shopping. 5 minutes, une fois.
 
-Tu achètes toujours tes cadeaux, juste plus par réflexe. Enregistre-le avant tes achats de Noël.
+Tu achètes toujours tes cadeaux, mais tu ne les achètes plus par réflexe. Enregistre-le avant tes achats de Noël.
 
 TIKTOK — TITRE EXACT
 --------------------
@@ -39,7 +39,7 @@ Tu achètes en ligne en une seconde ?
 
 TIKTOK — LÉGENDE EXACTE (CARROUSEL)
 -----------------------------------
-3 réglages qui freinent les achats impulsifs avant Noël. Ce n'est pas un manque de volonté : chez MYNRA, on change le réglage. Supprime ta carte enregistrée sur les sites où tu achètes le plus, désactive l'achat en un clic et coupe les notifications de promotions. 5 minutes, une fois. Tu achètes toujours tes cadeaux, juste plus par réflexe. Enregistre-le avant tes achats de Noël.
+3 réglages qui freinent les achats impulsifs avant Noël. Ce n'est pas un manque de volonté : chez MYNRA, on change le réglage. Supprime ta carte enregistrée sur les sites où tu achètes le plus, désactive l'achat en un clic et coupe les notifications de promotions. 5 minutes, une fois. Tu achètes toujours tes cadeaux, mais tu ne les achètes plus par réflexe. Enregistre-le avant tes achats de Noël.
 
 APPEL À L'ACTION (UNIQUE)
 -------------------------
@@ -81,3 +81,9 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 04/12/2026 (Agent 01, 8 h 50). Écarts : (1) rubriques de bandeau ajoutées (« Les fuites invisibles », « La méthode MYNRA », « Réglage 1 », « Réglages 2 et 3 ») pour le rendu magazine ; (2) slide 1 : libellé « ACHAT AUTOMATIQUE » à côté de l'interrupteur ; (3) slide 4 : les interrupteurs sont tous montrés désactivés et les deux lignes concernées par la slide sont cerclées de doré (au lieu d'une seule ligne active) ; (4) légende TikTok resserrée sans changement de sens.
+(5) slide 5 et légendes : « Juste plus par réflexe. » remplacé par « Mais tu ne les achètes plus par réflexe. » (correction de relecture).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 04/12/2026 09 h 48) APPLIQUÉES
+-------------------------------------------------------------------------------
+- Slide 5 : « Juste plus par réflexe. » → « Mais tu ne les achètes plus par réflexe. » (négation sans « ne » ambiguë) ; PNG, JPEG et Reel régénérés (musique inchangée, AAC 44,1 kHz).
+- Légendes Instagram et TikTok : « juste plus par réflexe » → « mais tu ne les achètes plus par réflexe ».

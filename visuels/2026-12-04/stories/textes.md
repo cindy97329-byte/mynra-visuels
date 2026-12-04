@@ -2,7 +2,7 @@ MYNRA — 04/12/2026 — STORIES INSTAGRAM (2)
 ==========================================
 
 - **Objectif** : faire réagir les 34 abonnés (story 1) puis présenter Budget Express après le Reel C3 (story 2). Une seule story de conversion.
-- **Direction artistique** : story 1 = note beige (prolonge le C1 : texte noir sans empattements, case cochée dorée) ; story 2 = carte offre noire à double filet doré (prolonge le C3). Logotype MYNRA espacé et pagination « 1 / 2 », « 2 / 2 » en haut.
+- **Direction artistique** : story 1 = note beige (prolonge le C1 : texte noir sans empattements, case cochée dorée) ; story 2 = carte offre noire à double filet doré (prolonge le C3). Logotype MYNRA espacé et pagination « 1 / 2 », « 2 / 2 » en haut, sous la zone de l'en-tête Instagram (vers 300 px).
 - **Hypothèse testée** : 2 stories au lieu de 3 ; une question fermée simple (oui / pas encore) suscite au moins une réponse.
 - Chaque story reste exacte SANS autocollant (cas d'une programmation Buffer) : aucune mention d'un sondage ou d'un lien « ici ».
 
@@ -33,3 +33,7 @@ Story 1 : vendredi 04/12/2026, 12 h 30 · Story 2 : vendredi 04/12/2026, 20 h 50
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Séquence de stories du 04/12 (Agent 01). Écarts : (1) story 1 : le sticker quiz/sondage n'est pas créable par Buffer → ligne « Réponds-nous en message : oui ou pas encore. » pour que la story reste juste sans autocollant (règle appliquée après la relecture du 03/12) ; (2) story 2 : « Lien dans la bio, bouton Budget Express. » au lieu d'un autocollant lien, et « 14 jours · 45 € » sur une ligne distincte.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 04/12/2026 09 h 48)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative appliquée : logotype et pagination descendus de 200 à 300 px du haut pour sortir de la zone de l'en-tête Instagram (PNG et JPEG régénérés). Textes inchangés.

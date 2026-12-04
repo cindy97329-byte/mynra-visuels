@@ -86,3 +86,7 @@ HORAIRES PROPOSÉS
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 04/12/2026 (Agent 01, 8 h 50). Écarts : (1) slide 2 : ligne de calcul « 12,99 € × 12 = 155,88 € » ajoutée sous la mention « Exemple » (transparence) ; (2) slide 3 : source écrite « Source : sondage Ipsos pour Sharesub, janvier 2026. » ; (3) slide 6 : « Le programme » en surtitre et « 14 jours · 45 € » (séparateur) ; (4) rubriques de bandeau ajoutées ; (5) légende TikTok : « Fais le calcul sur un exemple » raccourci en « Exemple ».
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 04/12/2026 09 h 48)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative appliquée : slide 2, les filets dorés s'arrêtent désormais au-dessus du « 155,88 € » (PNG, JPEG et Reel régénérés, musique inchangée). Remarque « couverture de 11 mots » : accroche imposée par le brief, signalée à l'Agent 01, non modifiée.

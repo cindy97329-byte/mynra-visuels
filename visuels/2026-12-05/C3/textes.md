@@ -13,7 +13,7 @@ MYNRA — 05/12/2026 — C3 · CONVERSION · Série « Le prix sur un an » 3/3
 ACCROCHES
 ---------
 1. « Tu veux tout revoir… mais tu ne sais pas par où commencer ? » ← **retenue** (TikTok et écran du Reel)
-2. « La règle ×12 appliquée à tout ton budget, en 14 jours. » ← ouvre la légende Instagram
+2. « La méthode MYNRA appliquée à tout ton budget, en 14 jours. » ← ouvre la légende Instagram
 3. « Une seule action aujourd'hui. La suivante demain. »
 
 TEXTE SLIDE PAR SLIDE (IDENTIQUE REEL INSTAGRAM ET CARROUSEL TIKTOK)
@@ -27,7 +27,7 @@ TEXTE SLIDE PAR SLIDE (IDENTIQUE REEL INSTAGRAM ET CARROUSEL TIKTOK)
 
 LÉGENDE INSTAGRAM EXACTE (REEL)
 -------------------------------
-La règle ×12 appliquée à tout ton budget, en 14 jours.
+La méthode MYNRA appliquée à tout ton budget, en 14 jours.
 
 Quand tout semble à revoir en même temps (abonnements, frais bancaires, contrats, épargne), on finit souvent par ne rien commencer. Chez MYNRA, on fait une action à la fois, dans le bon ordre.
 
@@ -86,3 +86,7 @@ H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC L
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 05/12/2026 (Agent 01, 8 h 50). Écarts : (1) slide 2 : la liste « Abonnements, frais bancaires, contrats, épargne : » est montrée par les mots éparpillés au-dessus, le texte garde « Normal. Tout semble urgent en même temps. Alors on ne commence rien. » ; (2) slide 3 : surtitre « LA MÉTHODE MYNRA » + phrase « Une action à la fois, dans le bon ordre. » ; (3) slide 4 : « Budget Express, c'est 14 actions… » découpé en rubrique « BUDGET EXPRESS » + « 14 actions, une par jour. » + « 30 minutes maximum, sur tes propres comptes. » + postes en grille ; (4) slide 6 : surtitre « LE PROGRAMME », « 14 jours · 45 € » ; (5) légende TikTok resserrée et réordonnée (même sens, même CTA).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 05/12/2026 09 h 57)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative appliquée : ouverture de la légende Instagram « La règle ×12 appliquée à tout ton budget, en 14 jours. » → « La méthode MYNRA appliquée à tout ton budget, en 14 jours. » (ne pas laisser croire que le programme suit littéralement la règle ×12). Visuels inchangés.

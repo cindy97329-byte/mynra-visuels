@@ -12,7 +12,7 @@ ORDRE ET TEXTE EXACT
    « Série MYNRA « Le prix sur un an » : la partie 1/3 est en ligne. » — « Ton montant qui revient chaque semaine, tu l'as déjà calculé sur un an ? » — « Réponds-nous en message : oui ou pas encore. »
    Interaction prévue : réponse en message privé. Option (à ajouter par Cindy dans l'application, Buffer ne crée pas les autocollants) : autocollant sondage « Oui / Pas encore » et partage du Reel C1 dans la story.
 2. `2026-12-05_story02` (20 h 50, après le Reel C3) — fond noir, bandeau « SÉRIE MYNRA · 3/3 »
-   « Partie 3/3 : appliquer la règle à tout ton budget, une action par jour. » — « Budget Express » — « 14 jours · 45 € » — « Lien dans la bio, bouton Budget Express. »
+   « Partie 3/3 : appliquer la méthode à tout ton budget, une action par jour. » — « Budget Express » — « 14 jours · 45 € » — « Lien dans la bio, bouton Budget Express. »
    Interaction : aucune par défaut. Option (à ajouter par Cindy dans l'application) : autocollant lien vers la page Budget Express.
 
 PARCOURS
@@ -33,3 +33,7 @@ Story 1 : samedi 05/12/2026, 12 h 30 · Story 2 : samedi 05/12/2026, 20 h 50 (br
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Séquence de stories du 05/12 (Agent 01). Écarts : (1) story 1 : le sticker sondage n'est pas créable par Buffer → ligne « Réponds-nous en message : oui ou pas encore. » pour que la story reste juste sans autocollant (règle appliquée depuis la relecture du 03/12) ; l'aperçu de la publication est une option manuelle ; (2) story 2 : « Lien dans la bio, bouton Budget Express. » au lieu d'un autocollant lien ; « Budget Express : 14 jours, 45 € » mis en carte « Budget Express » + « 14 jours · 45 € ».
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 05/12/2026 09 h 57)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative (formulée pour le C3) appliquée aussi à la story 2 : « appliquer la règle à tout ton budget » → « appliquer la méthode à tout ton budget » (PNG + JPEG régénérés). Écart au brief signalé.

@@ -88,3 +88,7 @@ H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, image clé toutes les sec
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 1 du 05/12/2026 (Agent 01, 8 h 50). Écarts : (1) slide 4 : « LA RÈGLE MYNRA » en surtitre et points de suspension en fin (boucle ouverte) ; (2) slide 5 : « Partie 2/3 ce soir : … » mis en page en « PARTIE » + « 2/3 » en grand + « Ce soir : … » (même sens) ; (3) légende TikTok resserrée sans changement de sens ; (4) slide 2 : ligne d'opération « 2,99 × 2 × 52 = » au-dessus du résultat (prévue par la direction visuelle).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 05/12/2026 09 h 57)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Aucune modification.

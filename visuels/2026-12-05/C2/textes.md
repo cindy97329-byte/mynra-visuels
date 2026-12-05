@@ -83,8 +83,12 @@ HORAIRES PROPOSÉS
 
 CONTRÔLE TECHNIQUE DU MP4 (point d'attention : Reel C2 du 04/12 en erreur Buffer)
 -------------------------------------------------------------------------------
-H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, image clé toutes les secondes (GOP 30, ajouté par rapport au 04/12), moov en tête (faststart) ; AAC LC 44,1 kHz stéréo 192 kb/s ; 16,5 s ; 1,3 Mo. Le MP4 du 04/12 en erreur avait des caractéristiques conformes (H.264 High 4.0, AAC 44,1 kHz, 14 s) : la cause de l'« unknown error » n'est pas identifiable depuis les fichiers ; après programmation, le statut « scheduled » sera vérifié, et l'Agent 01 vérifie le « sent ».
+H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, image clé toutes les secondes (GOP 30, ajouté par rapport au 04/12), moov en tête (faststart) ; AAC LC 44,1 kHz stéréo 192 kb/s ; 16,5 s ; environ 1,3 Mo (régénéré après relecture, mêmes réglages). Le MP4 du 04/12 en erreur avait des caractéristiques conformes (H.264 High 4.0, AAC 44,1 kHz, 14 s) : la cause de l'« unknown error » n'est pas identifiable depuis les fichiers ; après programmation, le statut « scheduled » sera vérifié, et l'Agent 01 vérifie le « sent ».
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 05/12/2026 (Agent 01, 8 h 50). Écarts : (1) slide 2 : « C'est sur un an que tu vois… » mis en page « sur un an » en très grand puis « C'est là que tu vois ce que tu choisis vraiment. » (même sens) ; (2) slides 3 à 5 : rubrique « LA RÈGLE ×12 DE MYNRA » répétée, titre court + détail ; (3) couverture : « par an » en italique crème souligné d'un filet doré (au lieu d'italique doré : le doré sur fond taupe manquait de contraste sur téléphone) ; (4) slide 6 : la citation en exergue de la question n'est pas répétée (elle est déjà en slide 5) pour garder un seul CTA lisible ; « Partie 3/3 ce soir » mis en page « 3/3 » + « ce soir. » ; (5) légende TikTok resserrée.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 05/12/2026 09 h 57)
+---------------------------------------------------------------------
+- Verdict : CORRECTIONS (1 point visuel). Slide 4 : la queue du « 5 » de « ×52 » (chiffre elzévirien) chevauchait « s'il revient chaque semaine » → chiffres alignés (lining) pour « ×12 » et « ×52 » et libellés descendus de 40 px ; slide 4 réexportée (PNG + JPEG) et Reel C2 régénéré (H.264 High 4.0, GOP 30, faststart, AAC 44,1 kHz, 16,5 s, musique inchangée). Textes et légendes inchangés.

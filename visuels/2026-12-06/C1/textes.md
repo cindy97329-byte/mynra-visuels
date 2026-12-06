@@ -5,7 +5,7 @@ MYNRA — 06/12/2026 — C1 · ACQUISITION · Série « Le dimanche argent » 1/
 - **Étape de l'entonnoir** : portée → visites de profil → abonnés (TOFU).
 - **Pilier** : Les fuites invisibles · **Sous-segment** : 25-34 ans · **Objection** : aucune.
 - **Mécanisme pour amener sur le profil** : série numérotée (« 1/3 ») + boucle ouverte (« Partie 2/3 ce soir : le point du dimanche en 10 minutes »).
-- **Direction artistique** : noir et doré (contenu à fort impact), mise en page typographique « Chiffre plein cadre » (nouvelle ; aucun quadrillage, aucune écriture manuscrite, aucune illustration). Slide 1 noire : « 10 € » doré géant, accroche blanche à empattements (romain puis italique) ; slide 2 noire : « 300 € » doré géant, filet doré, mention « Exemple » en blanc ; slide 3 crème : deux phrases, « décider » souligné d'un filet doré ; slide 4 crème : liste typographique à tirets dorés (café, snack, appli, petit achat), « le point » souligné doré ; slide 5 beige : « 2/3 » doré géant, « CE SOIR », CTA dans un cadre noir fin. Bandeau de série, logotype et pagination sur chaque slide. **Couleur dominante de couverture : noir.** Fonds : 2 noirs, 2 crème, 1 beige.
+- **Direction artistique** : noir et doré (contenu à fort impact), mise en page typographique « Chiffre plein cadre » (nouvelle ; aucun quadrillage, aucune écriture manuscrite, aucune illustration). Slide 1 noire : « 10 € » doré géant, accroche blanche à empattements (romain puis italique) ; slide 2 noire : « 300 € » doré géant, filet doré, mention « Exemple » en blanc ; slide 3 crème : deux phrases, « décider » souligné d'un filet doré ; slide 4 crème : liste typographique à tirets dorés (café, snack, appli, petit achat), « le point » souligné doré ; slide 5 beige : « 2/3 » doré géant, « Partie 2/3 ce soir : le point du dimanche en 10 minutes. », CTA dans un cadre noir fin. Bandeau de série, logotype et pagination sur chaque slide. **Couleur dominante de couverture : noir.** Fonds : 2 noirs, 2 crème, 1 beige.
 - **Formats** : Instagram = **Reel 9:16 ultra-court de 7 s** (`2026-12-06_C1_ig_reel.mp4` : écran 1 = slide 1 dès 0 s, 3 s ; écran 2 = slide 2, le « 300 € » apparaît en fondu à 3,3 s, 2,5 s ; écran 3 = slide 5, 1,5 s ; pagination 01/03 à 03/03). TikTok = **carrousel photo 5 slides** 1080 × 1920 (`2026-12-06_C1_tt_slide01` à `05`, PNG + JPEG).
 - **Hypothèse testée** : « sur Instagram, un Reel de 7 s à couverture noire et chiffre doré obtient plus de portée que les Reels de 12-17 s à couverture claire » ; « la série numérotée, deuxième jour, maintient des vues TikTok supérieures aux contenus autonomes du 04/12 et produit des visites de profil mesurables ».
 - **Reproduit** : série numérotée et boucle ouverte (TikTok +25 % le 05/12), question chiffrée en couverture (record Instagram du 04/12). **Changé réellement** : carnet manuscrit abandonné (3,2 s) → typographie plein cadre ; couverture noire au lieu de crème ; Reel ramené à 7 s.
@@ -22,7 +22,7 @@ TEXTE SLIDE PAR SLIDE (CARROUSEL TIKTOK ; LE REEL REPREND LES SLIDES 1, 2 ET 5)
 2. « 300 € » — « Exemple : 10 € par jour pendant 30 jours. »
 3. « Pas pour tout couper. » — « Pour décider où ils vont. »
 4. « Un café, / un snack, / une appli, / un petit achat : » — « un par un, ça ne se voit pas. » — « Le dimanche, on fait le point. »
-5. « 2/3 » — « CE SOIR » — « Le point du dimanche en 10 minutes. » — « Abonne-toi pour ne pas la rater. »
+5. « 2/3 » — « Partie 2/3 ce soir : le point du dimanche en 10 minutes. » — « Abonne-toi pour ne pas la rater. »
 
 LÉGENDE INSTAGRAM EXACTE (REEL)
 -------------------------------
@@ -75,8 +75,12 @@ HORAIRES PROPOSÉS
 
 CONTRÔLE TECHNIQUE DU MP4
 -------------------------
-H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC LC 44,1 kHz stéréo 192 kb/s ; 7,0 s ; 0,45 Mo.
+H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC LC 44,1 kHz stéréo 192 kb/s ; 7,0 s ; 0,47 Mo (régénéré après relecture).
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
-Brief 1 du 06/12/2026 (Agent 01, 8 h 48). Écarts : (1) slide 4 mise en liste (un élément par ligne) ; (2) slide 5 : ajout du repère « CE SOIR », CTA dans un cadre ; texte identique au brief ; (3) Reel : pagination 01/03 à 03/03 ; (4) légende TikTok resserrée (même sens, fin imposée par le brief).
+Brief 1 du 06/12/2026 (Agent 01, 8 h 48). Écarts : (1) slide 4 mise en liste (un élément par ligne) ; (2) slide 5 : texte identique au brief, CTA dans un cadre ; (3) Reel : pagination 01/03 à 03/03 ; (4) légende TikTok resserrée (même sens, fin imposée par le brief).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 06/12/2026 09 h 51)
+---------------------------------------------------------------------
+- Verdict : CORRECTIONS (1 point). Slide 5 : « Partie 2/3 » absent, « la rater » sans antécédent → « Partie 2/3 ce soir : » rétabli en toutes lettres (texte du brief), « Abonne-toi pour ne pas la rater. » conservé. Slide 5 (PNG, JPEG) et Reel régénérés, musique inchangée. Légendes inchangées.

@@ -81,3 +81,7 @@ H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC L
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 06/12/2026 (Agent 01, 8 h 48). Écarts : (1) **mise en page des slides 3 à 5 modifiée** : le brief demandait un grand chiffre doré à gauche, or c'est exactement la composition du C2 du 05/12 (grands chiffres dorés 1-2-3 en marge) ; pour respecter la règle « aucune mise en page de la veille », la numérotation passe en tête (« QUESTION n SUR 3 » + barre de progression) avec une ligne « Ma réponse » ; textes inchangés ; (2) slide 1 : rubrique « RUBRIQUE · MÉTHODE » ajoutée ; (3) slide 2 : surtitre « LE POINT DU DIMANCHE MYNRA » et trois cases numérotées ; (4) slide 6 : repère « CE SOIR » ; (5) légende TikTok resserrée (fin imposée par le brief).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 06/12/2026 09 h 51)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative (libellés dorés « RUBRIQUE · MÉTHODE » et « QUESTION n SUR 3 » peu contrastés sur blanc) non appliquée : libellés décoratifs, lisibles, et contenu validé ; à surveiller dans les prochaines compositions.

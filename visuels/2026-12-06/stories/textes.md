@@ -2,7 +2,7 @@ MYNRA — 06/12/2026 — STORIES INSTAGRAM (2)
 ==========================================
 
 - **Rôle** : relier les parties de la série « Le dimanche argent » et renvoyer vers le lien (précision du 04/12 : au moins une story vers la publication du jour ou le lien).
-- **Direction artistique** : story 1 noire (« 1/3 » doré géant, texte blanc), story 2 taupe (carte à double filet doré). Logotype et bandeau placés sous la zone d'en-tête Instagram (bandeau à 300 px, logotype à 1 700 px). Fonds noirs : 1 sur 2.
+- **Direction artistique** : story 1 noire (« 1/3 » doré géant, texte blanc), story 2 taupe (carte à double filet doré). Logotype et bandeau placés sous la zone d'en-tête Instagram (bandeau à 300 px ; logotype à 1 600 px pour la story 1 et 1 650 px pour la story 2, au-dessus du champ de réponse). Fonds noirs : 1 sur 2.
 
 ORDRE, TEXTE EXACT, HORAIRE
 ---------------------------
@@ -25,3 +25,7 @@ Aucun hashtag. Mots-clés : argent, Budget Express, 14 jours.
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Séquence de stories du 06/12 (Agent 01). Écarts : sondage et autocollant lien remplacés par du texte (limite Buffer, voir ci-dessus).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 06/12/2026 09 h 51)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative appliquée : logotype remonté (1 600 px story 1, 1 650 px story 2) pour éviter le champ de réponse d'Instagram ; textes inchangés.

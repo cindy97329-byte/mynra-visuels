@@ -31,7 +31,7 @@ Ton chiffre de la semaine : la méthode MYNRA en 3 étapes. Ton solde ne dit pas
 
 TIKTOK — TITRE EXACT
 --------------------
-Série 2/3 : la règle des 3 colonnes MYNRA
+Série 2/3 : la règle des 3 colonnes MYNRA. Partie 3/3 ce soir sur le profil
 
 TIKTOK — LÉGENDE EXACTE (CARROUSEL)
 -----------------------------------
@@ -81,3 +81,9 @@ H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC L
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 2 du 07/12/2026 (Agent 01, 8 h 47). Écarts : (1) slide 2 sur fond crème (le brief ne fixe pas son fond) avec un calendrier, pour rythmer 5 slides blanches ; (2) slide 6 sur taupe (couleur taupe de la palette) — « taupe clair » n'existe pas dans la palette ; texte noir conservé (contraste vérifié lisible) ; (3) registre à 3 colonnes ajouté sous chaque étape ; (4) légende TikTok resserrée (3 étapes + fin imposée par le brief).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 07/12/2026 09 h 48)
+---------------------------------------------------------------------
+- Verdict : CORRECTIONS (1 point), appliquée : titre TikTok complété par « Partie 3/3 ce soir sur le profil ».
+- Remarque facultative (1) traitée côté image : les 7 traits dorés sous les dates de la slide 2, prévus mais non affichés (erreur de gabarit), sont désormais visibles ; slide 2 (PNG, JPEG) réexportée ; la slide 2 n'est pas dans le Reel (inchangé).
+- Remarque facultative (2) : accroche imposée par le brief, conservée ; à surveiller dans la fiche J+1.

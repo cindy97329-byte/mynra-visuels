@@ -33,3 +33,7 @@ Story 1 : lundi 07/12/2026, 12 h 30 · Story 2 : lundi 07/12/2026, 20 h 50 (brie
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Séquence de stories du 07/12 (Agent 01, 8 h 47). Écarts : story 1 : ajout de la mention « Exemple » sous « 200 € » (règle des chiffres d'exemple) ; textes découpés en 3 lignes (même sens). Story 2 : rubrique « SÉRIE MYNRA · PARTIE 3/3 » au-dessus de la phrase du brief.
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 07/12/2026 09 h 48)
+---------------------------------------------------------------------
+- Verdict : VALIDÉ. Remarque facultative appliquée : logotype MYNRA et contenu descendus d'environ 100 px (hors zone de l'en-tête Instagram) ; textes inchangés ; 2 stories (PNG, JPEG) réexportées.

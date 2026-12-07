@@ -31,7 +31,7 @@ Reprendre ses comptes en main, une action par jour. Si tu te dis souvent « lund
 
 TIKTOK — TITRE EXACT
 --------------------
-Série 3/3 : « lundi, je m'y mets » ?
+Série 3/3 : « lundi, je m'y mets » ? Budget Express, lien dans la bio
 
 TIKTOK — LÉGENDE EXACTE (CARROUSEL)
 -----------------------------------
@@ -76,8 +76,13 @@ HORAIRES PROPOSÉS
 
 CONTRÔLE TECHNIQUE DU MP4
 -------------------------
-H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC LC 44,1 kHz stéréo 192 kb/s ; 12,0 s ; 0,70 Mo.
+H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC LC 44,1 kHz stéréo 192 kb/s ; 12,0 s ; 0,70 Mo (régénéré après relecture).
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
 Brief 3 du 07/12/2026 (Agent 01, 8 h 47). Écarts : (1) slide 2 : « volonté » souligné doré (au lieu d'un mot barré, qui contredirait la négation) ; (2) slide 3 : frise 01-02-03 ajoutée ; (3) slide 4 : carte « 14 · 1 · 30 » avec « actions · par jour · min maximum », texte du brief conservé ; (4) slide 5 : « Un email te dit quoi faire aujourd'hui. » sous la rubrique « CHAQUE MATIN » (même phrase que le brief, découpée) et liste cochée ; (5) légende TikTok resserrée (fin imposée par le brief).
+
+CORRECTIONS DE RELECTURE (relecteur indépendant, 07/12/2026 09 h 48)
+---------------------------------------------------------------------
+- Verdict : CORRECTIONS (1 point), appliquée : titre TikTok complété par « Budget Express, lien dans la bio ».
+- Remarque facultative appliquée : slide 1, guillemet fermant » agrandi (italique doré, proportion équilibrée avec l'ouvrant). Slide 1 (PNG, JPEG) et Reel régénérés, musique inchangée.

@@ -80,4 +80,4 @@ H.264 High, niveau 4.0, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC L
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
-Brief 2 du 07/12/2026 (Agent 01, 8 h 47). Écarts : (1) slide 2 sur fond crème (le brief ne fixe pas son fond) avec un calendrier, pour rythmer 5 slides blanches ; (2) slide 6 sur taupe (#8B7D6F, palette) — « taupe clair » n'existe pas dans la palette ; texte noir conservé (contraste vérifié lisible) ; (3) registre à 3 colonnes ajouté sous chaque étape ; (4) légende TikTok resserrée (3 étapes + fin imposée par le brief).
+Brief 2 du 07/12/2026 (Agent 01, 8 h 47). Écarts : (1) slide 2 sur fond crème (le brief ne fixe pas son fond) avec un calendrier, pour rythmer 5 slides blanches ; (2) slide 6 sur taupe (couleur taupe de la palette) — « taupe clair » n'existe pas dans la palette ; texte noir conservé (contraste vérifié lisible) ; (3) registre à 3 colonnes ajouté sous chaque étape ; (4) légende TikTok resserrée (3 étapes + fin imposée par le brief).

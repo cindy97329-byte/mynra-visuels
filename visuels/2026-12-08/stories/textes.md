@@ -7,7 +7,7 @@ MYNRA — 08/12/2026 — STORIES INSTAGRAM (2)
 STORY 1 — 12 h 30 (après le C1) — parcours DÉCOUVERT uniquement
 ----------------------------------------------------------------
 - Problème précis visé : le découvert de janvier qui se prépare en décembre. Jour de Budget Express relié : Sans objet — parcours découvert. Raison de cliquer : le guide gratuit donne la suite.
-- Texte exact : « Ton découvert de janvier se prépare maintenant. » — « Le calcul à faire avant ton prochain achat est dans le dernier post. » — « Le guide gratuit En finir avec le découvert : lien en bio. »
+- Texte exact : « Ton découvert de janvier se prépare maintenant. » — « Le calcul à faire avant ton prochain achat est dans la légende du dernier post. » (précision de relecture : le Reel Instagram ne montre pas la slide 5) — « Le guide gratuit En finir avec le découvert : lien en bio. »
 - Interaction : sondage natif « Déjà fait / Pas encore » (à ajouter par Cindy dans l'application : Buffer ne crée pas d'autocollant interactif). Sans sondage, la story reste complète.
 
 STORY 2 — 20 h 50 (après le C3) — parcours BUDGET EXPRESS
@@ -23,3 +23,7 @@ FICHE SON
 FICHIERS
 --------
 `2026-12-08_story01.png/.jpg`, `2026-12-08_story02.png/.jpg` (1080 × 1920). Aucun hashtag, aucun visage, aucun monogramme.
+
+RELECTURE
+---------
+Relecteur indépendant, 08/12/2026 (09 h 46 – 09 h 49). Corrections appliquées à 09 h 50-09 h 52 : C2 slide 1 et écran 1 du Reel (mots dorés sur taupe passés en blanc souligné d'or, slide et Reel régénérés) ; fiche de tournage C3 (« 44 % des répondants… » à l'écran) ; remarques facultatives : C1 slide 3 (« 4 fois ? » sur une ligne), C3 slide 6 (guillemet fermant agrandi), story 1 (« dans la légende du dernier post »). Non appliquée : contraste des petites rubriques dorées sur blanc (repère de marque, lisible, à surveiller).

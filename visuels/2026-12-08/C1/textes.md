@@ -76,8 +76,12 @@ HORAIRES PROPOSÉS
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
-Brief 1 du 08/12/2026 (Agent 01, marqueur COMPLETS 8 h 48). Textes des slides et légendes repris mot pour mot. Écarts : (1) titre TikTok complété par l'appel à l'action (« Le guide gratuit : lien en bio »), conformément à la précision du 04/12 (le titre répète l'appel à l'action) ; (2) rubriques dorées numérotées ajoutées au-dessus des slides 2 à 4 (repère de lecture, sans texte nouveau) ; (3) Reel de 8,5 s (2,5 + 2 + 2 + 2) dans la fourchette 8-10 s du brief.
+Brief 1 du 08/12/2026 (Agent 01, marqueur COMPLETS 8 h 48). Textes des slides et légendes repris mot pour mot. Écarts : (1) titre TikTok complété par l'appel à l'action (« Le guide gratuit : lien en bio »), conformément à la précision du 04/12 (le titre répète l'appel à l'action) ; (2) rubriques dorées numérotées ajoutées au-dessus des slides 2 à 4 (repère de lecture, sans texte nouveau) ; (3) slide 3 : « 4 fois ? » gardé sur une même ligne (remarque de relecture) ; (4) Reel de 8,5 s (2,5 + 2 + 2 + 2) dans la fourchette 8-10 s du brief.
 
 CONTRÔLE TECHNIQUE DU MP4
 -------------------------
 H.264 High, yuv420p, 1080 × 1920, 30 i/s, GOP 30, faststart ; AAC LC 44,1 kHz stéréo 192 kb/s ; 8,5 s ; niveau moyen -20,5 dB, crête -3,0 dB.
+
+RELECTURE
+---------
+Relecteur indépendant, 08/12/2026 (09 h 46 – 09 h 49). Corrections appliquées à 09 h 50-09 h 52 : C2 slide 1 et écran 1 du Reel (mots dorés sur taupe passés en blanc souligné d'or, slide et Reel régénérés) ; fiche de tournage C3 (« 44 % des répondants… » à l'écran) ; remarques facultatives : C1 slide 3 (« 4 fois ? » sur une ligne), C3 slide 6 (guillemet fermant agrandi), story 1 (« dans la légende du dernier post »). Non appliquée : contraste des petites rubriques dorées sur blanc (repère de marque, lisible, à surveiller).

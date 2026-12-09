@@ -1,6 +1,11 @@
 # Avatar MYNRA : couvertures des carrousels TikTok
 
-Fourni par Cindy le 09/12/2026. Décision : l'avatar figure sur la couverture (slide 1) de chaque carrousel TikTok, à partir des carrousels du 10/12/2026. Les règles complètes sont dans la section 29 de la Charte Agent 02.
+Fourni par Cindy le 09/12/2026. Décision : l'avatar figure sur la couverture (slide 1) d'un carrousel TikTok sur deux, à partir des carrousels du 10/12/2026 (précision de Cindy : « un avec avatar, un sans, etc. »).
+
+Alternance :
+
+- jours pairs (10, 12, 14/12…) : C1 AVEC, C2 SANS, C3 AVEC ;
+- jours impairs (11, 13, 15/12…) : C1 SANS, C2 AVEC, C3 SANS. Les règles complètes sont dans la section 29 de la Charte Agent 02.
 
 ## Fichiers
 

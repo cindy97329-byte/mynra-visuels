@@ -72,4 +72,8 @@ TikTok uniquement (décision de Cindy du 08/12/2026, section 28) : aucune varian
 
 CONTRÔLES DE L'AGENT 02
 -----------------------
-Chaque slide ouverte et vérifiée (lisibilité mobile, débordements, orthographe) ; aucun caractère dièse ; aucun prénom, visage, photo, monogramme ni logo de banque ; palette MYNRA ; logotype, détail doré et pagination sur chaque slide ; zone basse (360 px) libre pour l'interface TikTok ; un seul appel à l'action.
+Chaque slide ouverte et vérifiée (lisibilité mobile, débordements, orthographe) ; aucun caractère dièse ; aucun prénom, visage, photo, monogramme ni logo de banque ; palette MYNRA ; logotype, détail doré et pagination sur chaque slide ; aucun texte de contenu sous y = 1 560 px (seuls le filet doré, le logotype et la pagination occupent y = 1 560 à 1 618 px ; le reste de la zone basse est libre pour l’interface TikTok) ; un seul appel à l'action.
+
+RELECTURE
+---------
+Relecteur indépendant, 09/12/2026 (09 h 44 – 09 h 48). Verdicts : C1 VALIDÉ, C2 VALIDÉ, C3 CORRECTIONS (slide 2 : pointe de la flèche qui touchait « la suite → »). Corrections appliquées à 09 h 50-09 h 52 : C3 slide 2 (« la suite → » descendu de 30 px, plus de contact) ; remarques facultatives appliquées : C1 slide 2 (barré de « montant » retiré, double négation supprimée), C2 slide 7 (« de Budget Express. » aéré de 40 px sous « jour 5 »), C3 slide 6 (espace insécable « 14 actions ») ; mention de la zone basse précisée dans les contrôles. Textes, légendes, titres et horaires inchangés.

@@ -30,11 +30,11 @@ Je reprends mon argent en main parce que je refuse…
 
 TIKTOK — LÉGENDE EXACTE
 -----------------------
-Je reprends mon argent en main parce que je refuse de gagner correctement ma vie sans jamais savoir où part mon argent. Je refuse que ma paie file avant la fin du mois. Je refuse de payer des abonnements que je n'utilise plus. Je refuse que mon épargne soit « ce qui reste ». Je refuse de repousser mes projets à l'année prochaine. Je veux savoir ce que je peux dépenser, sans culpabiliser. Si tu t'es reconnue au moins une fois, enregistre ce manifeste. Budget Express remet de l'ordre en 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
+Je reprends mon argent en main parce que je refuse de gagner correctement ma vie sans jamais savoir où part mon argent. Je refuse que ma paie file avant la fin du mois. Je refuse de payer des abonnements que je n'utilise plus. Je refuse que mon épargne soit « ce qui reste ». Je refuse de repousser mes projets à l'année prochaine. Je veux savoir ce que je peux dépenser, sans culpabiliser. Si tu t'es reconnue au moins une fois : Budget Express remet de l'ordre en 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
 
 APPEL À L'ACTION (UNIQUE)
 -------------------------
-« Le programme jour par jour : lien en bio, Budget Express. » (« enregistre ce manifeste » dans la légende = consigne d'usage, pas un second appel à l'action)
+« Le programme jour par jour : lien en bio, Budget Express. »
 
 MOTS-CLÉS INTÉGRÉS (AUCUN HASHTAG)
 ----------------------------------
@@ -52,8 +52,12 @@ FICHE SON (TIKTOK UNIQUEMENT)
 
 HORAIRE PROPOSÉ
 ---------------
-À fixer par Cindy (contenu hors cadence quotidienne). Proposition : jeudi 10/12/2026 à 16 h 10 (créneau libre entre C1 13 h 05 et C2 18 h 40, « à tester ») ou à la place d'un contenu d'un jour suivant.
+À fixer par Cindy (contenu hors cadence quotidienne). Point signalé par la relecture : la section 29 veut que deux carrousels qui se suivent n'aient jamais tous les deux l'avatar ; aujourd'hui, C1 (13 h 05) et C3 (21 h 05) ont l'avatar, donc aucun créneau du 10/12 ne respecte l'alternance. Options : (1) vendredi 11/12 entre C1 et C2 (jour impair : C1 et C3 sans avatar, C2 avec ; le bonus irait idéalement après C1 sans avatar et avant C2 avec avatar… à ajuster) ; (2) aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
 
 ÉCARTS ET RÈGLES
 ----------------
 « Je » = la voix de la lectrice (manifeste), jamais la fondatrice : aucun prénom, aucun récit personnel, aucun « moi / mon histoire ». Avatar uniquement sur la couverture (section 29). TikTok uniquement (section 28) ; une version Instagram 4:5 n'est produite que sur nouvelle décision de Cindy.
+
+RELECTURE
+---------
+Relecteur indépendant, 10/12/2026 (13 h 49 – 13 h 52). Verdict : CORRECTIONS (légende uniquement, slides conformes). Appliquée : la légende TikTok contenait deux appels à l'action (« enregistre ce manifeste » + lien en bio) ; « enregistre ce manifeste » est retiré. Point à trancher par Cindy : horaire et alternance de l'avatar (voir HORAIRE PROPOSÉ).

@@ -18,7 +18,7 @@ MYNRA — 10/12/2026 — BONUS v2 · « LE MANIFESTE 2027 » · ENGAGEMENT ÉMOT
 TEXTE SLIDE PAR SLIDE
 ---------------------
 1. [LE MANIFESTE 2027] « En 2027, je refuse… » — « 5 choses. » — « La dernière change tout. »
-2. [REFUS 1 / 5] « 1 / 5 » « Je refuse » — « de regarder les vacances des autres en me disant « l'année prochaine ». Encore. » — « Le 2e, tout le monde le connaît → »
+2. [REFUS 1 / 5] « 1 / 5 » « Je refuse » — « de repousser mes vacances à « l'année prochaine ». Encore. » — « Le 2e, tout le monde le connaît → »
 3. [REFUS 2 / 5] « 2 / 5 » « Je refuse » — « de mettre trois mois à m'offrir un manteau, parce que je ne sais jamais si « c'est raisonnable ». » — « Le 3e fait un peu mal → »
 4. [REFUS 3 / 5] « 3 / 5 » « Je refuse » — « de payer des abonnements oubliés… pendant que je me refuse un resto entre amies. » — « Le 4e revient chaque année → »
 5. [REFUS 4 / 5] « 4 / 5 » « Je refuse » — « de découvrir en novembre que Noël tombe en décembre. » — « Et le 5e… → »
@@ -32,7 +32,7 @@ En 2027, je refuse… (la 5e change tout)
 
 TIKTOK — LÉGENDE EXACTE
 -----------------------
-En 2027, je refuse de repousser mes vacances à « l'année prochaine », d'hésiter trois mois avant de m'offrir un manteau, de payer des abonnements oubliés pendant que je me refuse un resto, et de découvrir en novembre que Noël tombe en décembre. Et surtout, je refuse de me priver pour y arriver. Le problème n'a jamais été le plaisir : c'est que l'argent n'a pas de plan. Une enveloppe pour les projets, une pour les plaisirs, les dépenses de l'année prévues, et le reste dépensé sans culpabiliser. Ce plan se construit en 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
+En 2027, je refuse de repousser mes vacances à « l'année prochaine », d'hésiter trois mois avant de m'offrir un manteau, de payer des abonnements oubliés pendant que je me refuse un resto, et de découvrir en novembre que Noël tombe en décembre. Le 5e refus change tout : il est à la fin du carrousel. Budget Express : 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
 
 APPEL À L'ACTION (UNIQUE)
 -------------------------
@@ -54,8 +54,12 @@ FICHE SON (TIKTOK UNIQUEMENT)
 
 HORAIRE PROPOSÉ
 ---------------
-À fixer par Cindy. Alternance de l'avatar (section 29) : aujourd'hui C1 (13 h 05) et C3 (21 h 05) ont l'avatar, aucun créneau du 10/12 ne la respecte. Option 1 (recommandée) : vendredi 11/12 vers 11 h 30, juste avant C1 du 11/12 (jour impair, sans avatar). Option 2 : aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
+À fixer par Cindy. Alternance de l'avatar (section 29) : les carrousels programmés alternent déjà strictement avec et sans avatar (10/12 : C1 avec, C2 sans, C3 avec ; 11/12 : C1 sans, C2 avec, C3 sans ; 12/12 : C1 avec…). Aucun créneau ne permet donc d'insérer un carrousel avec avatar sans le placer à côté d'un autre carrousel avec avatar. Choix de Cindy : (1) publier quand même avec l'avatar, par exemple aujourd'hui à 16 h 10 (entre C1 13 h 05 et C2 18 h 40) ; (2) demander une couverture sans avatar (composition typographique), qui pourra alors se placer après un carrousel avec avatar.
 
 RÈGLES
 ------
 « Je » = la voix de la lectrice (manifeste), jamais la fondatrice : aucun prénom, aucun récit personnel. Avatar uniquement en couverture (section 29). TikTok uniquement (section 28).
+
+RELECTURE
+---------
+Relecteur indépendant, 10/12/2026 (13 h 57 – 13 h 58). Verdict : CORRECTIONS, toutes appliquées : (1) slide 2 : « de regarder les vacances des autres en me disant « l'année prochaine ». Encore. » → « de repousser mes vacances à « l'année prochaine ». Encore. » (construction trop proche de la 1re slide de l'original) ; (2) légende TikTok : le 5e refus et la révélation ne sont plus dévoilés (« Le 5e refus change tout : il est à la fin du carrousel. ») pour que la curiosité tienne jusqu'à la dernière slide ; (3) horaire : l'option « 11/12 à 11 h 30 » ne respectait pas l'alternance ; constat corrigé (aucun créneau ne la respecte). Point laissé à Cindy : titre TikTok sans appel à l'action (comme C1, C2 et C3 du jour).

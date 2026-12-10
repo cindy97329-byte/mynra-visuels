@@ -25,8 +25,8 @@ TEXTE SLIDE PAR SLIDE
 1. [CALENDRIER DE L'AVENT · 10 → 24 DÉC.] « Ton calendrier de l'avent argent : 1 case par jour jusqu'au 24. » — grille 10 à 24
 2. [CALENDRIER DE L'AVENT · LA RÈGLE] « Il reste 15 jours avant Noël. » — « Un geste par jour, quelques minutes. » — « Enregistre-le et coche chaque soir. »
 3. [CALENDRIER DE L'AVENT · 10 → 14] « 10 Note tes 4 chiffres (revenus, charges fixes, épargne, reste à vivre). JOUR 1 » — « 11 Choisis UNE chose à améliorer en premier. JOUR 2 » — « 12 Repère un abonnement que tu n'utilises plus. JOUR 3 » — « 13 Résilie-le ou réduis-le. JOUR 3 » — « 14 Liste les dépenses qui tombent une fois par an. JOUR 5 »
-4. [CALENDRIER DE L'AVENT · 15 → 19] « 15 Classe tes 30 derniers jours en 6 catégories. JOUR 6 » — « 16 Choisis UNE catégorie à alléger en janvier. JOUR 6 » — « 17 Compare ton forfait mobile à 2 offres équivalentes. JOUR 7 » — « 18 Vérifie les frais sur ton dernier relevé. JOUR 7 » — « 19 Divise tes dépenses annuelles par 12. JOUR 5 »
-5. [CALENDRIER DE L'AVENT · 20 → 24] « 20 Programme un virement d'épargne juste après ta paie. JOUR 8 » — « 21 Fixe l'objectif de ton fonds de sécurité. JOUR 9 » — « 22 Donne un objectif à chaque épargne. JOUR 10 » — « 23 Bloque 30 minutes dans ton agenda pour ton rendez-vous argent de janvier. JOUR 13 » — « 24 Avant tout achat non essentiel de plus de 100 €, attends 48 heures. JOUR 13 »
+4. [CALENDRIER DE L'AVENT · 15 → 19] « 15 Classe tes 30 derniers jours en 6 catégories. JOUR 6 » — « 16 Choisis UNE catégorie à alléger en janvier. JOUR 6 » — « 17 Compare ton forfait mobile à des offres équivalentes. JOUR 7 » — « 18 Vérifie les frais sur ton dernier relevé. JOUR 7 » — « 19 Divise tes dépenses annuelles par 12. JOUR 5 »
+5. [CALENDRIER DE L'AVENT · 20 → 24] « 20 Programme un virement d'épargne juste après ta paie. JOUR 8 » — « 21 Fixe l'objectif de ton fonds de sécurité. JOUR 9 » — « 22 Donne un objectif à chaque épargne. JOUR 10 » — « 23 Bloque 30 à 45 minutes dans ton agenda pour ton rendez-vous argent de janvier. JOUR 13 » — « 24 Avant tout achat non essentiel de plus de 100 €, attends 48 heures. JOUR 13 »
 6. [D'OÙ VIENNENT CES GESTES] « Chaque case vient de Budget Express. » — « 14 jours » — « Une action complète par jour, dans l'ordre, 30 minutes maximum. »
 7. [CALENDRIER DE L'AVENT · LA SUITE] « Le programme jour par jour : lien en bio, Budget Express. »
 
@@ -65,7 +65,7 @@ TikTok : **jeudi 10/12/2026, 18 h 40** (horaire de l'Agent 01 : début de la for
 
 BRIEF D'ORIGINE ET ÉCARTS
 -------------------------
-Brief 2 du 10/12/2026 (Agent 01, marqueur COMPLETS 08 h 48). Textes des slides, titre et légende repris mot pour mot ; correspondance des cases conforme au brief. Écarts de mise en page uniquement : (1) slides 3 à 5 : chaque date passe en grand chiffre et le geste commence par une majuscule (« 10 : note… » → « 10 Note… ») ; (2) slide 2 : la phrase « Un geste par jour, quelques minutes. » sur deux lignes ; (3) slide 6 : « 14 jours » isolé en grand, puis « Une action complète par jour, dans l'ordre, 30 minutes maximum. » (texte du brief intégral) ; (4) kickers de rubrique ajoutés en haut de chaque slide.
+Brief 2 du 10/12/2026 (Agent 01, marqueur COMPLETS 08 h 48). Textes des slides, titre et légende repris mot pour mot ; correspondance des cases conforme au brief. Écarts de mise en page uniquement : (1) slides 3 à 5 : chaque date passe en grand chiffre et le geste commence par une majuscule (« 10 : note… » → « 10 Note… ») ; (2) slide 2 : la phrase « Un geste par jour, quelques minutes. » sur deux lignes ; (3) slide 6 : « 14 jours » isolé en grand, puis « Une action complète par jour, dans l'ordre, 30 minutes maximum. » (texte du brief intégral) ; (4) kickers de rubrique ajoutés en haut de chaque slide ; (5) après relecture : case 17 « à 2 offres équivalentes » → « à des offres équivalentes » (le jour 7 réel ne fixe aucun nombre d'offres) et case 23 « 30 minutes » → « 30 à 45 minutes » (durée réelle du rendez-vous mensuel du jour 13).
 
 RÉSEAU
 ------
@@ -74,3 +74,7 @@ TikTok uniquement (décision de Cindy du 08/12/2026, section 28) : aucune varian
 CONTRÔLES DE L'AGENT 02
 -----------------------
 Chaque slide ouverte et vérifiée (lisibilité mobile, débordements, orthographe) ; aucun caractère dièse ; aucun prénom, avatar, photo, monogramme ni logo ; palette MYNRA ; logotype, détail doré et pagination sur chaque slide ; aucun texte de contenu sous y = 1 560 px ; un seul appel à l'action ; chaque case vérifiée contre le contenu réel du jour indiqué ; aucune promesse d'économies.
+
+RELECTURE
+---------
+Relecteur indépendant, 10/12/2026 (09 h 44 – 09 h 47). Verdict : CORRECTIONS. Appliquées : slide 4, case 17 « Compare ton forfait mobile à des offres équivalentes. » ; slide 5, case 23 « Bloque 30 à 45 minutes dans ton agenda pour ton rendez-vous argent de janvier. » (remarque facultative, appliquée pour la fidélité au jour 13). Non modifié : « Enregistre-le » en slide 2 (consigne d'usage voulue par le brief, pas un second appel à l'action). Titre, légende et horaire inchangés.

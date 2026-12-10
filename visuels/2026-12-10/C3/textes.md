@@ -25,8 +25,8 @@ TEXTE SLIDE PAR SLIDE
 1. [AVANT JANVIER] « Tu veux tout revoir avant janvier… mais tu ne sais pas par où commencer ? »
 2. [TA LISTE DE DÉCEMBRE] « Les charges qui ont augmenté. » « Les abonnements. » « L'épargne au point mort. » « Le Noël des enfants. » — « Tout en même temps. »
 3. [LE VRAI BLOCAGE] « Le problème n'est pas l'information. C'est l'ordre. »
-4. [BUDGET EXPRESS, DANS L'ORDRE] « Budget Express, dans l'ordre : » — « ÉTAPE 1 · Jours 1-2 : Tes 4 chiffres et ta priorité. » — « ÉTAPE 2 · Jours 3 à 7 : Une fuite supprimée, tes comptes organisés, tes dépenses de l'année anticipées, où part ton argent, 3 contrats comparés. »
-5. [BUDGET EXPRESS, DANS L'ORDRE] « Puis : » — « ÉTAPE 3 · Jours 8 à 11 : Épargne automatique, fonds de sécurité, une enveloppe par objectif, l'audit de ton épargne. » — « ÉTAPE 4 · Jours 12 à 14 : Ton budget prévisionnel, tes automatismes, ton circuit du jour de paie. »
+4. [L'ORDRE · 1 / 2] « Budget Express, dans l'ordre : » — « ÉTAPE 1 · Jours 1-2 : Tes 4 chiffres et ta priorité. » — « ÉTAPE 2 · Jours 3 à 7 : Une fuite supprimée, tes comptes organisés, tes dépenses de l'année anticipées, où part ton argent, 3 contrats comparés. »
+5. [L'ORDRE · 2 / 2] « Puis : » — « ÉTAPE 3 · Jours 8 à 11 : Épargne automatique, fonds de sécurité, une enveloppe par objectif, l'audit de ton épargne. » — « ÉTAPE 4 · Jours 12 à 14 : Ton budget prévisionnel, tes automatismes, ton circuit du jour de paie. »
 6. [LE CADRE] « Une action par jour. » « 30 minutes maximum. » — « Un jour de retard ? Tu reprends là où tu t'es arrêtée. »
 7. [L'ORDRE, EN 14 JOURS] « BUDGET EXPRESS » « 14 jours. » « 45 € » — « Le programme jour par jour : lien en bio, Budget Express. »
 
@@ -74,3 +74,7 @@ TikTok uniquement (décision de Cindy du 08/12/2026, section 28) : aucune varian
 CONTRÔLES DE L'AGENT 02
 -----------------------
 Chaque slide ouverte et vérifiée (lisibilité mobile, débordements, orthographe) ; aucun caractère dièse ; aucun prénom, aucun monogramme, aucune photo d'enfant ; visage de l'avatar caché par le téléphone ; avatar non agrandi au-delà de 55 % de la hauteur ; pose différente de celle du C1 (02 contre 01) ; palette MYNRA ; logotype, détail doré et pagination sur chaque slide ; aucun texte de contenu sous y = 1 560 px ; un seul appel à l'action ; prix exact (45 €, 14 jours) ; aucune fausse urgence.
+
+RELECTURE
+---------
+Relecteur indépendant, 10/12/2026 (09 h 44 – 09 h 47). Verdict : VALIDÉ. Remarques facultatives appliquées : slide 4, espace insécable « 3 contrats » (le « 3 » n'est plus seul en fin de ligne) ; surtitres des slides 4 et 5 remplacés par « L'ORDRE · 1 / 2 » et « L'ORDRE · 2 / 2 » (ils répétaient le titre). Textes, titre, légende et horaire inchangés.

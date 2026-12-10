@@ -52,7 +52,7 @@ FICHE SON (TIKTOK UNIQUEMENT)
 
 HORAIRE PROPOSÉ
 ---------------
-À fixer par Cindy (contenu hors cadence quotidienne). Point signalé par la relecture : la section 29 veut que deux carrousels qui se suivent n'aient jamais tous les deux l'avatar ; aujourd'hui, C1 (13 h 05) et C3 (21 h 05) ont l'avatar, donc aucun créneau du 10/12 ne respecte l'alternance. Options : (1) vendredi 11/12 entre C1 et C2 (jour impair : C1 et C3 sans avatar, C2 avec ; le bonus irait idéalement après C1 sans avatar et avant C2 avec avatar… à ajuster) ; (2) aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
+À fixer par Cindy (contenu hors cadence quotidienne). Point signalé par la relecture : la section 29 veut que deux carrousels qui se suivent n'aient jamais tous les deux l'avatar ; aujourd'hui, C1 (13 h 05) et C3 (21 h 05) ont l'avatar, donc aucun créneau du 10/12 ne respecte l'alternance. Options : (1) vendredi 11/12 (jour impair : C1 13 h 05 SANS avatar, C2 18 h 40 AVEC, C3 21 h 05 SANS) en ouverture de journée, vers 11 h 30, juste avant C1 sans avatar : alternance respectée ; (2) aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
 
 ÉCARTS ET RÈGLES
 ----------------

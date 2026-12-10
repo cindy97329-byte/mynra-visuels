@@ -1,63 +1,61 @@
-MYNRA — 10/12/2026 — BONUS · « LE MANIFESTE » · ENGAGEMENT ÉMOTIONNEL (TOFU/MOFU) · Parcours BUDGET EXPRESS
-============================================================================================================
+MYNRA — 10/12/2026 — BONUS v2 · « LE MANIFESTE 2027 » · ENGAGEMENT ÉMOTIONNEL (TOFU/MOFU) · Parcours BUDGET EXPRESS
+==================================================================================================================
 
-- **Origine** : demande directe de Cindy le 10/12/2026 (vers 13 h 50) : « Créer moi ce post pour Mynra en utilisant des leviers émotionnels puissants et un avatar », à partir d'un carrousel de @lentrepreneuse (5 slides typographiques « J'entreprends parce que je refuse… » / « Parce que je refuse… », fond crème, captures transmises par Cindy). Repris : la MÉCANIQUE (anaphore « parce que je refuse », phrases courtes à la 1re personne, une idée par slide). Non repris : aucun texte, aucune typographie, aucune mise en page, aucun sujet (entrepreneuriat) de l'original.
-- **Objectif** : créer une identification émotionnelle forte (« c'est exactement moi »), des enregistrements et des partages, puis amener vers le profil et Budget Express. Contenu hors des 3 publications quotidiennes.
+- **Origine** : demande de Cindy le 10/12/2026 (vers 13 h 50), à partir d'un carrousel de @lentrepreneuse (« J'entreprends parce que je refuse… ») ; version 2 demandée par Cindy vers 14 h : « plus parlant : projet, achat plaisir, etc. La curiosité doit tenir jusqu'à la dernière slide. » Repris de l'original : la MÉCANIQUE seulement (refus à la 1re personne, une idée par slide). Aucun texte, typographie, mise en page ni sujet repris. La version 1 (7 slides, refus plus abstraits) est remplacée et n'a jamais été validée ni programmée.
+- **Objectif** : identification émotionnelle forte sur des situations concrètes (projets, achats plaisir, sorties), curiosité maintenue jusqu'à la dernière slide, puis visite de profil et clic Budget Express. Contenu hors des 3 publications quotidiennes.
 - **Parcours** : gestion de son argent, dépenses, épargne → Budget Express (1er bouton du Linktree). Aucun contenu découvert.
-- **Format** : carrousel photo TikTok, 7 slides 1080 × 1920 (`2026-12-10_BONUS_tt_slide01` à `07`, PNG + JPEG).
+- **Format** : carrousel photo TikTok, 8 slides 1080 × 1920 (`2026-12-10_BONUS_tt_slide01` à `08`, PNG + JPEG).
 - **Étape de l'entonnoir** : portée / partage → visite de profil → clic Budget Express.
-- **Persona** : A (femme de 27 à 38 ans qui gagne correctement sa vie et veut reprendre la main), écrit au féminin.
-- **Leviers émotionnels** : identification (situations vécues à la 1re personne, « je » = la lectrice, pas une fondatrice), refus libérateur / reprise de contrôle, fierté, soulagement (« sans culpabiliser »). Aucune culpabilisation de la lectrice, aucune fausse urgence, aucun témoignage ni résultat inventé.
-- **Problème précis visé** : elle gagne correctement sa vie mais sa paie file sans qu'elle sache où, ses abonnements oubliés continuent, son épargne dépend de ce qui reste et ses projets sont repoussés chaque année.
-- **Jour de Budget Express relié** : chaque refus correspond à un jour réel du programme — slide 2 : jour 1 (sortir du flou, 4 chiffres) et jour 6 (où part ton argent) ; slide 3 : jour 3 (supprimer une fuite, abonnement fantôme) ; slide 4 : jour 8 (épargne automatique : inverser la logique « épargner ce qui reste ») ; slide 5 : jour 10 (une enveloppe par objectif) ; slide 6 : jour 12 (budget prévisionnel). Slide 7 : déroulé réel (14 jours, une action par jour, 30 minutes maximum). Source : section « Contenu réel des emails Budget Express ».
-- **Raison de cliquer** : la lectrice vient de se reconnaître ; le programme montre comment passer du refus à l'action, jour par jour.
-- **Direction artistique et couleur dominante** : mise en page « Manifeste » (nouvelle). Couverture **NOIRE** : accroche blanche à empattements, « parce que je refuse… » en doré italique, filet doré, première phrase en crème. **Avatar : pose 04, `visuels/_avatar/detoures/avatar_04_blazer-taupe_detoure.png`** (blazer taupe, pantalon crème sur fond noir : contraste correct), à DROITE, hauteur 1 000 px (52 %), posée sur le filet du pied de page, visage caché par le téléphone ; pose non utilisée dans les carrousels du jour (01 et 02). Slides 2 à 6 : « PARCE QUE / je refuse » en grande typographie à empattements, filet doré, phrase en italique ; fonds alternés crème (2, 4), blanc (3, 6), beige (5). Slide 7 noire : question, rappel du programme, encadré doré pour le CTA. Fonds noirs : 2 sur 7.
-- **Hypothèse testée** : « un manifeste émotionnel à la 1re personne, avec avatar en couverture, obtient plus d'enregistrements, de partages et de visites de profil qu'un carrousel pratique ».
+- **Persona** : A (femme de 27 à 38 ans qui gagne correctement sa vie), écrit au féminin.
+- **Mécanique de curiosité** : promesse ouverte en couverture (« 5 choses. La dernière change tout. »), compteur « 1/5 … 5/5 », une phrase d'appel en bas de chaque refus vers le suivant (« Le 2e, tout le monde le connaît → », « Le 3e fait un peu mal → », « Le 4e revient chaque année → », « Et le 5e… → », « Alors, comment ? → »), retournement au 5e refus (« je refuse de me priver pour y arriver »), puis révélation (« Le problème n'a jamais été le plaisir. C'est que ton argent n'a pas de plan. ») et seulement ensuite le programme.
+- **Leviers émotionnels** : identification (vacances repoussées, achat plaisir culpabilisé, resto refusé, Noël qui surprend), frustration légitime, retournement libérateur (le plaisir n'est pas le problème), soulagement (« sans culpabiliser », « sans te priver »). Aucune culpabilisation de la lectrice, aucune fausse urgence, aucun montant, aucun témoignage.
+- **Problème précis visé** : elle gagne correctement sa vie mais repousse ses projets, hésite à se faire plaisir sans savoir si « c'est raisonnable », laisse filer des abonnements oubliés et se fait surprendre par les dépenses de l'année.
+- **Jour de Budget Express relié** : refus 1 (vacances repoussées) → jour 10, une enveloppe par objectif (catégorie « projets ») ; refus 2 (achat plaisir « raisonnable ? ») → jour 12, budget prévisionnel (chaque euro a une mission, enveloppes de dépenses variables) ; refus 3 (abonnements oubliés) → jour 3, supprimer une fuite ; refus 4 (Noël qui surprend) → jour 5, anticiper les dépenses (Noël cité dans l'email) ; refus 5 et révélation → promesse réelle de l'email de bienvenue (« sans tout changer ni se priver ») et jours 5, 10 et 12 ; slide 8 : déroulé réel (14 jours, une action par jour, 30 minutes maximum). Source : « Contenu réel des emails Budget Express ».
+- **Raison de cliquer** : la révélation donne le diagnostic (pas de plan) ; le programme construit ce plan, jour par jour.
+- **Direction artistique et couleur dominante** : mise en page « Manifeste à compteur » (nouvelle). Couverture **NOIRE** : « En 2027, je refuse… » en blanc à empattements, filet doré, « 5 choses. » en crème, « La dernière change tout. » en doré italique. **Avatar : pose 04, `visuels/_avatar/detoures/avatar_04_blazer-taupe_detoure.png`** (blazer taupe, pantalon crème sur fond noir), à DROITE, hauteur 1 000 px (52 %), posée sur le filet du pied de page, visage caché par le téléphone. Slides 2 à 5 : grand numéro doré, « / 5 » taupe, « Je refuse » en grande typographie, phrase en italique, phrase d'appel en bas à droite avec flèche dorée ; fonds crème (2), blanc (3, 5), beige (4). Slide 6 noire : le retournement, « me priver » en doré italique. Slide 7 beige : révélation soulignée d'or, 4 puces en losange doré. Slide 8 noire : CTA dans un encadré doré. Fonds noirs : 3 sur 8.
+- **Hypothèse testée** : « un manifeste à compteur avec promesse ouverte (“la dernière change tout”) et phrase d'appel sur chaque slide fait lire jusqu'au bout (part de vus en entier) et génère plus d'enregistrements et de visites de profil qu'un carrousel pratique ».
 
 TEXTE SLIDE PAR SLIDE
 ---------------------
-1. [LE MANIFESTE] « Je reprends mon argent en main parce que je refuse… » — « … de gagner correctement ma vie sans jamais savoir où part mon argent. »
-2. [LE MANIFESTE · 1 / 5] « PARCE QUE je refuse » — « que ma paie file avant la fin du mois sans que je sache vraiment où elle est partie. »
-3. [LE MANIFESTE · 2 / 5] « PARCE QUE je refuse » — « de payer chaque mois des abonnements que je n'utilise plus, juste parce que résilier me fatigue. »
-4. [LE MANIFESTE · 3 / 5] « PARCE QUE je refuse » — « que mon épargne soit « ce qui reste à la fin du mois ». C'est-à-dire, souvent, rien. »
-5. [LE MANIFESTE · 4 / 5] « PARCE QUE je refuse » — « de repousser mes projets à « l'année prochaine », chaque année. »
-6. [LE MANIFESTE · 5 / 5] « PARCE QUE je refuse » — « de vivre dans le flou. Je veux savoir ce que je peux dépenser, sans culpabiliser. »
-7. [LE MANIFESTE · LA SUITE] « Tu t'es reconnue au moins une fois ? » — « Budget Express remet de l'ordre, dans cet ordre-là : tes chiffres, tes fuites, ton épargne automatique, ton budget du mois. » — « 14 jours. Une action par jour. 30 minutes maximum. » — « Le programme jour par jour : lien en bio, Budget Express. »
+1. [LE MANIFESTE 2027] « En 2027, je refuse… » — « 5 choses. » — « La dernière change tout. »
+2. [REFUS 1 / 5] « 1 / 5 » « Je refuse » — « de regarder les vacances des autres en me disant « l'année prochaine ». Encore. » — « Le 2e, tout le monde le connaît → »
+3. [REFUS 2 / 5] « 2 / 5 » « Je refuse » — « de mettre trois mois à m'offrir un manteau, parce que je ne sais jamais si « c'est raisonnable ». » — « Le 3e fait un peu mal → »
+4. [REFUS 3 / 5] « 3 / 5 » « Je refuse » — « de payer des abonnements oubliés… pendant que je me refuse un resto entre amies. » — « Le 4e revient chaque année → »
+5. [REFUS 4 / 5] « 4 / 5 » « Je refuse » — « de découvrir en novembre que Noël tombe en décembre. » — « Et le 5e… → »
+6. [REFUS 5 / 5] « 5 / 5 » « Et surtout, je refuse de me priver pour y arriver. » — « Alors, comment ? → »
+7. [CE QUI CHANGE TOUT] « Le problème n'a jamais été le plaisir. » « C'est que ton argent n'a pas de plan. » — « Une enveloppe pour tes projets. » « Une pour tes plaisirs, décidée d'avance. » « Les dépenses de l'année, prévues. » « Et tu dépenses le reste sans culpabiliser. »
+8. [LA SUITE] « Ce plan, on le construit en 14 jours. » — « Une action par jour. 30 minutes maximum. Sans te priver. » — « Le programme jour par jour : lien en bio, Budget Express. »
 
 TIKTOK — TITRE EXACT
 --------------------
-Je reprends mon argent en main parce que je refuse…
+En 2027, je refuse… (la 5e change tout)
 
 TIKTOK — LÉGENDE EXACTE
 -----------------------
-Je reprends mon argent en main parce que je refuse de gagner correctement ma vie sans jamais savoir où part mon argent. Je refuse que ma paie file avant la fin du mois. Je refuse de payer des abonnements que je n'utilise plus. Je refuse que mon épargne soit « ce qui reste ». Je refuse de repousser mes projets à l'année prochaine. Je veux savoir ce que je peux dépenser, sans culpabiliser. Si tu t'es reconnue au moins une fois : Budget Express remet de l'ordre en 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
+En 2027, je refuse de repousser mes vacances à « l'année prochaine », d'hésiter trois mois avant de m'offrir un manteau, de payer des abonnements oubliés pendant que je me refuse un resto, et de découvrir en novembre que Noël tombe en décembre. Et surtout, je refuse de me priver pour y arriver. Le problème n'a jamais été le plaisir : c'est que l'argent n'a pas de plan. Une enveloppe pour les projets, une pour les plaisirs, les dépenses de l'année prévues, et le reste dépensé sans culpabiliser. Ce plan se construit en 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
 
 APPEL À L'ACTION (UNIQUE)
 -------------------------
-« Le programme jour par jour : lien en bio, Budget Express. »
+« Le programme jour par jour : lien en bio, Budget Express. » Les phrases d'appel des slides 2 à 6 invitent à passer à la slide suivante (navigation), pas à une action extérieure.
 
 MOTS-CLÉS INTÉGRÉS (AUCUN HASHTAG)
 ----------------------------------
-reprendre son argent en main, paie, fin du mois, abonnements, épargne, projets, budget (Budget Express), dépenser sans culpabiliser.
+2027, vacances, se faire plaisir, abonnements, Noël, budget (Budget Express), enveloppes, dépenser sans culpabiliser, sans se priver.
 
 SOURCES
 -------
-Aucune statistique, aucun montant, aucun résultat, aucun témoignage. Contenu du programme : section « Contenu réel des emails Budget Express » (07/12/2026). Inspiration : carrousel de @lentrepreneuse transmis par Cindy (mécanique seulement, aucun texte repris).
+Aucune statistique, aucun montant, aucun résultat, aucun témoignage. Programme : « Contenu réel des emails Budget Express » (07/12/2026). Inspiration : carrousel de @lentrepreneuse transmis par Cindy (mécanique seulement).
 
 FICHE SON (TIKTOK UNIQUEMENT)
 -----------------------------
-- Titre / artiste : aucun titre tiers nommé. L'original utilisait « SHINE YOUR LIGHT » (JVKE, Forrest Frank) : NON recommandé, son autorisation pour un usage commercial depuis un compte professionnel n'est pas vérifiable. À choisir par Cindy dans la bibliothèque musicale commerciale TikTok (filtre « approuvé pour un usage commercial ») : instrumental émotionnel et lumineux (piano ou cordes, montée progressive).
+- Titre / artiste : aucun titre tiers nommé. Le son de l'original (« SHINE YOUR LIGHT », JVKE, Forrest Frank) n'est PAS recommandé : autorisation commerciale non vérifiable pour un compte professionnel. À choisir par Cindy dans la bibliothèque musicale commerciale TikTok (filtre « approuvé pour un usage commercial ») : instrumental émotionnel à montée progressive (piano ou cordes), qui accompagne le retournement.
 - Plateforme : TikTok (carrousel photo). Statut : disponibilité non vérifiable depuis l'environnement de l'agent.
-- Restrictions : uniquement un titre de la Commercial Music Library. Mode d'ajout : (a) par Cindy dans l'application ; par défaut, programmation Buffer SANS musique.
+- Mode d'ajout : (a) par Cindy dans l'application ; par défaut, programmation Buffer SANS musique.
 
 HORAIRE PROPOSÉ
 ---------------
-À fixer par Cindy (contenu hors cadence quotidienne). Point signalé par la relecture : la section 29 veut que deux carrousels qui se suivent n'aient jamais tous les deux l'avatar ; aujourd'hui, C1 (13 h 05) et C3 (21 h 05) ont l'avatar, donc aucun créneau du 10/12 ne respecte l'alternance. Options : (1) vendredi 11/12 (jour impair : C1 13 h 05 SANS avatar, C2 18 h 40 AVEC, C3 21 h 05 SANS) en ouverture de journée, vers 11 h 30, juste avant C1 sans avatar : alternance respectée ; (2) aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
+À fixer par Cindy. Alternance de l'avatar (section 29) : aujourd'hui C1 (13 h 05) et C3 (21 h 05) ont l'avatar, aucun créneau du 10/12 ne la respecte. Option 1 (recommandée) : vendredi 11/12 vers 11 h 30, juste avant C1 du 11/12 (jour impair, sans avatar). Option 2 : aujourd'hui 16 h 10 malgré l'alternance, sur décision explicite de Cindy.
 
-ÉCARTS ET RÈGLES
-----------------
-« Je » = la voix de la lectrice (manifeste), jamais la fondatrice : aucun prénom, aucun récit personnel, aucun « moi / mon histoire ». Avatar uniquement sur la couverture (section 29). TikTok uniquement (section 28) ; une version Instagram 4:5 n'est produite que sur nouvelle décision de Cindy.
-
-RELECTURE
----------
-Relecteur indépendant, 10/12/2026 (13 h 49 – 13 h 52). Verdict : CORRECTIONS (légende uniquement, slides conformes). Appliquée : la légende TikTok contenait deux appels à l'action (« enregistre ce manifeste » + lien en bio) ; « enregistre ce manifeste » est retiré. Point à trancher par Cindy : horaire et alternance de l'avatar (voir HORAIRE PROPOSÉ).
+RÈGLES
+------
+« Je » = la voix de la lectrice (manifeste), jamais la fondatrice : aucun prénom, aucun récit personnel. Avatar uniquement en couverture (section 29). TikTok uniquement (section 28).

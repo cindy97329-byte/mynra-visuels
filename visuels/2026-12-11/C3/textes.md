@@ -33,7 +33,7 @@ Assurance, forfait, box : tu as regardé leur prix depuis quand ? Le jour 7 de B
 - Mots-clés intégrés (sans hashtag) : charges, assurance, forfait mobile, box internet, frais bancaires, négocier, Budget Express.
 - Statistiques : aucune. Aucun résultat, témoignage ni chiffre d'économie. Prix 45 € conforme à la page de vente.
 - Horaire proposé : TikTok 21 h 05 (vendredi 11/12).
-- Brief d'origine : Brief 3 du 11/12 (Agent 01). Écarts : 7 → 9 slides, pour respecter l'enseignement « une étape par slide » du brief (le texte prévu mettait 2 étapes sur les slides 4 et 5) ; la case à cocher illustre l'étape 2 sans ajouter de contenu au programme ; texte et légende du brief conservés.
+- Brief d'origine : Brief 3 du 11/12 (Agent 01). Écarts : surtitre de la slide 3 passé en noir et « jour » décalé dans la marge (corrections de relecture) ; 7 → 9 slides, pour respecter l'enseignement « une étape par slide » du brief (le texte prévu mettait 2 étapes sur les slides 4 et 5) ; la case à cocher illustre l'étape 2 sans ajouter de contenu au programme ; texte et légende du brief conservés.
 
 Fiche son TikTok
 - Titre / artiste : au choix de Cindy dans la bibliothèque musicale commerciale TikTok (filtre « approuvé pour un usage commercial »), ambiance : commercial élégant, confiant (instrumental lumineux, tempo modéré).

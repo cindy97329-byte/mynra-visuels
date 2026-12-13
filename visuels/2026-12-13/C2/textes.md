@@ -20,14 +20,14 @@
 4. ARTICLE 3 (3 / 6) — Tu regardes où est parti ton argent sur 30 jours. Tu choisis une seule catégorie à alléger.
 5. ARTICLE 4 (4 / 6) — Tu fixes une direction pour ton fonds de sécurité. Une direction, pas un objectif immédiat.
 6. ARTICLE 5 (5 / 6) — Chaque euro reçoit une mission avant le début du mois. Un ou deux jours avant la paie.
-7. ARTICLE 6 (6 / 6) — 48 heures avant tout achat non essentiel de plus de 100 €. — CLAUSE DE RETARD : Aucune pénalité. Tu reprends là où tu t'es arrêtée.
+7. ARTICLE 6 (6 / 6) — Tu attends 48 heures avant tout achat non essentiel de plus de 100 €. — CLAUSE DE RETARD : Aucune pénalité. Tu reprends là où tu t'es arrêtée.
 8. Ce contrat s'applique dans l'ordre. Budget Express : 14 jours, une action par jour, 30 minutes maximum. — Lu et approuvé. — Le programme jour par jour : lien en bio, Budget Express.
 
 ## Titre TikTok (exact)
 Contrat entre toi et ton argent pour 2027 (à lire avant de signer)
 
 ## Légende TikTok (exacte)
-Cette année, pas de résolution. Un contrat. Article 1 : tes 4 chiffres. Article 2 : un seul levier. Article 3 : une catégorie de dépenses à alléger. Article 4 : une direction pour ton fonds de sécurité. Article 5 : chaque euro a une mission avant le début du mois. Article 6 : 48 heures avant tout achat non essentiel de plus de 100 €. Clause de retard : aucune pénalité. Budget Express te fait appliquer ce contrat dans l'ordre : 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
+Cette année, pas de résolution. Un contrat. Article 1 : tes 4 chiffres. Article 2 : un seul levier. Article 3 : une catégorie de dépenses à alléger. Article 4 : une direction pour ton fonds de sécurité. Article 5 : chaque euro a une mission avant le début du mois. Article 6 : tu attends 48 heures avant tout achat non essentiel de plus de 100 €. Clause de retard : aucune pénalité. Budget Express te fait appliquer ce contrat dans l'ordre : 14 jours, une action par jour, 30 minutes maximum. Le programme jour par jour : lien en bio, Budget Express.
 
 - Appel à l'action unique : « Le programme jour par jour : lien en bio, Budget Express. »
 - Mots-clés intégrés (sans hashtag) : 2027, budget, épargne, argent, nouvelle année, organisation, fonds de sécurité.
@@ -45,3 +45,6 @@ TikTok : dimanche 13/12/2026 à 18 h 40.
 
 ## Brief d'origine et écarts
 Brief 2 du 13/12/2026 (Agent 01). Écarts : textes répartis en titre + phrase par slide ; slide 8 « Ce contrat s'applique dans l'ordre. » puis « Budget Express : 14 jours, une action par jour, 30 minutes maximum. » (même sens). Légende et titre identiques au brief.
+
+## Relecture indépendante du 13/12/2026 (09 h 46 – 09 h 51) et corrections
+Verdict : CORRECTIONS (1 point) — slide 7 et légende : « 48 heures avant… » → « Tu attends 48 heures avant… » (règle du jour 13 dite explicitement). Appliqué : slide 7 réexportée (PNG + JPEG), texte slide 7 et légende TikTok mis à jour ci-dessus. Le titre TikTok est inchangé.

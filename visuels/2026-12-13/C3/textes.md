@@ -44,3 +44,6 @@ TikTok : dimanche 13/12/2026 à 21 h 05 (au lieu de 18 h 30 proposé par le brie
 
 ## Brief d'origine et écarts
 Brief 3 du 13/12/2026 (Agent 01). Écarts : schéma de la slide 4 vertical (lisibilité sur téléphone) au lieu d'horizontal ; « ton épargne part le jour de la paie » → « part juste après la paie » (formulation exacte du jour 8 : « virement récurrent juste après la paie »), slide 4 et légende ; slide 7 ajout « Une action par jour, dans l'ordre. » ; horaire 21 h 05 (voir ci-dessus). Aucune nouvelle fiche de tournage : celle du 08/12 sur la même objection est toujours en attente.
+
+## Relecture indépendante du 13/12/2026 (09 h 46 – 09 h 51)
+Verdict : VALIDÉ. Aucun changement. Horaire 21 h 05 au lieu de 18 h 30 : à valider par Cindy.

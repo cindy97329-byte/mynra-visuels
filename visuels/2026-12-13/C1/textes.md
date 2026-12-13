@@ -18,7 +18,7 @@
 2. TROU N° 1 — Les cadeaux payés en plusieurs fois. Les échéances arrivent en janvier, alors que ta paie est déjà répartie.
 3. TROU N° 2 — Ta carte à débit différé. Si c'est ton cas, tes achats de fin décembre sont débités le mois suivant.
 4. TROU N° 3 — Les abonnements à l'année. Ceux qui se renouvellent tout seuls quand leur date tombe en janvier.
-5. 4 — Les échéances annuelles qui tombent en janvier chez toi. Assurance, cotisation, régularisation. / 5 — Les soldes.
+5. TROU N° 4 — Les échéances annuelles qui tombent en janvier chez toi. Assurance, cotisation, régularisation. / TROU N° 5 — Les soldes.
 6. TA VÉRIFICATION — Ouvre ton relevé de janvier dernier. Note tout ce qui n'arrive pas chaque mois. Montant annuel ÷ 12 = ce que tu mets de côté chaque mois.
 7. LA SUITE ORGANISÉE — C'est le jour 5 de Budget Express. Tes dépenses prévisibles transformées en provisions mensuelles, en 15 à 20 minutes. — Le programme jour par jour : lien en bio, Budget Express.
 
@@ -44,3 +44,6 @@ TikTok : dimanche 13/12/2026 à 13 h 05 (charte 01, section 29).
 
 ## Brief d'origine et écarts
 Brief 1 du 13/12/2026 (Agent 01). Écarts : slide 3 « tes achats de fin décembre sont débités le mois suivant » précédé de « Si c'est ton cas » ; slide 4 reformulée (« quand leur date tombe en janvier ») pour ne pas affirmer que tous les abonnements annuels se renouvellent en janvier ; slide 7 « en 15 à 20 minutes » au lieu de « en 20 minutes » (durée réelle du jour 5). Textes répartis en titre + phrase par slide pour la lisibilité. Légende et titre identiques au brief.
+
+## Relecture indépendante du 13/12/2026 (09 h 46 – 09 h 51)
+Verdict : VALIDÉ. Remarque facultative appliquée : surtitres « TROU N° 4 » et « TROU N° 5 » ajoutés sur la slide 5 (cohérence avec les slides 2 à 4). Remarque non appliquée : la colonne « D » du calendrier de la couverture passe sous les icônes de droite de TikTok, aucun texte important dessous (accroche et cases trouées restent visibles). Titre, légende et horaire inchangés.

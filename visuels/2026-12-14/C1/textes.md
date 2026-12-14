@@ -45,3 +45,6 @@ TikTok : lundi 14/12/2026 à 13 h 05 (charte 01, section 29 ; audience la plus a
 
 ## Brief d'origine et écarts
 Brief 1 du 14/12/2026 (Agent 01, marqueur COMPLETS 08 h 52). Écarts : « C'est l'ordre. » de la couverture en crème italique souligné d'or au lieu de « doré italique » (le doré sur fond taupe n'est pas lisible) ; frise des slides 2, 3 et 5 en version verticale (plus lisible sur téléphone qu'une frise horizontale à 6 jalons) ; sur la slide 5, l'épargne est signalée par une pastille dorée avec texte noir au lieu d'un texte « doré foncé » (contraste) ; slide 6 : titre ajouté « Deux gestes à faire. » ; avatar collé au bord droit de la slide (bord de la silhouette coupé net). Textes des slides, titre et légende conformes au brief.
+
+## Relecture indépendante du 14/12/2026 (09 h 46 – 09 h 50)
+Verdict : VALIDÉ. Remarque facultative appliquée : slide 7, espaces insécables dans « 10 à 15 minutes ». Titre, légende et horaire inchangés.

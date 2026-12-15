@@ -44,3 +44,6 @@ TikTok : mardi 15/12/2026 à 17 h 35.
 
 **Brief d'origine et écarts**
 Brief 1 bis du 15/12/2026 (Agent 01, mise à jour de 08 h 59, décision de Cindy). Textes, titre et légende repris tels quels. Écarts : « Tu recomptes ce qui reste. » en crème italique souligné d'or au lieu de doré italique (le doré n'est pas lisible sur le taupe, même choix que le 14/12) ; surtitres courts ajoutés sur les slides 2, 3, 5 et 6 (repères de lecture du gabarit) ; slide 5 commence par « Une nuit entière… » sous le surtitre « IMAGINE » au lieu de « Imagine une nuit entière… » (même sens).
+
+**Relecture indépendante du 15/12/2026 (09 h 44 – 09 h 47)**
+Verdict : VALIDÉ, avec une réserve : 5e contenu découvert sur 7 jours (09, 11, 12, 14 et 15/12), dérogation accordée par Cindy (mise à jour des briefs de 08 h 59) ; Cindy la confirme en validant. Aucune modification.

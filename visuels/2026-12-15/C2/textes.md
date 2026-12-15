@@ -14,12 +14,12 @@
 - Accroche (slide 1, 10 mots) : « Plus tu gagnes, moins tu épargnes ? Je le vois souvent. »
 
 **Texte slide par slide**
-1. (thème et surtitre : PAROLE D'EXPERTE) Plus tu gagnes, moins tu épargnes ? — *Je le vois souvent.*
+1. (en-tête de toutes les slides : PAROLE D'EXPERTE ; surtitre : PAROLE D'EXPERTE) Plus tu gagnes, moins tu épargnes ? — *Je le vois souvent.*
 2. (+5 ANS DANS LES COMPTES BANCAIRES) Le même scénario revient : — Le salaire *monte…* — L'épargne *ne bouge pas.*
 3. (POURQUOI ?) Chaque hausse se fond dans ton quotidien. — Un peu plus de confort, de sorties, d'abonnements. Rien de fou. — *Juste invisible.*
 4. (CE QUE ÇA COÛTE) Tu travailles plus, tu gagnes plus… — *et tu ouvres toujours ton appli avec la même appréhension.*
 5. (UN PREMIER GESTE) Regarde ce qui s'est fondu. — 01 Compare ton salaire d'il y a 3 ans à celui d'aujourd'hui. — 02 Fais pareil avec ton épargne. — *Si seul le salaire a grimpé, la hausse s'est fondue.*
-6. (CE N'EST PAS TOI) C'est invisible. Et ça se reprend. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
+6. (CE N'EST PAS TOI) Imagine : une part de chaque hausse qui reste enfin pour toi. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
 **Titre TikTok (exact)**
 Ton salaire monte, ton épargne non ?
@@ -45,6 +45,9 @@ TikTok : mardi 15/12/2026 à 20 h 05 (publication la plus forte, pic d'activité
 Brief 2 du 15/12/2026 (Agent 01, COMPLETS 08 h 50). Titre et légende repris tels quels. Écarts :
 - Slide 3 : « de livraisons » remplacé par « de sorties » (les frais de livraison figurent dans la liste des angles échoués ; on évite toute proximité).
 - Slide 5 : « compare ton salaire d'il y a 3 ans et celui d'aujourd'hui. Puis ton épargne. L'écart, c'est ce qui s'est fondu. » devient deux puces et « Si seul le salaire a grimpé, la hausse s'est fondue. » (la phrase d'origine assimilait l'écart salaire / épargne à la somme « fondue », ce qui est inexact ; le geste reste unique).
-- Slide 6 : titre « C'est invisible. Et ça se reprend. » ajouté au-dessus de l'appel à l'action (reprend « Ce n'est pas toi, c'est invisible » de la légende et ferme sur l'après).
+- Slide 6 : titre « Imagine : une part de chaque hausse qui reste enfin pour toi. » ajouté au-dessus de l'appel à l'action (résultat ressenti du brief ; version relue).
 - « Je le vois souvent. » en italique taupe souligné d'or au lieu de doré italique (lisibilité sur blanc, convention du 14/12).
 - Filet doré horizontal sous l'avatar (la pose est coupée aux chevilles).
+
+**Relecture indépendante du 15/12/2026 (09 h 44 – 09 h 47)**
+Verdict : CORRECTIONS. Appliquées : slide 6, « C'est invisible. Et ça se reprend. » remplacé par « Imagine : une part de chaque hausse qui reste enfin pour toi. » (résultat ressenti concret) ; recommandation non bloquante appliquée : en-tête « PAROLE D'EXPERTE » sur les 6 slides ; espaces insécables dans l'encadré (« 14 jours : »). Titre, légende et horaire inchangés.

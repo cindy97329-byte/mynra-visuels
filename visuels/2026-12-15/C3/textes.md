@@ -47,3 +47,6 @@ Brief 3 du 15/12/2026 (Agent 01, COMPLETS 08 h 50). Titre et légende repris tel
 - Slide 3 : « Ton épargne est partie en début de mois, toute seule. » devient « Ton épargne part le jour de ta paie, toute seule. » (fidèle au programme : virement juste après la paie, qui n'arrive pas forcément en début de mois).
 - Slide 6 : ajout de « 14 jours pour reprendre le contrôle de ton argent. » (promesse MYNRA) sous le prix.
 - « Et après ? » en italique noir souligné d'or au lieu de doré italique (lisibilité sur beige).
+
+**Relecture indépendante du 15/12/2026 (09 h 44 – 09 h 47)**
+Verdict : VALIDÉ. Aucune modification.

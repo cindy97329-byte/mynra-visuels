@@ -1,4 +1,4 @@
-# C2 — 15/12/2026 — « Plus tu gagnes, moins tu épargnes ? Je le vois souvent. »
+**C2 — 15/12/2026 — « Plus tu gagnes, moins tu épargnes ? Je le vois souvent. »**
 
 - Fonction : C2 CONFIANCE (parole d'experte).
 - Parcours : Budget Express (sans prix, sans présentation du programme).
@@ -13,7 +13,7 @@
 - Pose de l'avatar : pose 12 « ensemble taupe » de la planche du 14/12 (`visuels/_avatar/planche_15_poses_2026-12-14/detoures/pose_12_ensemble-taupe_detoure.png`), copie de travail `avatar_12_copie-de-travail.png` (5 lignes de pixels parasites du haut effacées, agrandissement 1,95 fois en Lanczos + léger renforcement de netteté ; fichier source non modifié). À droite, debout, 1 000 px de haut (52 % de la slide), posée sur un filet doré horizontal (le bas de la pose d'origine est coupé aux chevilles), jamais sous le texte. Tenue taupe sur fond blanc (contraste conforme). Visage caché par le téléphone.
 - Accroche (slide 1, 10 mots) : « Plus tu gagnes, moins tu épargnes ? Je le vois souvent. »
 
-## Texte slide par slide
+**Texte slide par slide**
 1. (thème et surtitre : PAROLE D'EXPERTE) Plus tu gagnes, moins tu épargnes ? — *Je le vois souvent.*
 2. (+5 ANS DANS LES COMPTES BANCAIRES) Le même scénario revient : — Le salaire *monte…* — L'épargne *ne bouge pas.*
 3. (POURQUOI ?) Chaque hausse se fond dans ton quotidien. — Un peu plus de confort, de sorties, d'abonnements. Rien de fou. — *Juste invisible.*
@@ -21,27 +21,27 @@
 5. (UN PREMIER GESTE) Regarde ce qui s'est fondu. — 01 Compare ton salaire d'il y a 3 ans à celui d'aujourd'hui. — 02 Fais pareil avec ton épargne. — *Si seul le salaire a grimpé, la hausse s'est fondue.*
 6. (CE N'EST PAS TOI) C'est invisible. Et ça se reprend. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
-## Titre TikTok (exact)
+**Titre TikTok (exact)**
 Ton salaire monte, ton épargne non ?
 
-## Légende TikTok (exacte, 33 mots)
+**Légende TikTok (exacte, 33 mots)**
 Plus de 5 ans dans les comptes bancaires : quand le salaire monte, l'épargne suit rarement. Ce n'est pas toi, c'est invisible. La suite est dans mon plan en 14 jours : lien en bio.
 
 - Appel à l'action unique : « La suite est dans mon plan en 14 jours : lien en bio. » (sans prix).
 - Sources : aucune statistique (« je le vois souvent », « rarement » = regard de l'experte, sans chiffre ; « 3 ans » = période de comparaison proposée, pas une donnée).
 - Hashtags : aucun.
 
-## Fiche son TikTok
+**Fiche son TikTok**
 - Titre / artiste : aucun titre tiers nommé (aucune autorisation commerciale vérifiable par l'agent).
 - Plateforme : TikTok, bibliothèque musicale commerciale (filtre « approuvé pour un usage commercial »), titre choisi par Cindy.
 - Ambiance : instrumental calme, posé.
 - Raison : la voix d'experte se lit ; un son discret soutient le ton posé.
 - Statut : non vérifiable par l'agent ; sinon publication sans son.
 
-## Horaire proposé
+**Horaire proposé**
 TikTok : mardi 15/12/2026 à 20 h 05 (publication la plus forte, pic d'activité 20 h - 21 h).
 
-## Brief d'origine et écarts
+**Brief d'origine et écarts**
 Brief 2 du 15/12/2026 (Agent 01, COMPLETS 08 h 50). Titre et légende repris tels quels. Écarts :
 - Slide 3 : « de livraisons » remplacé par « de sorties » (les frais de livraison figurent dans la liste des angles échoués ; on évite toute proximité).
 - Slide 5 : « compare ton salaire d'il y a 3 ans et celui d'aujourd'hui. Puis ton épargne. L'écart, c'est ce qui s'est fondu. » devient deux puces et « Si seul le salaire a grimpé, la hausse s'est fondue. » (la phrase d'origine assimilait l'écart salaire / épargne à la somme « fondue », ce qui est inexact ; le geste reste unique).

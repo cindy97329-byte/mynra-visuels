@@ -1,4 +1,4 @@
-# C1 — 15/12/2026 — « 3 h du matin. Tu recomptes ce qui reste. »
+**C1 — 15/12/2026 — « 3 h du matin. Tu recomptes ce qui reste. »**
 
 - Fonction : C1 ACQUISITION.
 - Parcours : DÉCOUVERT (guide gratuit). Budget Express n'est jamais cité.
@@ -14,7 +14,7 @@
 - Pose de l'avatar : aucune (jour impair, C1 sans avatar).
 - Accroche (slide 1, 9 mots) : « 3 h du matin. Tu recomptes ce qui reste. »
 
-## Texte slide par slide
+**Texte slide par slide**
 1. (thème : LA NUIT · 3 H ; surtitre : LE DÉCOUVERT) 3 h du matin. — *Tu recomptes ce qui reste.*
 2. (DANS TA TÊTE) Le loyer est passé. La paie arrive dans dix jours. — *Et ce chiffre rouge tourne en boucle.*
 3. (CHAQUE MOIS) Tu gagnes ta vie. — Pourtant, chaque mois, le découvert revient. — *Et la fatigue avec.*
@@ -22,25 +22,25 @@
 5. (IMAGINE) Une nuit entière sans calcul dans la tête. — *Et un compte qui tient jusqu'à la paie.*
 6. (POUR TOI) J'ai préparé un guide pour en finir avec le découvert. — [encadré doré] Commente FINANCE pour recevoir ton guide gratuit.
 
-## Titre TikTok (exact)
+**Titre TikTok (exact)**
 3 h du matin, et tu recomptes encore ?
 
-## Légende TikTok (exacte, 31 mots)
+**Légende TikTok (exacte, 31 mots)**
 3 h du matin, et tu recomptes ce qui reste avant la paie. Ce n'est pas un manque de sérieux. Tu n'es pas seule. Commente FINANCE pour recevoir ton guide gratuit.
 
 - Appel à l'action unique : « Commente FINANCE pour recevoir ton guide gratuit. » Cindy envoie le guide en message privé (l'agent ne répond à aucun commentaire).
 - Sources : aucune statistique, aucun chiffre (« dix jours » = élément de la scène, pas une donnée).
 - Hashtags : aucun.
 
-## Fiche son TikTok
+**Fiche son TikTok**
 - Titre / artiste : aucun titre tiers nommé (aucune autorisation commerciale vérifiable par l'agent).
 - Plateforme : TikTok, bibliothèque musicale commerciale (filtre « approuvé pour un usage commercial »), titre choisi par Cindy dans l'application.
 - Ambiance : nocturne, piano lent.
 - Raison : accompagner la scène de nuit sans distraire de la lecture.
 - Statut : non vérifiable par l'agent ; sinon publication sans son (Buffer n'ajoute pas de son à un carrousel).
 
-## Horaire proposé
+**Horaire proposé**
 TikTok : mardi 15/12/2026 à 17 h 35.
 
-## Brief d'origine et écarts
+**Brief d'origine et écarts**
 Brief 1 bis du 15/12/2026 (Agent 01, mise à jour de 08 h 59, décision de Cindy). Textes, titre et légende repris tels quels. Écarts : « Tu recomptes ce qui reste. » en crème italique souligné d'or au lieu de doré italique (le doré n'est pas lisible sur le taupe, même choix que le 14/12) ; surtitres courts ajoutés sur les slides 2, 3, 5 et 6 (repères de lecture du gabarit) ; slide 5 commence par « Une nuit entière… » sous le surtitre « IMAGINE » au lieu de « Imagine une nuit entière… » (même sens).

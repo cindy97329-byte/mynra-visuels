@@ -24,7 +24,7 @@
 **Titre TikTok (exact)**
 Tu penses à ton argent tout le temps ?
 
-**Légende TikTok (exacte, 35 mots)**
+**Légende TikTok (exacte, 34 mots)**
 Recalculer aux courses, hésiter devant chaque envie, refaire ses comptes dans sa tête. Budget Express : 14 jours, une action par jour, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 - Appel à l'action unique : « Épargne enfin chaque mois : mon plan en 14 jours, lien en bio. »
@@ -49,3 +49,6 @@ Brief 3 du 16/12/2026 (Agent 01, COMPLETS 08 h 49 ; C3 inchangé à 09 h 36). Ti
 - Slide 4 : « Entre les deux : » passe en surtitre (ENTRE LES DEUX).
 - Slide 6 : « Budget Express, 45 €. » devient le surtitre BUDGET EXPRESS + « 45 € » en grand, avec la promesse « 14 jours pour reprendre le contrôle de ton argent. » (même mise en page que le C3 relu et validé du 15/12) ; appel à l'action exact dans l'encadré.
 - « c'est épuisant. » en italique crème souligné d'or au lieu de doré italique (le doré sur taupe est trop peu contrasté).
+
+**Relecture indépendante du 16/12/2026 (09 h 45 – 09 h 49)**
+Verdict : VALIDÉ. Remarques non bloquantes : bord légèrement crénelé du bas du pantalon de l'avatar, visible seulement au zoom (non corrigé : invisible à la taille d'un téléphone, et un nouvel adoucissement ferait réapparaître le halo) ; slides 4 et 6 identiques au C3 du 15/12 (voulu : un seul paramètre testé, l'émotion). Aucune modification.

@@ -24,7 +24,7 @@
 **Titre TikTok (exact)**
 Ton épargne repart toujours à zéro ?
 
-**Légende TikTok (exacte, 33 mots)**
+**Légende TikTok (exacte, 32 mots)**
 Ton épargne remonte, puis repart à zéro, et tu te promets de recommencer en septembre. Ce n'est pas un manque de volonté. Tu te reconnais ? Abonne-toi : on en parle ici chaque soir.
 
 - Appel à l'action unique : « Abonne-toi : on en parle ici chaque soir. » (« Tu te reconnais ? » sert d'amorce, pas de demande de commentaire).
@@ -47,3 +47,6 @@ Brief 1 du 16/12/2026 (Agent 01, COMPLETS 08 h 49, mis à jour 09 h 36). Titre r
 - Légende : « tu te promets de faire attention le mois prochain. Ce n'est pas ta volonté. » devient « tu te promets de recommencer en septembre. Ce n'est pas un manque de volonté. » (même motif ; « Ce n'est pas ta volonté » reste propre au C2, et la légende reprend la slide 5).
 - Slide 2 : le texte du brief est réparti en titre (la résolution entre guillemets), texte et italique, comme dans le gabarit.
 - Slide 6 : « Tu te reconnais ? » placé au-dessus de l'encadré ; l'encadré ne contient que l'appel à l'action.
+
+**Relecture indépendante du 16/12/2026 (09 h 45 – 09 h 49)**
+Verdict : VALIDÉ. Remarque non bloquante notée : la pose 02 de la planche du 14/12 ressemble à l'ancienne pose 02 (pull crème, 10/12 et 14/12) ; « jamais utilisée » vaut pour le fichier. Aucune modification.

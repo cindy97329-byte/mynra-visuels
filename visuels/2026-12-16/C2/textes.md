@@ -24,8 +24,8 @@
 **Titre TikTok (exact)**
 « Le mois prochain, je fais attention » ?
 
-**Légende TikTok (exacte, 37 mots)**
-« Le mois prochain, je fais attention. » Plus de 5 ans dans les comptes bancaires : cette phrase ne tient presque jamais. Ce n'est pas ta volonté. La suite est dans mon plan en 14 jours : lien en bio.
+**Légende TikTok (exacte, 39 mots)**
+« Le mois prochain, je fais attention. » Plus de 5 ans dans les comptes bancaires : cette phrase ne tient presque jamais. Ce n'est pas une question de volonté. La suite est dans mon plan en 14 jours : lien en bio.
 
 - Appel à l'action unique : « La suite est dans mon plan en 14 jours : lien en bio. » (sans prix).
 - Sources : aucune statistique (« je l'entends souvent », « presque jamais », « des dizaines de fois par mois » = regard de l'experte, sans donnée chiffrée sourcée).
@@ -42,10 +42,14 @@
 TikTok : mercredi 16/12/2026 à 20 h 05 (publication la plus forte, pic d'activité 20 h - 21 h).
 
 **Brief d'origine et écarts**
-Brief 2 du 16/12/2026 (Agent 01, COMPLETS 08 h 49, mis à jour 09 h 36). Légende reprise telle quelle. Écarts :
+Brief 2 du 16/12/2026 (Agent 01, COMPLETS 08 h 49, mis à jour 09 h 36). Écarts :
+- Légende : « Ce n'est pas ta volonté. » devient « Ce n'est pas une question de volonté. » (correction de la relecture indépendante : « ta volonté » signifiait « ce que tu veux », contresens).
 - Titre TikTok : guillemets français « » au lieu de “ ” (typographie du gabarit).
 - Slide 2 : « Cette phrase, je l'entends chez des femmes qui gagnent bien leur vie. » réparti en titre (« Cette phrase, je l'entends souvent. ») et texte (« Chez des femmes qui gagnent bien leur vie. ») pour la lisibilité ; « Plus de 5 ans dans les comptes bancaires » est le surtitre.
 - Slide 3 : « Ce n'est pas un manque de volonté. » remplacé par « C'est de la fatigue, pas de la faiblesse. » (la phrase du brief figure déjà en slide 5 du C1 du jour ; même idée, sans doublon).
 - Slide 5 : le geste est découpé en titre court (« Ce soir, écris un chiffre. ») et précision ; geste unique inchangé.
 - Slide 6 : titre « Imagine : ne plus lutter contre toi-même. Et voir l'argent rester de côté. » ajouté au-dessus de l'appel à l'action (résultat vendu du brief, rendu visible ; règle de l'émotion, correction de relecture du 15/12 sur le même gabarit).
 - « Pas ta faute. » en italique taupe souligné d'or au lieu de doré italique (lisibilité sur crème, convention du 14/12).
+
+**Relecture indépendante du 16/12/2026 (09 h 45 – 09 h 49)**
+Verdict : CORRECTIONS (1). Appliquée : légende, « Ce n'est pas ta volonté. » → « Ce n'est pas une question de volonté. » (39 mots). Slides, titre et horaire inchangés.

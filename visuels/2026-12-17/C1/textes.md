@@ -25,7 +25,7 @@
 **Titre TikTok (exact)**
 Le 2 janvier, tu oses ouvrir ton appli ?
 
-**Légende TikTok (exacte, 33 mots)**
+**Légende TikTok (exacte, 32 mots)**
 Le 2 janvier, ton pouce au-dessus de l'appli, et tu reposes ton téléphone sans l'ouvrir. Tu as fait plaisir, tu n'as pas été irresponsable. Ça t'est déjà arrivé ? Dis-le-moi en commentaire.
 
 - Appel à l'action unique : « Ça t'est déjà arrivé ? Dis-le-moi en commentaire. » (question qui fait commenter, conforme à la Stratégie de vente du 14/12).

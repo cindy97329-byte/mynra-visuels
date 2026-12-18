@@ -25,7 +25,7 @@
 **Titre TikTok (exact)**
 Encore une année sans épargne ?
 
-**Légende TikTok (exacte, 38 mots)**
+**Légende TikTok (exacte, 35 mots)**
 Encore une année à bien gagner ta vie, et rien de côté. Ce n'est pas l'argent qui manque. Budget Express, 14 jours, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 - Appel à l'action unique : « Épargne enfin chaque mois : mon plan en 14 jours, lien en bio. »

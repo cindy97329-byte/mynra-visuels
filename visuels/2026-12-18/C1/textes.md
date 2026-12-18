@@ -25,7 +25,7 @@
 **Titre TikTok (exact)**
 Ta prime de fin d'année, partie où ?
 
-**Légende TikTok (exacte, 31 mots)**
+**Légende TikTok (exacte, 26 mots)**
 Le virement arrive, tu te dis : cette année, j'en garde une partie. Mi-janvier, elle a disparu. Tu n'as rien gaspillé. La suite est sur mon profil.
 
 - Appel à l'action unique : « La suite est sur mon profil. »

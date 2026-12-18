@@ -25,7 +25,7 @@
 **Titre TikTok (exact)**
 Tu paies des frais sur ton propre salaire ?
 
-**Légende TikTok (exacte, 34 mots)**
+**Légende TikTok (exacte, 35 mots)**
 Payer des frais pour dépenser ton propre salaire. Plus de 5 ans dans les comptes bancaires : ce n'est pas un gros trou, c'est un petit décalage qui revient. Commente FINANCE pour recevoir ton guide gratuit.
 
 - Appel à l'action unique : « Commente FINANCE pour recevoir ton guide gratuit. »

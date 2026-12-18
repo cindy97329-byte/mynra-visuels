@@ -27,7 +27,7 @@
 **Titre TikTok (exact)**
 4 dépenses qui vident ton épargne
 
-**Légende TikTok (exacte, 37 mots)**
+**Légende TikTok (exacte, 36 mots)**
 L'achat consolation, le paiement en 4 fois, « c'est en promo », la dépense pour ne pas dire non. Aucune n'est une faute, mais elles vident ton épargne. Abonne-toi : je t'aide à reprendre le contrôle de ton argent.
 
 - Appel à l'action unique : « Abonne-toi : je t'aide à reprendre le contrôle de ton argent. »

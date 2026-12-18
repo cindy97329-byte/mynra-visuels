@@ -7,8 +7,8 @@
 - Émotion visée : se reconnaître dans un ressenti précis lié à l'argent malgré un bon salaire — coincée (le 25 sous tension), découragée (l'épargne qui repart à zéro), inquiète (la peur d'ouvrir son appli), épuisée (la charge mentale).
 - Résultat vendu : épargner enfin chaque mois ; une épargne qui part toute seule, grâce à un plan court (14 jours, une action par jour, 30 minutes maximum).
 - Format : carrousel photo TikTok, 6 slides, 1080 × 1920 (PNG + JPEG).
-- Sujet : les 4 ressentis de la cible face à son argent. Angle : miroir (un ressenti par slide, nommé avec ses mots), puis déculpabilisation et question.
-- Nouveauté par rapport aux 14 derniers jours : premier carrousel en « miroir » où chaque slide nomme un ressenti et invite à choisir son numéro en commentaire. Point de vigilance : la liste de douleurs du 14/12 (« appli bancaire ») avait retenu 3,9 s ; ici chaque douleur a sa slide et un ressenti nommé, et l'appel est un choix simple (1 à 4).
+- Sujet : les 4 ressentis de la cible face à son argent. Angle : miroir (un ressenti par slide, nommé avec ses mots), puis déculpabilisation et vente (Budget Express, 45 €).
+- Nouveauté par rapport aux 14 derniers jours : premier carrousel en « miroir » où chaque slide nomme un ressenti puis présente le programme et son prix. Point de vigilance : la liste de douleurs du 14/12 (« appli bancaire ») avait retenu 3,9 s ; ici chaque douleur a sa slide et un ressenti nommé, et l'appel à l'action unique est le lien en bio.
 - Hypothèse testée (un seul paramètre : l'angle) : un C3 en miroir (4 ressentis, puis la vente) retient et fait cliquer mieux qu'un C3 avant / après (15/12, 17/12, 18/12).
 - Raison de cliquer : se reconnaître dans au moins un des 4 ressentis, comprendre que ce n'est pas la volonté qui manque, voir un plan court et son prix.
 - Direction visuelle : gabarit MYNRA existant. Couverture typographique SANS avatar, fond CRÈME, titre Playfair noir + « avec ton argent ? » italique taupe souligné de doré. Slides : blanc, beige, taupe, crème, noir (slide de vente : « 45 € » en grand chiffre doré + encadré doré, comme les slides prix du 16 au 18/12). Surtitres numérotés « 01 · LE 25 SOUS TENSION »… en capitales espacées.
@@ -21,7 +21,7 @@
 3. (02 · L'ÉPARGNE YO-YO) Ton épargne remonte… puis repart à zéro. — *Tu te sens découragée.*
 4. (03 · L'APPRÉHENSION) Tu n'oses plus ouvrir ton appli bancaire. — *Tu te sens inquiète.*
 5. (04 · LA CHARGE MENTALE) Tu y penses tout le temps : aux courses, devant chaque envie. — *Tu te sens épuisée.*
-6. (ET SI ÇA CHANGEAIT ?) Ce n'est pas la volonté qui manque. C'est un plan. — Budget Express : 14 jours, une action par jour, 30 minutes maximum, sur tes vrais comptes. Pour que ton épargne parte chaque mois, toute seule. — 45 € (doré) — [encadré doré] Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
+6. (ET SI ÇA CHANGEAIT ?) Ce n'est pas la volonté qui manque. C'est un plan. — Budget Express : 14 jours, une action par jour, 30 minutes maximum, sur tes vrais comptes. Pour que ton épargne parte chaque mois, toute seule, et que tu souffles enfin. — 45 € (doré) — [encadré doré] Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 **Titre TikTok (exact)**
 Comment tu te sens avec ton argent ?
@@ -53,3 +53,9 @@ Verdict : CORRECTIONS. Toutes appliquées :
 - Recommandation appliquée : « Tu t'es reconnue dans une des 4 ? » (mot pour mot le modèle) devient « Laquelle te ressemble le plus ? » ; l'encadré devient « Réponds en commentaire : 1, 2, 3 ou 4. » pour ne pas répéter « laquelle ».
 
 **Version 2 (23 h, demande de Cindy) : slide 6 remplacée par une slide de vente.** Nouvelle relecture indépendante requise avant validation.
+
+**Relecture indépendante du 18/12/2026 (C4 v2, 22 h 58 – 23 h 00) et corrections**
+Verdict : CORRECTIONS. Toutes appliquées :
+- Slide 6 : ajout de l'après ressenti, « … toute seule, et que tu souffles enfin. ».
+- textes.md : lignes « Sujet » et « Nouveauté » mises à jour (vente au lieu de question en commentaire).
+- Recommandation appliquée : slide 1, thème en haut à droite « CE QUE TU RESSENS » (le surtitre « TOI, EN CE MOMENT » n'apparaît plus qu'une fois).

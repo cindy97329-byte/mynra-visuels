@@ -5,7 +5,7 @@
 - Parcours : Budget Express (cité en slide 6 seulement, avec 45 €). Ni « découvert » ni « dans le rouge » (corrigé en relecture) : ne compte pas dans le quota découvert.
 - Passerelle 16/12 : non.
 - Émotion visée : se reconnaître dans un ressenti précis lié à l'argent malgré un bon salaire — coincée (le 25 sous tension), découragée (l'épargne qui repart à zéro), inquiète (la peur d'ouvrir son appli), épuisée (la charge mentale).
-- Résultat vendu : épargner enfin chaque mois ; une épargne qui part toute seule, grâce à un plan court (14 jours, une action par jour, 30 minutes maximum).
+- Résultat vendu : les résultats visés du programme (email de bienvenue : vision claire de ses chiffres clés, dépenses et contrats optimisés, épargne automatisée) et le soulagement : ouvrir son appli sans stress, se faire plaisir sans culpabiliser, respirer enfin.
 - Format : carrousel photo TikTok, 6 slides, 1080 × 1920 (PNG + JPEG).
 - Sujet : les 4 ressentis de la cible face à son argent. Angle : miroir (un ressenti par slide, nommé avec ses mots), puis déculpabilisation et vente (Budget Express, 45 €).
 - Nouveauté par rapport aux 14 derniers jours : premier carrousel en « miroir » où chaque slide nomme un ressenti puis présente le programme et son prix. Point de vigilance : la liste de douleurs du 14/12 (« appli bancaire ») avait retenu 3,9 s ; ici chaque douleur a sa slide et un ressenti nommé, et l'appel à l'action unique est le lien en bio.
@@ -21,13 +21,13 @@
 3. (02 · L'ÉPARGNE YO-YO) Ton épargne remonte… puis repart à zéro. — *Tu te sens découragée.*
 4. (03 · L'APPRÉHENSION) Tu n'oses plus ouvrir ton appli bancaire. — *Tu te sens inquiète.*
 5. (04 · LA CHARGE MENTALE) Tu y penses tout le temps : aux courses, devant chaque envie. — *Tu te sens épuisée.*
-6. (ET SI ÇA CHANGEAIT ?) Ce n'est pas la volonté qui manque. C'est un plan. — Budget Express : 14 jours, une action par jour, 30 minutes maximum, sur tes vrais comptes. Pour que ton épargne parte chaque mois, toute seule, et que tu souffles enfin. — 45 € (doré) — [encadré doré] Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
+6. (14 JOURS · UNE ACTION PAR JOUR · 30 MIN MAX) Et si tu respirais enfin ? — Avec Budget Express : tes chiffres enfin clairs, tes dépenses et contrats optimisés, ton épargne qui part chaque mois, toute seule. — *Tu ouvres ton appli sans stress. Tu te fais plaisir sans culpabiliser.* (doré) — 45 € (doré) — [encadré doré] Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 **Titre TikTok (exact)**
 Comment tu te sens avec ton argent ?
 
 **Légende TikTok (exacte, 39 mots)**
-Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli, la charge mentale. Ce n'est pas ta faute. Budget Express, 14 jours, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
+Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli, la charge mentale. Et si tu respirais enfin ? Budget Express, 14 jours, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 - Appel à l'action unique : « Épargne enfin chaque mois : mon plan en 14 jours, lien en bio. »
 - Sources du programme : page de vente et section « Contenu réel des emails Budget Express » du document de suivi (14 jours, un email par jour, une seule action, 30 minutes maximum, travail sur ses propres comptes ; épargne automatisée citée comme résultat visé dans l'email de bienvenue). Aucun détail de journée, aucun résultat obtenu, témoignage ni chiffre d'économie.
@@ -41,7 +41,7 @@ Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli, 
 - Statut : disponibilité non vérifiable par l'agent ; sinon publication sans son.
 
 **Horaire proposé**
-À décider par Cindy. Attention : c'est une publication de vente ; si elle sort le 19/12, elle remplace le C3 du 19/12 (une seule publication avec prix par jour). Les 3 publications du 18/12 occupent 20 h 25, 21 h 00 et 21 h 35 ; la soirée est passée (22 h 46). Proposition : samedi 19/12, en plus du plan du jour ou à la place du C1 du 19/12 (choix de Cindy).
+Samedi 19/12/2026 à 13 h 00 (demande de Cindy). Attention : c'est une publication de vente ; si elle sort le 19/12, elle remplace le C3 du 19/12 (une seule publication avec prix par jour). Les 3 publications du 18/12 occupent 20 h 25, 21 h 00 et 21 h 35 ; la soirée est passée (22 h 46). Proposition : samedi 19/12, en plus du plan du jour ou à la place du C1 du 19/12 (choix de Cindy).
 
 **Brief d'origine et écarts**
 Pas de brief de l'Agent 01 : demande directe de Cindy. Écarts au modèle montré : pas de fausse urgence (« dernière fois que j'ouvre… » non repris), offre résumée en une phrase sans détail de journée, gabarit MYNRA au lieu des pastilles et icônes du modèle (aucune nouvelle direction visuelle).
@@ -59,3 +59,5 @@ Verdict : CORRECTIONS. Toutes appliquées :
 - Slide 6 : ajout de l'après ressenti, « … toute seule, et que tu souffles enfin. ».
 - textes.md : lignes « Sujet » et « Nouveauté » mises à jour (vente au lieu de question en commentaire).
 - Recommandation appliquée : slide 1, thème en haut à droite « CE QUE TU RESSENS » (le surtitre « TOI, EN CE MOMENT » n'apparaît plus qu'une fois).
+
+**Version 3 (18/12, 23 h 05, demande de Cindy : « Reprends les résultats du programme et le soulagement émotionnel de la cliente ») :** slide 6 réécrite avec 3 résultats visés repris de l'email de bienvenue (chiffres clés clairs, dépenses et contrats optimisés, épargne automatisée) et le soulagement en italique doré ; légende : « Ce n'est pas ta faute. » devient « Et si tu respirais enfin ? ». Horaire demandé par Cindy : samedi 19/12/2026 à 13 h 00 (en dehors du créneau habituel 17 h - 22 h, choix de Cindy) ; publication de vente : remplace le C3 du 19/12. Nouvelle relecture indépendante requise.

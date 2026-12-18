@@ -26,8 +26,8 @@
 **Titre TikTok (exact)**
 Comment tu te sens avec ton argent ?
 
-**Légende TikTok (exacte, 38 mots)**
-Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli, la charge mentale. Ce n'est pas la volonté qui manque. Budget Express, 14 jours, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
+**Légende TikTok (exacte, 39 mots)**
+Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli, la charge mentale. Ce n'est pas ta faute. Budget Express, 14 jours, 45 €. Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
 
 - Appel à l'action unique : « Épargne enfin chaque mois : mon plan en 14 jours, lien en bio. »
 - Sources du programme : page de vente et section « Contenu réel des emails Budget Express » du document de suivi (14 jours, un email par jour, une seule action, 30 minutes maximum, travail sur ses propres comptes ; épargne automatisée citée comme résultat visé dans l'email de bienvenue). Aucun détail de journée, aucun résultat obtenu, témoignage ni chiffre d'économie.

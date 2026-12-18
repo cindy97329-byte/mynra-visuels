@@ -17,7 +17,7 @@
 **Texte slide par slide**
 1. (FIN D'ANNÉE) Ta prime de décembre ? — *Déjà partie.*
 2. (LE VIREMENT) Le virement arrive. — Pour une fois, tu te dis : — *« Cette année, j'en garde une partie. »*
-3. (PUIS) Les cadeaux. Le réveillon. — Le petit retard du mois dernier. — *Une facture que tu avais oubliée.*
+3. (PUIS) Les cadeaux. Le réveillon. — Le retard du mois dernier à rattraper. — *Une facture que tu avais oubliée.*
 4. (MI-JANVIER) Tu ouvres ton compte. — Tu cherches où elle est passée. — *Tu ne la retrouves pas.*
 5. (guillemet doré) Tu n'as rien gaspillé. — Elle est arrivée au milieu de tout le reste. — *Et elle s'y est fondue.*
 6. (ET SI…) Imagine une prime qui reste. — [encadré doré] La suite est sur mon profil.
@@ -48,3 +48,8 @@ Brief 1 du 18/12/2026 (Agent 01, BRIEFS COMPLETS à 08 h 49). Accroche, titre, l
 - Slide 3 : « Puis » passe en surtitre (« PUIS ») ; le texte devient « Les cadeaux. Le réveillon. » pour la lisibilité.
 - Slide 4 : « Mi-janvier » passe en surtitre ; titre « Tu ouvres ton compte. ».
 - Slide 5 : « Elle est simplement arrivée là où tout se mélange. » devient « Elle est arrivée au milieu de tout le reste. Et elle s'y est fondue. » (phrase moins elliptique, même sens, sans méthode).
+
+**Relecture indépendante du 18/12/2026 (09 h 47 – 09 h 49) et corrections (09 h 50)**
+Verdict : CORRECTIONS.
+- Appliquée : slide 3, « Le petit retard du mois dernier. » devient « Le retard du mois dernier à rattraper. » (moins elliptique).
+- NON appliquée, soumise à Cindy : slide 6 et légende, « La suite est sur mon profil. » (proposition du relecteur : « Tu te reconnais ? Abonne-toi. »). Motif : c'est le paramètre testé du brief (l'appel vers le profil, jamais publié) ; la charte (« Révision du 14/12/2026 au soir ») autorise pour C1 un appel « profil ou abonnement », et « Abonne-toi » a déjà été publié le 16/12 sans résultat. La « Stratégie de vente » cite « abonnement ou question qui fait commenter » : les deux règles divergent, Cindy tranche. Variante prête si Cindy la préfère : slide 6 « Imagine une prime qui reste. Tu te reconnais ? Abonne-toi. » et légende « … Tu n'as rien gaspillé. Tu te reconnais ? Abonne-toi. ».

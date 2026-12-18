@@ -26,7 +26,7 @@
 **Titre TikTok (exact)**
 Comment tu te sens avec ton argent ?
 
-**Légende TikTok (exacte, 32 mots)**
+**Légende TikTok (exacte, 33 mots)**
 Bon salaire, et pourtant l'argent te pèse. Le 25 sous tension, l'épargne qui repart à zéro, la peur d'ouvrir ton appli ou la charge mentale ? Réponds en commentaire : 1, 2, 3 ou 4.
 
 - Appel à l'action unique : « Réponds en commentaire : 1, 2, 3 ou 4. »

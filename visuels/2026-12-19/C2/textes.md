@@ -20,7 +20,7 @@
 2. (PEUR N° 1) « Je vais devoir tout regarder. » — *Regarder n'est pas se juger.* — Ton relevé ne dit pas qui tu es. Il dit seulement où part ton argent.
 3. (PEUR N° 2) « Je n'ai pas le temps. » — *Pas besoin d'y passer tes soirées.* — Ce qui épuise, c'est d'y penser tous les jours sans plan.
 4. (PEUR N° 3) « Je vais devoir me priver. » — *Tes envies ne sont pas le problème.* — Le problème, c'est que ton épargne passe en dernier, quand il ne reste plus rien.
-5. (PEUR N° 4) « C'est autorisé, donc ça va. » — *Le découvert n'est pas un coussin.* — Plus de 5 ans dans les comptes bancaires : quand il sert chaque mois, ta paie rembourse le mois d'avant.
+5. (PEUR N° 4) « C'est autorisé, donc ça va. » — *Le découvert n'est pas un coussin.* — Plus de 5 ans dans les comptes bancaires : quand le découvert sert chaque mois, ta paie rembourse le mois d'avant.
 6. (ET APRÈS) Ce n'est pas la volonté qui te manque. C'est un plan. — Sortir du rouge, c'est une étape. Ne plus y revenir et épargner enfin chaque mois, c'est la suite. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
 **Titre TikTok (exact)**
@@ -48,3 +48,6 @@ Brief 2 bis du 19/12/2026 (Agent 01, mise à jour de 09 h 00 sur demande de Cind
 - Slide 5 : ajout de « Plus de 5 ans dans les comptes bancaires : » devant le texte, pour porter le regard de l'experte exigé en C2.
 - Surtitres : « LE ROUGE » sur la couverture (au lieu de « PAROLE D'EXPERTE », déjà en en-tête) et « PEUR N° 1 » à « PEUR N° 4 ».
 - Fonds des slides 2 à 5 : crème et blanc alternés, comme demandé.
+
+**Relecture indépendante du 19/12 (09 h 54) et corrections**
+Verdict VALIDÉ. Remarque appliquée : slide 5, « quand il sert chaque mois » → « quand le découvert sert chaque mois ».

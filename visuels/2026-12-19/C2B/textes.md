@@ -18,7 +18,7 @@
 1. (FIN D'ANNÉE) 3 questions à te poser — *avant le 31 décembre.*
 2. (QUESTION 1) Où est vraiment passé mon argent cette année ? — *Si la réponse te serre le ventre, tu n'es pas la seule.*
 3. (QUESTION 2) Qu'est-ce qui m'a empêchée d'épargner ? — *Le temps ? Les imprévus ? La peur de regarder ?*
-4. (QUESTION 3) Si je ne changeais qu'une chose en janvier, ce serait laquelle ? — *Une seule. Pas tout.*
+4. (QUESTION 3) En janvier, qu'est-ce que j'ai envie de ressentir en ouvrant mon appli ? — *Pas un chiffre : un soulagement.*
 5. (PAROLE D'EXPERTE) Pas de réponse à l'une des trois ? C'est normal. — Plus de 5 ans dans les comptes bancaires : je le vois sur de très bons salaires. Ce n'est pas un manque de volonté. — *Imagine janvier : tu sais où va ton argent, et ton épargne part enfin chaque mois.* — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
 **Titre TikTok (exact)**
@@ -44,5 +44,8 @@ TikTok : samedi 19/12/2026 à 21 h 35 (90 minutes après le Brief 2 bis ; plage 
 Brief 4 du 19/12/2026 (Agent 01, mise à jour de 09 h 00). Questions, titre, légende et appel à l'action repris. Écarts :
 - Couverture SANS avatar au lieu de la pose 14 : (1) la pose 14 est classée « à éviter » dans le README de la planche (pouf visible) ; (2) avec l'avatar, ce carrousel suivrait le Brief 2 bis (avec avatar) : la décision du 09/12 interdit que deux carrousels qui se suivent aient tous les deux l'avatar ; (3) une tenue noire sur fond taupe manque de contraste.
 - Questions présentées dans la mise en page habituelle (surtitre « QUESTION 1 », question en titre Playfair, italique) et non dans une « carte crème arrondie » : les cartes ne sont validées par Cindy que pour le Brief 7 ; aucune nouvelle mise en page ici.
-- Slide 2 : ajout de l'italique « Si la réponse te serre le ventre, tu n'es pas la seule. » (émotion) ; slide 4 : ajout de « Une seule. Pas tout. ».
+- Slide 2 : ajout de l'italique « Si la réponse te serre le ventre, tu n'es pas la seule. » (émotion) ; slide 4 : voir la correction de la relecture ci-dessous.
 - Slide 5 : « Tu n'as pas la réponse… » → « Pas de réponse à l'une des trois ? C'est normal. » ; ajout du regard d'experte (« Plus de 5 ans dans les comptes bancaires… ») et du résultat ressenti (« Imagine janvier… »), exigés par la règle de l'émotion et la fonction C2.
+
+**Relecture indépendante du 19/12 (09 h 54) et corrections**
+Verdict CORRECTIONS (1), appliquée : slide 4, « Si je ne changeais qu'une chose en janvier, ce serait laquelle ? » + « Une seule. Pas tout. » → « En janvier, qu'est-ce que j'ai envie de ressentir en ouvrant mon appli ? » + « Pas un chiffre : un soulagement. » (l'ancienne question reprenait presque mot pour mot l'action du Jour 2 du programme, interdite hors programme).

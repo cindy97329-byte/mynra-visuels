@@ -18,7 +18,7 @@
 **Texte slide par slide**
 1. (ÉPARGNE) Tu veux épargner, OK. — *Mais est-ce que tu as un plan ?* [avatar à droite]
 2. (L'ENVIE) L'envie, tu l'as. — Tu en parles depuis janvier. — [carte] Notes · Objectifs 2026 · il y a 11 mois — ☐ Épargner chaque mois — ☐ Ouvrir un livret — *Mais si je te demande ce qui part en épargne le jour de ta paie… tu réponds quoi ?*
-3. (UN MOIS ORDINAIRE) Sans plan, ton mois ressemble à ça — [cartes] Le 1er · 08:00 « Ce mois-ci, je mets de côté. » / Le 12 · 18:30 Les courses, l'assurance, un cadeau. / Le 22 · 21:30 Tu ouvres ton appli en retenant ton souffle. / Le 28 · 19:10 « Bon… le mois prochain alors. » — *Un an plus tard, ton livret n'a pas bougé.*
+3. (UN MOIS ORDINAIRE) Sans plan, ton mois ressemble à ça : — [cartes] Le 1er · 08:00 « Ce mois-ci, je mets de côté. » / Le 12 · 18:30 Les courses, l'assurance, un cadeau. / Le 22 · 21:30 Tu ouvres ton appli en retenant ton souffle. / Le 28 · 19:10 « Bon… le mois prochain alors. » — *Un an plus tard, ton livret n'a pas bougé.*
 4. (CE QUI MANQUE) Ce n'est pas la volonté qui manque. — C'est un plan qui tient dans ta vraie semaine.
 5. (L'OBJECTION) « Je n'ai pas le temps. » — Budget Express : 14 jours, un email par jour, une seule action, 30 minutes maximum, sur tes vrais comptes.
 6. (14 JOURS · UNE ACTION PAR JOUR · 30 MIN MAX) Le plus dur, c'est de passer de l'envie au plan. — *Ton épargne qui part chaque mois. Ton appli ouverte sans stress.* — 45 € — [encadré doré] Épargne enfin chaque mois : mon plan en 14 jours, lien en bio.
@@ -49,3 +49,6 @@ Brief 7 du 19/12/2026 (Agent 01, mise à jour de 09 h 00, pour le dimanche 20/12
 - Carte « Notes » (slide 2) : cases VIDES au lieu de « deux cases cochées » : cochées, elles diraient que les objectifs sont atteints, ce qui contredit le message (rien n'a bougé depuis janvier).
 - Fond de la slide 3 : beige (cartes blanches lisibles), slide 2 crème.
 - Surtitre de la slide 3 : « UN MOIS ORDINAIRE » (le titre commence déjà par « Sans plan »).
+
+**Relecture indépendante du 19/12 (09 h 54) et corrections**
+Verdict VALIDÉ. Remarque appliquée : « : » ajouté à la fin du titre de la slide 3.

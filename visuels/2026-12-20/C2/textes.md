@@ -19,7 +19,7 @@
 2. (01 · LE FLOU) Je gagne bien, mais je ne sais pas où part mon argent. — *Ce n'est pas de la négligence. Mais ça pèse, sans bruit.*
 3. (02 · LE VIDE DE FIN DE MOIS) Je sais où il part, mais rien ne reste à la fin du mois. — *Tu fais attention. Mais ton épargne attend ce qui reste.*
 4. (03 · LA PIOCHE) J'arrive à mettre de côté… puis je pioche dedans. — *Ce n'est pas un échec : ton épargne n'a jamais eu de place à elle.*
-5. (PAROLE D'EXPERTE) Quelle que soit ta situation, ce n'est pas un manque de volonté. — Plus de 5 ans dans les comptes bancaires : je vois ces trois situations sur de très bons salaires. Il te manque un plan qui tient dans ta vraie vie. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
+5. (PAROLE D'EXPERTE) Quelle que soit ta situation, ce n'est pas un manque de volonté. — Plus de 5 ans dans les comptes bancaires : je vois ces trois situations sur de très bons salaires. Il te manque un plan qui tient dans ta vraie vie. — *Imagine : ton épargne qui reste enfin, chaque mois.* — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
 **Titre TikTok (exact)**
 C'est laquelle, ta situation ?
@@ -45,3 +45,6 @@ Brief 6 du 19/12/2026 (Agent 01, mise à jour de 09 h 00, pour le dimanche 20/12
 - Slides 2 à 4 : ajout d'une ligne italique par situation (« Ce n'est pas de la négligence… », « Tu fais attention… », « Ce n'est pas un échec… ») : le brief ne donnait que la situation, sans regard d'experte ni émotion ; la fonction C2 demande le pourquoi. Aucune méthode.
 - Slide 5 : ajout de « Plus de 5 ans dans les comptes bancaires : je vois ces trois situations sur de très bons salaires. » (regard de l'experte).
 - Couverture : surtitre « 3 SITUATIONS » (le titre commence déjà par « En ce moment »).
+
+**Relecture indépendante du 19/12 (09 h 54) et corrections**
+Verdict CORRECTIONS (1), appliquée : ajout en slide 5, avant l'encadré, du résultat ressenti « Imagine : ton épargne qui reste enfin, chaque mois. » (règle de l'émotion).

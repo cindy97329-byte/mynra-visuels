@@ -11,7 +11,7 @@
 - Hypothèse testée (un seul paramètre : l'appel à l'action) : une question fermée (« laquelle ? ») fait commenter, là où la question ouverte « Ça t'est déjà arrivé ? » (17/12) a fait 0 commentaire.
 - Raison de commenter : choisir « sa » croyance, se sentir libérée d'un poids et le dire.
 - Direction visuelle : gabarit MYNRA existant, en-tête « IDÉES REÇUES ». Couverture AVEC avatar (jour pair, C1). Couleur dominante NOIR, accroche en crème, italique doré. Slides : noir, crème, blanc, beige, noir ; idée reçue en Playfair noir, réponse en italique taupe soulignée de doré.
-- Pose de l'avatar : ancienne pose 02 « pull crème » (`visuels/_avatar/detoures/avatar_02_creme-pull_detoure.png`, dernière utilisation le 14/12), copie de travail `avatar_02_copie-de-travail.png` (agrandissement × 1,31), à droite, collée au bord droit de la slide (bord droit coupé net dans la vignette d'origine, comme le prévoit le README), 1 000 px de haut (52 %), posée sur le filet doré, jamais sous le texte. Tenue crème sur fond noir : contraste correct. Visage caché par le téléphone.
+- Pose de l'avatar : ancienne pose 07 « pull crème assise » (`visuels/_avatar/detoures/avatar_07_pull-creme-assise_detoure.png`, non utilisée depuis le 12/12), copie de travail `avatar_07_copie-de-travail.png` (agrandissement × 1,59), à droite, collée au bord droit de la slide (bord coupé net dans la vignette d'origine), 1 000 px de haut (52 %), bas coupé à plat posé sur le filet doré (README), jamais sous le texte. Tenue crème sur fond noir : contraste correct. Visage caché par le téléphone.
 - Accroche (slide 1, 6 mots) : « On t'a fait croire qu'il fallait… »
 
 **Texte slide par slide**
@@ -42,4 +42,7 @@ TikTok : dimanche 20/12/2026 à 17 h 35 (ouverture de la plage active 17 h - 22 
 
 **Brief d'origine et écarts**
 Brief 5 du 19/12/2026 (Agent 01, mise à jour de 09 h 00, pour le dimanche 20/12). Textes, titre, légende et appel à l'action repris tels quels. Écart :
-- Pose : ancienne pose 02 « pull crème » au lieu de la pose 09 « haut crème assise », classée « à éviter » dans le README de la planche (pantalon partiellement transparent). Même effet recherché : tenue crème sur fond noir.
+- Pose : ancienne pose 07 « pull crème assise » au lieu de la pose 09 « haut crème assise », classée « à éviter » dans le README de la planche (pantalon partiellement transparent). Même effet recherché : tenue crème, assise, sur fond noir.
+
+**Relecture indépendante du 19/12 (09 h 54) et corrections**
+Verdict CORRECTIONS (1), appliquée : la première version utilisait l'ancienne pose 02 (déjà servie le 14/12, couverture proche du C1 du 16/12) ; remplacée par l'ancienne pose 07, comme proposé. Textes inchangés.

@@ -1,0 +1,9 @@
+**BONUS — 19/12/2026 — couverture « 5 secrets financiers (que personne ne t'explique et qui changent TOUT) » (demande de Cindy, 19/12 vers 18 h)**
+
+- Livrable demandé : la page de couverture seule (slide 1). Les slides suivantes ne sont pas encore écrites : la pagination « 01 / 07 » suppose 5 secrets + 1 slide d'appel à l'action ; à ajuster quand le contenu sera décidé.
+- Fonction, parcours, appel à l'action, titre et légende TikTok : à définir avec Cindy (non demandés). Passerelle 16/12 : non (aucun mot sur le découvert).
+- Accroche (slide 1) : « 5 secrets financiers » + « (que personne ne t'explique et qui changent TOUT) », texte de Cindy. Correction d'accord : « qui change » → « qui changent » (le sujet est « 5 secrets »). Longueur : 11 mots, au-delà de la règle des 10 mots ; le titre principal (« 5 secrets financiers ») reste lisible en une seconde.
+- Point de vigilance stratégie (14/12) : un carrousel de 5 secrets serait une liste de plus de 3 conseils et risque de donner le « comment ». Proposition : 5 prises de conscience (le pourquoi et le quoi), sans méthode ni pas-à-pas.
+- Direction visuelle : gabarit MYNRA existant (en-tête « MYNRA » / « SECRETS FINANCIERS », surtitre « TON ARGENT », titre Playfair noir, filet doré, italique taupe, « TOUT » en Playfair gras doré, pagination). Fond CRÈME.
+- Pose de l'avatar : ancienne pose 08 « haut noir, pantalon taupe » (`visuels/_avatar/detoures/avatar_08_haut-noir-pantalon-taupe_detoure.png`, dernière utilisation le 12/12), copie de travail `avatar_08_copie-de-travail.png` (× 1,34), à droite, 1 000 px de haut (52 %), posée sur le filet doré, jamais sous le texte ; tenue noire sur fond crème ; visage caché par le téléphone. La pose 13 de la planche, essayée d'abord, a été écartée (halo gris visible à côté de la jambe).
+- Aucun hashtag, aucune statistique, aucun prénom.

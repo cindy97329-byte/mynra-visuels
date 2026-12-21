@@ -16,16 +16,16 @@
 
 **Texte slide par slide**
 1. (ON NE TE L’A JAMAIS DIT) 10 choses qu’on aurait dû t’apprendre — *sur le découvert.* [avatar à droite]
-2. (CE QUE PERSONNE NE DIT) 01 C’est une dette déguisée. — 02 Un bon salaire ne suffit pas à l’éviter. — 03 Le plus dur n’est pas le montant. C’est de commencer.
-3. (CE QUE TU VIS) 04 Gérer son argent, ce n’est pas se priver. — 05 Ta banque ne réglera pas le problème à ta place. — 06 Le stress de l’argent te suit jusque dans ton lit.
+2. (CE QUE PERSONNE NE DIT) 01 C’est une dette déguisée. — 02 Un bon salaire ne suffit pas à l’éviter. — 03 Épargner 10 €, c’est dur quand on n’a jamais commencé.
+3. (CE QU’ON NE T’EXPLIQUE PAS) 04 Gérer son argent, ce n’est pas se priver. — 05 Ta banque ne réglera pas le problème à ta place. — 06 Le stress de l’argent te suit jusque dans ton lit.
 4. (CE QUI CHANGE TOUT) 07 Attendre d’avoir « plus » ne règle rien. — 08 Il te faut un plan, pas une appli de plus. — 09 Les petits pas valent mieux qu’une grande décision par an.
 5. (ET SURTOUT) 10 Tu peux être à zéro et recommencer. Vraiment. — Tu te dis que c’est ta faute. — *Mais personne ne t’a jamais montré comment faire.*
-6. (LA MÉTHODE, ÉTAPE PAR ÉTAPE) Budget Boost — Un budget sans prise de tête. Des dépenses anticipées. Une vision claire de ton mois. — 19 € — [encadré doré] Je veux sortir du découvert : lien en bio.
+6. (TON GUIDE PDF, ÉTAPE PAR ÉTAPE) Budget Boost — Un budget sans prise de tête. Des dépenses anticipées. Une vision claire de ton mois. — 19 € — [encadré doré] Je veux sortir du découvert : lien en bio.
 
 **Titre TikTok (exact)**
 10 choses à savoir sur le découvert
 
-**Légende TikTok (exacte, 39 mots)**
+**Légende TikTok (exacte, 38 mots)**
 Le découvert, ce n’est pas ta faute : personne ne t’a jamais montré comment faire. Budget Boost, ton guide étape par étape pour y voir clair et en sortir, 19 €. Je veux sortir du découvert : lien en bio.
 
 - Appel à l’action unique : « Je veux sortir du découvert : lien en bio. »
@@ -41,3 +41,7 @@ TikTok : mardi 22/12/2026 à 21 h 35, à la place du C3 « Paiement accepté » 
 - 13 slides → 6 (environ 2 photos vues en moyenne par carrousel, relevé de l’Agent 01).
 - « j’aurais aimé savoir » → « on aurait dû t’apprendre » (marque sans visage : aucune histoire personnelle ; reprend « ce qu’on aurait dû t’enseigner »).
 - 02 : « mais d’habitudes » retiré (culpabilisant) ; 06 : « ruine ta santé mentale » remplacé (affirmation de santé sans source) ; tutoiement et langage adoucis ; emojis retirés.
+- 03 : « plus dur que 100 € » simplifié en « c’est dur quand on n’a jamais commencé ».
+
+**Relecture indépendante du 21/12 (15 h 16)**
+Verdict CORRECTIONS (2), appliquées : texte du 03, guillemets du 07 en blanc. Remarques facultatives appliquées : surtitres des slides 3 et 6, contour de la tête de l’avatar, nombre de mots. Non appliquée : surtitre de la slide 3 en noir (gabarit inchangé).

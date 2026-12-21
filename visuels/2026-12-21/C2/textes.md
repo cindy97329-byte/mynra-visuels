@@ -20,7 +20,7 @@
 3. (POURQUOI ?) Janvier ne rend pas ce que décembre a pris. — *Il arrive avec ses propres dépenses.*
 4. (CE QUE ÇA COÛTE) Alors tu attends février. Puis mars. — *Et ton épargne repart de zéro, encore une fois.*
 5. (PAS TA FAUTE) Ce n'est pas un manque de parole. — Rien n'était prévu pour décembre. — (UN PREMIER GESTE) Ce soir, note juste ce que tu as pioché. — *Sans te juger.*
-6. (ET APRÈS) Imagine un mois de décembre qui ne vide plus ton épargne. — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
+6. (ET APRÈS) Imagine un mois de décembre qui ne vide plus ton épargne. — *Et une épargne qui avance enfin chaque mois.* — [encadré doré] La suite est dans mon plan en 14 jours : lien en bio.
 
 **Titre TikTok (exact)**
 Tu as pioché dans ton épargne pour Noël ?
@@ -46,3 +46,6 @@ Brief 2 du 21/12/2026 (Agent 01, COMPLETS 08 h 54). Textes, titre et légende re
 - Surtitre de la couverture : « TON ÉPARGNE » au lieu de « PAROLE D'EXPERTE » (déjà en en-tête) : on comprend tout de suite de quel argent il s'agit. Accroche inchangée.
 - Slide 2 : « Plus de 5 ans dans les comptes bancaires » passe en surtitre (mise en page du 16/12).
 - Pose 12 : le brief la dit non utilisée du 15 au 20/12 ; elle a servi le 15/12. Conservée car c'est la moins récente des poses propres de la planche.
+
+**Relecture indépendante du 21/12 (09 h 41 - 09 h 43)**
+Verdict VALIDÉ. Remarque facultative appliquée : slide 6, ajout de « Et une épargne qui avance enfin chaque mois. » (résultat vendu du brief, rendu visible).

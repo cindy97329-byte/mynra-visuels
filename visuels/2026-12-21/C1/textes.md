@@ -18,7 +18,7 @@
 1. (AVANT NOËL) Ce pull, tu l'as reposé. — *Encore.*
 2. (TON PANIER) Dans ton panier, il y avait un cadeau pour tout le monde. — *Sauf pour toi.*
 3. (LE PULL) « Ce n'est pas raisonnable. » — Pourtant, tu gagnes bien ta vie. — *Quand tu ne sais pas où tu en es, même un pull te fait culpabiliser.*
-4. (ET APRÈS) Imagine te faire plaisir, et rentrer le cœur léger. — [encadré doré] Abonne-toi : je t'aide à reprendre le contrôle de ton argent.
+4. (ET APRÈS) Imagine : te faire plaisir, et rentrer le cœur léger. — [encadré doré] Abonne-toi : je t'aide à reprendre le contrôle de ton argent.
 
 **Titre TikTok (exact)**
 Tu gâtes tout le monde, sauf toi ?
@@ -40,4 +40,7 @@ Le cadeau des enfants, le parfum de ta mère : aucune hésitation. Ton pull à t
 TikTok : lundi 21/12/2026 à 17 h 35 (ouverture de la plage active 17 h - 22 h).
 
 **Brief d'origine et écarts**
-Brief 1 du 21/12/2026, version 4 slides décidée par l'Agent 01 après les captures de Cindy (textes de remplacement repris mot pour mot ; titre et légende du brief). Aucun écart de texte ; surtitres des slides 2 à 4 et en-tête ajoutés selon le gabarit.
+Brief 1 du 21/12/2026, version 4 slides décidée par l'Agent 01 après les captures de Cindy (textes de remplacement repris mot pour mot ; titre et légende du brief). Un écart de texte (relecture) : « Imagine : te faire plaisir ». Surtitres des slides 2 à 4 et en-tête ajoutés selon le gabarit.
+
+**Relecture indépendante du 21/12 (09 h 41 - 09 h 43)**
+Verdict VALIDÉ. Remarque facultative appliquée : slide 4, « Imagine te faire plaisir » → « Imagine : te faire plaisir ».

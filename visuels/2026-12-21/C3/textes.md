@@ -47,3 +47,6 @@ TikTok : mardi 22/12/2026 à 21 h 35 (décision de l'Agent 01 du 21/12 : le C3 d
 Brief 3 du 21/12/2026, version 5 slides décidée par l'Agent 01 après les captures de Cindy. Textes, titre et légende repris. Écarts :
 - Slide 5 : ajout de « 14 jours pour t'aider à ne plus retomber dans le rouge. Et passer à la caisse l'esprit tranquille. » entre le prix et l'encadré (résultat ressenti du brief, rendu visible avant l'appel à l'action).
 - Slide 4 : « Budget Express » en titre, objection isolée sous un surtitre (mise en page du 17/12).
+
+**Relecture indépendante du 21/12 (09 h 41 - 09 h 43)**
+Verdict VALIDÉ. Aucune modification. Point laissé à Cindy : slide 2, « Ne plus jamais y revenir, c'est mon plan en 14 jours » est son message type du 16/12 ; lu seul, « jamais » peut ressembler à une promesse absolue. Variante possible : « Ne plus y retomber, c'est là que mon plan en 14 jours t'aide. »

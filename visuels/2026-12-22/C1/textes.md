@@ -1,38 +1,39 @@
-**C1 — mardi 22/12/2026 — « Tu souris à table. Et tu penses à janvier. »**
+**C1 v2 — mardi 22/12/2026 — « 3 erreurs financières qui te coûtent cher. » (demande de Cindy, après l’envoi de la version relue)**
 
 - Fonction : C1 ACQUISITION (gagner des abonnés). Offre : aucune (aucun produit, aucun prix).
 - Passerelle 16/12 : non.
-- Émotion visée : la peur de janvier en plein moment de joie (« je souris, mais je pense à ce qui va tomber »), alors qu’elle gagne bien sa vie.
-- Résultat vendu : être vraiment là pendant les fêtes, sans calculer dans sa tête, parce qu’on sait où on en est.
-- Format : carrousel photo TikTok, 4 slides, 1080 × 1920 (PNG + JPEG).
-- Sujet : le soir du réveillon. Angle : une seule scène vécue (la table, les rires, une question sur janvier), puis une déculpabilisation. Aucune méthode, aucun montant.
-- Nouveauté par rapport aux 14 derniers jours : première scène à la table du réveillon. Le plus proche : « Le 2 janvier, tu n’oses pas ouvrir ton appli » (17/12, après les fêtes) et « 3 h du matin, tu recomptes » (15/12, la nuit).
-- Hypothèse testée (un seul paramètre : l’appel à l’action) : une raison précise de s’abonner (« chaque soir, une situation que tu vis avec ton argent, sans jugement ») apporte au moins 1 abonné. Mesure : abonnés gagnés par publication (TikTok Studio).
-- Raison d’aller sur le profil et de s’abonner : se reconnaître dans ce moment et savoir qu’une autre situation vécue sera racontée chaque soir, sans jugement.
-- Direction visuelle : gabarit MYNRA existant, en-tête « MYNRA » / « LE RÉVEILLON ». Couverture AVEC avatar (jour pair, C1). Couleur dominante TAUPE (accroche en crème, seconde phrase en italique du gabarit). Slides : taupe, blanc, noir, crème.
-- Pose de l’avatar : pose 02 « pull crème, pantalon beige » de la planche du 14/12 (`visuels/_avatar/planche_15_poses_2026-12-14/detoures/pose_02_pull-creme-pantalon-beige_detoure.png`), copie de travail `avatar_pose02_copie-de-travail.png`, agrandie 1,95 fois (Lanczos + renforcement léger), à droite, environ 52 % de la hauteur, posée sur le filet doré, jamais sous le texte. Tenue claire sur fond taupe (contraste).
-- Accroche (slide 1, 9 mots) : « Tu souris à table. Et tu penses à janvier. »
+- Émotion visée : la frustration de faire des efforts et de rester dans le rouge, et le soulagement de comprendre que ce sont des erreurs que personne ne nous a apprises (pas un manque de sérieux).
+- Résultat vendu : voir enfin ce qui coûte, et arrêter de culpabiliser.
+- Format : carrousel photo TikTok, 5 slides, 1080 × 1920 (PNG + JPEG).
+- Sujet (demande de Cindy) : 3 erreurs financières qui coûtent cher. Angle : 3 erreurs réelles, chacune dite comme un vécu, avec une prise de conscience ; aucune méthode, aucun pas-à-pas, aucun montant. Les 3 erreurs : se serrer la ceinture d’un coup pour sortir du rouge ; laisser passer les frais de sa banque sans les regarder ; ne regarder son compte que quand ça va mal.
+- Nouveauté par rapport aux 14 derniers jours : premier carrousel « 3 erreurs ». Les plus proches : C5 du 18/12 « 4 mauvaises dépenses qui vident ton épargne » (achat consolation, paiement en 4 fois, promo, dire oui) et C5 du 21/12 « 10 choses qu’on aurait dû t’apprendre sur le découvert » : aucune des 3 erreurs n’y figure. Les frais bancaires ont été évoqués le 14/12 (C2), dans un autre angle.
+- Hypothèse testée (un seul paramètre, inchangé : l’appel à l’action) : la raison précise de s’abonner (« chaque soir, une situation que tu vis avec ton argent, sans jugement ») apporte au moins 1 abonné. Mesure : abonnés gagnés par publication (TikTok Studio).
+- Raison d’aller sur le profil et de s’abonner : se reconnaître dans au moins une erreur et vouloir la suite, sans jugement.
+- Direction visuelle : gabarit MYNRA existant, en-tête « MYNRA » / « TON ARGENT ». Couverture AVEC avatar (jour pair, C1). Couleur dominante TAUPE (accroche en crème, « qui te coûtent cher. » en italique du gabarit). Slides : taupe, blanc, noir, crème, noir. Surtitres « ERREUR 01 » à « ERREUR 03 ».
+- Pose de l’avatar : pose 02 « pull crème, pantalon beige » de la planche du 14/12 (`visuels/_avatar/planche_15_poses_2026-12-14/detoures/pose_02_pull-creme-pantalon-beige_detoure.png`), copie de travail `avatar_pose02_copie-de-travail.png`, agrandie 1,95 fois, à droite, environ 52 % de la hauteur, sur le filet doré, jamais sous le texte.
+- Accroche (slide 1, 6 mots) : « 3 erreurs financières qui te coûtent cher. »
 
 **Texte slide par slide**
-1. (LE SOIR DU RÉVEILLON) Tu souris à table. — *Et tu penses à janvier.*
-2. (À TABLE) Les rires, le plat qui passe, le papier cadeau qu’on déchire. — Et dans ta tête, une seule question : — *« Il me restera combien, le 10 ? »*
-3. (CE N’EST PAS TOI) Tu gagnes bien ta vie. — Ce n’est pas un manque de sérieux. — *C’est de ne pas savoir où tu en es qui t’empêche d’être vraiment là.*
-4. (ET SI) Imagine un réveillon où tu es juste là. — [encadré doré] Abonne-toi : chaque soir, une situation que tu vis avec ton argent, sans jugement.
+1. (SANS QUE TU LE VOIES) 3 erreurs financières — *qui te coûtent cher.*
+2. (ERREUR 01) Te serrer la ceinture d’un coup pour sortir du rouge. — Tu tiens deux semaines. Puis tout repart, et tu culpabilises. — *Ce n’est pas toi qui as craqué. C’est le régime qui était trop strict.*
+3. (ERREUR 02) Laisser passer les frais de ta banque sans les regarder. — Agios, commissions : quelques euros par-ci, par-là. Mois après mois, ça finit par peser. — *Ce sont tes euros. Ils comptent.*
+4. (ERREUR 03) Ne regarder ton compte que quand ça va mal. — Tu découvres le problème quand il est déjà là : le solde dans le rouge, les frais déjà tombés. — *Ne pas regarder ne protège pas. Ça fait juste plus peur.*
+5. (ET TOI) Tu en fais une ? Ou les trois ? — Ce n’est pas un manque de sérieux. Personne ne nous l’a appris. — [encadré doré] Abonne-toi : chaque soir, une situation que tu vis avec ton argent, sans jugement.
 
 **Titre TikTok (exact)**
-Tu souris, mais tu penses à janvier ?
+3 erreurs qui te coûtent cher
 
-**Légende TikTok (exacte, 39 mots)**
-Les rires, les cadeaux, le plat qui passe. Et toi, tu penses à ce qui va tomber en janvier. Ce n’est pas un manque de sérieux. Abonne-toi : chaque soir, une situation que tu vis avec ton argent, sans jugement.
+**Légende TikTok (exacte, 35 mots)**
+Te serrer la ceinture d’un coup, laisser passer les frais de ta banque, ne regarder ton compte que quand ça va mal. Abonne-toi : chaque soir, une situation que tu vis avec ton argent, sans jugement.
 
 - Appel à l’action unique : abonnement.
-- Sources : aucune statistique. Aucun hashtag.
+- Sources : aucune statistique, aucun montant. Aucun hashtag.
 
 **Fiche son TikTok**
-- Titre / artiste : aucun titre nommé ; à choisir par Cindy dans la bibliothèque commerciale TikTok (piano doux, ambiance de fête feutrée) ; sinon sans son.
+- Titre / artiste : aucun titre nommé ; bibliothèque commerciale TikTok (piano doux, posé), choisi par Cindy ; sinon sans son.
 
 **Horaire proposé**
 Mardi 22/12/2026, 17 h 35 (publication à la main par Cindy).
 
 **Brief d’origine et écarts**
-Brief 1 de l’Agent 01 du 22/12. Écarts : (1) parcours « Budget Express (produit non cité) » remplacé par « Offre : aucune » (décision de Cindy du 21/12 : C1 = douleur du découvert ou de fin de mois, sans produit) ; (2) pose 09 demandée remplacée par la pose 02 : la 09 est classée « à éviter » (pantalon partiellement transparent) et ne fait pas partie des poses propres ; (3) slide 2 : « les enfants qui déchirent le papier cadeau » → « le papier cadeau qu’on déchire » (toutes les lectrices n’ont pas d’enfants) ; (4) légende 39 mots au lieu de 35 (comptage) ; texte de la légende inchangé.
+Remplace le C1 « Tu souris à table. Et tu penses à janvier. » (brief 1 de l’Agent 01 du 22/12), à la demande de Cindy : « Change le carrousel 1 : 3 erreurs financières qui te coûte cher. Et tu donnes 3 vraies erreurs CTA abonne toi ». Écarts : « coûte » écrit « coûtent » (accord) ; 5 slides au lieu de 4 (couverture, 3 erreurs, appel) ; appel à l’action et pose de l’avatar conservés de la version précédente. Version précédente : commit 57c870e.

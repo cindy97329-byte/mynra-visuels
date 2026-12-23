@@ -15,13 +15,13 @@
 
 **Texte slide par slide**
 1. (3 ERREURS · ÉPISODE 2) 3 erreurs qui font repartir ton épargne *à zéro.* — Et un vrai conseil pour chacune.
-2. (ERREUR 01) Laisser ton épargne juste à côté de ton compte courant. — Elle est là, à deux clics. Un mois serré, et elle repart. — *Mets-la sur un livret à part, et masque-le de ton écran d’accueil si ton appli le permet.*
+2. (ERREUR 01) Laisser ton épargne juste à côté de ton compte courant. — Elle est là, à deux clics. Un mois serré, et elle repart. — *Mets-la sur un livret séparé de ton compte courant, et masque-le de ton écran d’accueil si ton appli le permet.*
 3. (ERREUR 02) Garder une seule épargne pour tout. — Cadeaux, vacances, voiture, imprévus : tout sort du même livret. Chaque dépense prévue le vide, et tu as l’impression de repartir à zéro. — *Sépare ton coussin pour les imprévus de l’argent de tes projets : deux livrets, ou deux enveloppes si ta banque le propose.*
 4. (ERREUR 03) Tout arrêter après un mois difficile. — Le virement saute une fois, puis la suivante. Trois mois plus tard, plus rien. — *Baisse le montant, mais n’arrête pas. Même petit, il garde l’habitude.*
 5. (ET DEMAIN) Ce n’est pas un manque de sérieux. — Personne ne nous l’a appris. Demain, 3 autres erreurs. — [encadré doré] Abonne-toi : je t’aide à reprendre le contrôle de ton argent et à mieux vivre.
 
 **Titre TikTok (exact)**
-3 erreurs qui vident ton épargne
+Ton épargne repart à zéro ?
 
 **Légende TikTok (exacte, 36 mots)**
 Ton épargne repart à zéro malgré un bon salaire ? 3 erreurs que personne ne nous apprend, et un vrai conseil pour chacune. Abonne-toi : je t’aide à reprendre le contrôle de ton argent et à mieux vivre.
@@ -42,4 +42,8 @@ Brief 1 du 23/12/2026 (Agent 01, BRIEFS COMPLETS à 08 h 58). Écarts :
 3. Erreur 03 : « Baisse le montant, n’arrête pas » → « Baisse le montant, mais n’arrête pas » ; ajout de « Trois mois plus tard, plus rien. »
 4. Slide 1 : ajout de « Et un vrai conseil pour chacune. » (rend la promesse TOFU explicite) ; légende raccourcie pour rester sous 40 mots.
 5. Couleurs des slides intérieures choisies dans la palette (blanc, noir, beige, noir).
+6. Titre TikTok « 3 erreurs qui vident ton épargne » → « Ton épargne repart à zéro ? » (trop proche du C5 du 18/12, remarque de la relecture).
+7. Slide 2 : « livret à part » → « livret séparé de ton compte courant » (suggestion de la relecture).
 Fonction, étage, hypothèse testée et appel à l’action inchangés.
+
+**Relecture indépendante (23/12, 09 h 49)** : VALIDÉ. Suggestions appliquées : slide 2 précisée, titre TikTok changé. Points laissés à Cindy : encadré « … et à mieux vivre » utilisé dès le 23/12 ; « Demain, 3 autres erreurs » engage le C1 du 24/12.

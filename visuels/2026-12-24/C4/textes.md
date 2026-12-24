@@ -18,7 +18,7 @@
 **Titre TikTok (exact)**
 Joyeux Noël, à toi
 
-**Légende TikTok (exacte, 27 mots)**
+**Légende TikTok (exacte, 24 mots)**
 Joyeux Noël. Et une pensée pour toutes les personnes seules ce soir, par choix ou non : tu comptes aussi. Prends soin de toi. MYNRA
 
 - Appel à l'action : aucun (vœu seulement).
@@ -32,3 +32,5 @@ Jeudi 24/12/2026, 16 h 05 (une heure avant le C2 de 17 h 05, avant le réveillon
 
 **Brief d'origine et écarts**
 Pas de brief de l'Agent 01 : demande directe de Cindy dans la conversation du 24/12. Écart à la règle des 4 à 6 slides et à l'appel à l'action de fonction, à sa demande.
+
+**Relecture indépendante (24/12, 10 h 17 à 10 h 18)** : CORRECTIONS mineures, appliquées : surtitre et date de la slide 1 en taupe #8B7D6F (au lieu de #6F6357, hors palette) ; nombre de mots de la légende corrigé (24). Textes des slides, titre et légende inchangés.

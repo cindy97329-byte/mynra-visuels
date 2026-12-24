@@ -42,3 +42,5 @@ Brief 1 du 24/12/2026 (Agent 01, BRIEFS COMPLETS à 08 h 48). Écarts :
 3. Slides 2 à 4 : une ligne de vécu ajoutée sous chaque erreur ; slide 4 : « Attendre la paie pour ouvrir ton appli » → « pour regarder ton compte », avec des exemples de prélèvements (abonnements, assurances, crédits).
 4. Slide 5 : surtitre « ET LA SUITE ».
 Fonction, étage, hypothèse testée, titre, légende et appel à l’action inchangés.
+
+**Relecture indépendante (24/12, 09 h 45 à 09 h 48)** : VALIDÉ, aucune correction. Point laissé à Cindy : « Prochain épisode : 3 autres erreurs » engage un épisode 4.

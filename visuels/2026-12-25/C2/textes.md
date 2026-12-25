@@ -1,4 +1,4 @@
-# 2026-12-25 — C2 TikTok
+**2026-12-25 — C2 TikTok**
 
 - Fonction et étage : C2 · CONFIANCE · **MOFU** (regard de l’experte sur le découvert, sans prix)
 - Offre : Budget Boost (non cité, sans prix) — bouton « Je veux sortir du découvert »

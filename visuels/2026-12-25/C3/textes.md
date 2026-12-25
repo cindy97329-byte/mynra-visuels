@@ -1,4 +1,4 @@
-# 2026-12-25 — C3 TikTok
+**2026-12-25 — C3 TikTok**
 
 - Fonction et étage : C3 · CONVERSION · **BOFU** (seule publication de vente du jour)
 - Offre : Budget Boost, 19 €, guide PDF pour sortir du découvert (bouton « Je veux sortir du découvert »)

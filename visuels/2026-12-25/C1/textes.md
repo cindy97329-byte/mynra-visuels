@@ -1,4 +1,4 @@
-# 2026-12-25 — C1 TikTok
+**2026-12-25 — C1 TikTok**
 
 - Fonction et étage : C1 · ACQUISITION · **TOFU** (vrais conseils financiers, sans produit ni prix)
 - Offre : aucune (produit non cité)

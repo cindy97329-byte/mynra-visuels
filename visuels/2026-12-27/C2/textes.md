@@ -17,7 +17,7 @@
 **Texte slide par slide**
 1. (TON DÉCOUVERT) Après les fêtes : c’est *laquelle* ta situation ? — A. « Je suis dans le rouge avant le 20. » B. « J’ai payé les fêtes avec le découvert. » C. « J’en sors à la paie… et j’y retombe. »
 2. (CE QUE JE VOIS) Dans les 3 cas, ce n’est presque jamais le salaire. — Plus de 5 ans dans les comptes bancaires. — Ce que je vois : le découvert est devenu une ligne du budget. Sans qu’on l’ait jamais décidé.
-3. (CE QUE ÇA COÛTE) Ta paie sert d’abord à combler le trou. — Des agios chaque mois, et un compte qui repart dans le rouge avant la fin du mois. — *Premier geste : ce soir, regarde seulement ton solde la veille de ta dernière paie. Ce chiffre en dit plus que tous tes relevés.*
+3. (CE QUE ÇA COÛTE) Le découvert décide à ta place. — Tant que ton compte est sous zéro, les agios courent. Et chaque imprévu de janvier repasse par le rouge. — *Premier geste : ce soir, regarde seulement ton solde la veille de ta dernière paie. Ce chiffre en dit plus que tous tes relevés.*
 4. (ET APRÈS) Sortir du rouge petit à petit, à ton rythme. — Comprendre d’où vient ton découvert. Et passer à la caisse l’esprit tranquille. — [encadré doré] Je veux sortir du découvert : lien en bio.
 
 **Titre TikTok (exact)**
@@ -31,3 +31,5 @@ Dans le rouge avant le 20, les fêtes payées avec le découvert, ou un rouge qu
 - Fiche son : un instrumental calme à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 17 h 35.
 - Brief d’origine et écarts : Brief 2 du 27/12/2026 (Agent 01), « Parcours Budget Express (épargne) », appel « La suite est dans mon plan en 14 jours : lien en bio ». Écart principal : le MOFU est ramené sur le DÉCOUVERT avec l’appel « Je veux sortir du découvert : lien en bio », parce que la décision de Cindy du 21/12 (« on axe sur Budget Boost ») fixe la fonction du C2 : « le regard de l’experte sur le découvert, sans prix ; appel à l’action Je veux sortir du découvert : lien en bio », et que la priorité de la tâche est de vendre Budget Boost. Fonction (MOFU), paramètre testé (3 situations au choix), structure (pourquoi, ce que ça coûte, un premier geste), premier geste du brief, pose 05, couleur beige et horaire inchangés. Situations, titre, légende et slide 4 réécrits en conséquence ; « Ton livret après les fêtes » → « Après les fêtes, ton compte ressemble à quoi ? ».
+
+**Relecture indépendante (27/12, 09 h 49 à 09 h 58)** : CORRECTIONS, appliquée : slide 3 « Ta paie sert d’abord à combler le trou. » / « Des agios chaque mois, et un compte qui repart dans le rouge avant la fin du mois. » → « Le découvert décide à ta place. » / « Tant que ton compte est sous zéro, les agios courent. Et chaque imprévu de janvier repasse par le rouge. » (exactitude : agios pas mensuels dans toutes les banques ; trop proche du C2 du 24/12).

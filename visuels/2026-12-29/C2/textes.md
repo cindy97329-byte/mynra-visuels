@@ -31,3 +31,5 @@ Ton découvert autorisé, tu le comptes dans ton salaire ?
 - Fiche son : un instrumental calme à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 17 h 35.
 - Brief d’origine et écarts : Brief 2 du 29/12/2026 (Agent 01, 08 h 50). Écarts : (1) surtitre de la couverture « TON DÉCOUVERT » → « CE QUE TU TE DIS » (« TON DÉCOUVERT » est déjà l’en-tête de droite, éviter le doublon) ; (2) titres courts ajoutés aux slides 2 à 4 selon le gabarit (« Ce n’est pas de l’insouciance. », « Des agios, chaque jour passé dans le rouge. », « Un salaire qui est vraiment le tien. »), textes du brief répartis dessous sans changement de sens ; (3) italique de la couverture dans la couleur du titre, souligné doré, comme les couvertures des 27 et 28/12 (design inchangé), au lieu de « italique doré ». Fonction, paramètre testé, couleur, pose et appel à l’action inchangés.
+
+**Relecture indépendante (29/12, 09 h 46 à 09 h 49)** : VALIDÉ. Slides inchangées.

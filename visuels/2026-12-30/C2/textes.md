@@ -17,7 +17,7 @@
 **Texte slide par slide**
 1. (UNE CROYANCE) « Je sortirai du découvert *quand je gagnerai plus.* »
 2. (LE REGARD DE L’EXPERTE) La paie monte. Le découvert reste. — Plus de 5 ans dans les comptes bancaires : je l’ai souvent vu. Le salaire augmente, et les dépenses suivent. — *Ce n’est pas le salaire qui manque. C’est un plan.*
-3. (CE QUE ÇA COÛTE) Des années dans le rouge. — En attendant l’augmentation, les agios continuent de tomber, et chaque imprévu repasse par le découvert. — *Premier geste : ouvre ton relevé d’il y a un an. Ton salaire a bougé. Ton découvert, lui ?*
+3. (CE QUE ÇA COÛTE) Des années dans le rouge. — En attendant l’augmentation, les agios continuent de tomber, et chaque imprévu repasse par le découvert. — *Premier geste : ouvre ton relevé d’il y a un an. Ton salaire a peut-être bougé. Ton découvert, lui ?*
 4. (À TON RYTHME) Sortir du rouge avec le salaire d’aujourd’hui. — Sans attendre l’augmentation. Et ouvrir ton appli sans boule au ventre. — [encadré doré] Je veux sortir du découvert : lien en bio.
 
 **Titre TikTok (exact)**
@@ -31,3 +31,5 @@ Tu sortiras du découvert quand tu gagneras plus ?
 - Fiche son : un instrumental calme à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 19 h 05.
 - Brief d’origine et écarts : Brief 2 du 30/12/2026 (Agent 01, 08 h 52), MOFU épargne → Budget Express (« J’épargnerai quand je gagnerai plus », appel « La suite est dans mon plan en 14 jours »). ÉCART MAJEUR : la consigne de l’Agent 02 (décision de Cindy du 21/12) fixe « C2 (MOFU) = le regard de l’experte sur le découvert, sans prix ; appel à l’action « Je veux sortir du découvert : lien en bio » » et la priorité absolue « vendre Budget Boost ». Le C2 est donc transposé au découvert (Budget Boost, non cité) ; format citation-croyance, couverture blanche sans avatar, 4 slides, structure pourquoi / coût / premier geste et phrase « Ce qui manque, c’est un plan » conservés. Le paramètre du brief (« parcours épargne au lieu de découvert ») ne peut pas être testé dans ce cadre : le paramètre retenu est la croyance de départ. Premier geste « compare ton salaire d’il y a trois ans » remplacé par « ouvre ton relevé d’il y a un an » (découvert, et relevé disponible dans l’appli). Horaire 17 h 35 → 19 h 05 (espacement avec le C1). Le brief Budget Express reste disponible tel quel si Cindy le préfère.
+
+**Relecture indépendante (30/12, 09 h 46 à 09 h 49)** : CORRECTIONS (1, appliquée) : slide 3 « Ton salaire a bougé » → « Ton salaire a peut-être bougé ».

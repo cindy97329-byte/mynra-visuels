@@ -16,7 +16,7 @@
 
 **Texte slide par slide**
 1. (TA RÉSOLUTION) « Cette année, fini le découvert. » *Comme l’an dernier ?*
-2. (CE QUE TU VIS) Le 1er janvier, tu y crois. — En février, c’est « le mois prochain ». Et en décembre, le découvert est toujours là. — *Tu gagnes bien ta vie. Ce n’est pas la volonté qui manque. C’est un plan.*
+2. (CE QUE TU VIS) Le 1er janvier, tu y crois. — En février, c’est « le mois prochain ». Et en décembre, le découvert est toujours là. — *Tu gagnes bien ta vie. Tu ne manques pas de volonté : personne ne t’a donné de marche à suivre.*
 3. (TES DOUTES) Encore une résolution qui va lâcher ? — Budget Boost, ce n’est pas une résolution de plus. C’est mon guide PDF, à suivre à ton rythme, fiche après fiche : comprendre d’où vient ton découvert, établir ton budget, puis rembourser ton découvert petit à petit.
 4. (APRÈS) Une résolution qui devient un plan. — Tu ouvres ton appli sans boule au ventre. — *Et tu te fais plaisir sans culpabiliser.*
 5. (BUDGET BOOST) Budget Boost. — Cette année, un plan pour sortir du rouge, à ton rythme. — 19 € — [encadré doré] Je veux sortir du découvert : lien en bio.
@@ -33,3 +33,5 @@ Ta résolution « fini le découvert », chaque année ?
 - Fiche son : un son à montée douce à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 20 h 35 (pic 20 h-21 h selon TikTok Studio).
 - Brief d’origine et écarts : Brief 3 du 30/12/2026 (Agent 01, 08 h 52), vente Budget Express (45 €) « « Cette année, j’épargne. » La même que l’an dernier ? ». ÉCART MAJEUR (4e jour consécutif, arbitrage de Cindy toujours attendu) : la vente porte sur BUDGET BOOST (19 €), parce que la consigne de l’Agent 02 (décision de Cindy du 21/12) fixe « C3 (BOFU) = seule publication de vente : Budget Boost, 19 € ». Paramètre testé (émotion de départ : la résolution répétée chaque année) conservé et transposé au découvert ; accroche « « Cette année, fini le découvert. » Comme l’an dernier ? » (même mécanique, 9 mots). Objection « Déjà essayé, et ça n’a jamais tenu ? » (déjà utilisée le 23/12 en vente Budget Boost) remplacée par « Encore une résolution qui va lâcher ? » ; programme résumé fidèle au Module I ; « Mettre de côté chaque mois » retiré (épargne régulière = autre offre) ; « Ton premier mois d’épargne, c’est janvier » et « Ta première action arrive le lendemain de ton achat » retirés (propres à Budget Express). Couleur beige, pose 04, horaire et contenu de marque inchangés. Le brief Budget Express reste disponible tel quel si Cindy le préfère.
+
+**Relecture indépendante (30/12, 09 h 46 à 09 h 49)** : CORRECTIONS (1, appliquée) : slide 2 « Ce n’est pas la volonté qui manque. C’est un plan. » → « Tu ne manques pas de volonté : personne ne t’a donné de marche à suivre. » (formule répétée avec le C2 du jour et les ventes des 23, 24 et 29/12). Arbitrage de Cindy demandé sur l’offre.

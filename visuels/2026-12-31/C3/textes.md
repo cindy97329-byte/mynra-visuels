@@ -15,11 +15,11 @@
 - Accroche (slide 1, 7 mots) : « Ton épargne repart toujours boucher ton découvert ? »
 
 **Texte slide par slide**
-1. (TON DÉCOUVERT) Ton épargne repart toujours *boucher ton découvert ?*
-2. (CE QUE TU VIS) Tu mets de côté. Puis le rouge revient. — Un mois chargé, et ce que tu avais mis de côté repart combler le découvert. Puis tu recommences. — *Tu gagnes bien ta vie. Il ne te manque ni l’argent ni le sérieux.*
+1. (TON ÉPARGNE) Ton épargne repart toujours *boucher ton découvert ?*
+2. (CE QUE TU VIS) Tu mets de côté. Puis le rouge revient. — Un mois chargé, et ce que tu avais mis de côté repart combler le découvert. Puis tu recommences. — *Tu gagnes bien ta vie. Ce n’est pas un manque de sérieux : il te manque un plan.*
 3. (TES DOUTES) Pas le temps ? — Budget Boost, c’est mon guide PDF, à lire à ton rythme : comprendre d’où vient ton découvert, le rembourser petit à petit et commencer une épargne de sécurité, avec des fiches à remplir. — *Tu avances une fiche après l’autre.*
 4. (APRÈS) Et si l’argent mis de côté restait de côté ? — Ton découvert qui recule, petit à petit. Ouvrir ton appli sans boule au ventre. Souffler, enfin.
-5. (BUDGET BOOST) Budget Boost. — Ton premier mois avec un plan pour sortir du rouge, c’est janvier. — 19 € — [encadré doré] Je veux sortir du découvert : lien en bio.
+5. (BUDGET BOOST) Budget Boost. — Un plan pour sortir du rouge, puis protéger ce que tu mets de côté. — 19 € — [encadré doré] Je veux sortir du découvert : lien en bio.
 
 **Titre TikTok (exact)**
 Ton épargne repart toujours dans ton découvert ?
@@ -32,3 +32,5 @@ Ton épargne repart toujours boucher le rouge ? Budget Boost, mon guide PDF à 1
 - Fiche son : une musique à montée douce à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 18 h 35.
 - Brief d’origine et écarts : Brief 3 du 31/12/2026 (Agent 01, 08 h 58), vente BUDGET EXPRESS (45 €) sur « Ton épargne remonte, puis retombe à zéro ? ». ÉCART MAJEUR, signalé en tête de la production et à Cindy : la vente porte sur BUDGET BOOST (19 €), parce que la consigne de l’Agent 02 (décision de Cindy du 21/12 telle qu’elle y figure) fixe « C3 (BOFU) = seule publication de vente : Budget Boost, 19 € » et la priorité absolue « vendre Budget Boost » ; aucun arbitrage de Cindy trouvé ce matin dans le suivi (5e jour de la question). Conséquences : (1) paramètre gardé (l’émotion de départ « épargne qui retombe à zéro »), transposé au découvert : l’argent mis de côté repart combler le rouge ; accroche « Ton épargne repart toujours boucher ton découvert ? » ; (2) slide 2 : « Tu gagnes bien ta vie. Il ne te manque ni l’argent ni le sérieux. » conservé ; (3) objection « Pas le temps ? » conservée, « Pas douée avec les chiffres ? » retirée (utilisée le 27/12) ; programme en une phrase remplacé par l’offre Budget Boost fidèle au Module I ; (4) slide 4 : « Mettre de côté chaque mois, en premier » (promesse d’épargne régulière = autre offre) remplacé par « Et si l’argent mis de côté restait de côté ? » et des ressentis liés au découvert ; (5) slide 5 : « Ton premier mois d’épargne, c’est janvier » et « Ta première action arrive le lendemain de ton achat » (propres à Budget Express) remplacés par « Ton premier mois avec un plan pour sortir du rouge, c’est janvier » ; (6) titre et légende réécrits. Couleur beige, absence d’avatar, horaire 18 h 35 et contenu de marque inchangés. Le texte complet de la vente Budget Express du brief reste disponible si Cindy la préfère.
+
+**Relecture indépendante (31/12, 09 h 47 à 09 h 50)** : CORRECTIONS (3, appliquées) : slide 5 « Ton premier mois avec un plan pour sortir du rouge, c’est janvier. » → « Un plan pour sortir du rouge, puis protéger ce que tu mets de côté. » (3e reprise en 8 jours de « janvier avec un plan ») ; slide 2, italique → « Tu gagnes bien ta vie. Ce n’est pas un manque de sérieux : il te manque un plan. » (phrase précédente inexacte pour une personne à découvert, et déjà utilisée) ; slide 1, surtitre « TON DÉCOUVERT » → « TON ÉPARGNE » (ne répète plus l’en-tête). L’angle janvier n’est plus présent dans ce C3.

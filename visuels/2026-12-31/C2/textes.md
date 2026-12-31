@@ -31,3 +31,5 @@ Tu repars vraiment à zéro le 1er janvier ?
 - Fiche son : un instrumental calme à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 17 h 05.
 - Brief d’origine et écarts : Brief 2 du 31/12/2026 (Agent 01, 08 h 58), suivi pour l’essentiel. Écarts : (1) slide 2, « Un plan, si. » (après « La nouvelle année ne remet pas le compteur à zéro ») → « Ce n’est pas le calendrier qui fait sortir du rouge. C’est un plan. » (un plan ne remet pas non plus le compteur à zéro : phrase rendue exacte) ; (2) slide 3 : « Demain, ouvre ton appli… » → « Premier geste : ouvre ton appli une fois… » (reste exact si la publication est vue après le 1er) ; (3) italique de couverture en noir souligné doré au lieu du texte doré (lisibilité sur blanc, gabarit du 30/12) ; (4) horaire 16 h 05 → 17 h 05 (créneau 17 h-22 h de TikTok Studio ; Cindy peut garder 16 h 05).
+
+**Relecture indépendante (31/12, 09 h 47 à 09 h 50)** : VALIDÉ. Note : horaire 16 h 05 (brief) ou 17 h 05 (Agent 02), au choix de Cindy.

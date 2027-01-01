@@ -14,7 +14,7 @@
 - Raison de cliquer : se voir dans l’après, comprendre que ce n’est pas un manque de volonté, voir qu’un guide à suivre à son rythme existe, pour 19 €.
 - Direction visuelle : gabarit MYNRA vente existant, en-tête « MYNRA » / « TON DÉCOUVERT » (« BUDGET BOOST » en slide 5). Couverture typographique SANS avatar (jour impair, C3), couleur dominante TAUPE, accroche en crème, « sans crainte ? » en italique souligné doré (italique crème pour la lisibilité sur taupe). Slides : taupe, crème, blanc, beige, noir ; prix en Playfair doré et encadré doré en slide 5.
 - Pose de l’avatar : aucune (jour impair, C3 sans avatar).
-- Accroche (slide 1, 8 mots) : « Et si tu ouvrais ton appli bancaire sans crainte ? »
+- Accroche (slide 1, 9 mots) : « Et si tu ouvrais ton appli bancaire sans crainte ? »
 
 **Texte slide par slide**
 1. (TON APPLI BANCAIRE) Et si tu ouvrais ton appli bancaire *sans crainte ?*
@@ -34,3 +34,5 @@ Et si tu ouvrais ton appli bancaire sans crainte ? Budget Boost, mon guide PDF �
 - Fiche son : musique à montée douce à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 20 h 35 (pic d’audience 20 h-21 h, TikTok Studio 10-12/12).
 - Brief d’origine et écarts : Brief 3 du 01/01/2027 (Agent 01, 08 h 55), vente BUDGET EXPRESS (45 €) « Et si, fin janvier, tu ouvrais ton appli sereine ? ». ÉCART MAJEUR (encadré en tête) : vente transposée à Budget Boost (19 €). Paramètre testé gardé (accroche par l’après). Conséquences : (1) accroche « Et si tu ouvrais ton appli bancaire sans crainte ? » : « fin janvier » retiré (éviterait toute lecture d’un délai de résultat pour sortir du découvert), « sereine » remplacé par « sans crainte » ; surtitre « TON APPLI BANCAIRE » ; (2) slide 2 : « Bon salaire, et pourtant rien de côté » (épargne = autre offre) remplacé par « le rouge revient avant la paie » ; italique réécrit ; (3) slide 3 : objection gardée, programme Budget Express remplacé par l’offre Budget Boost fidèle au Module I ; (4) slide 4 : « Mettre de côté chaque mois » remplacé par des ressentis liés au découvert ; (5) slide 5 : « Ton premier mois d’épargne, c’est janvier » et « Ta première action arrive le lendemain de ton achat » (propres à Budget Express) retirés ; (6) titre et légende réécrits. Couleur taupe, absence d’avatar, horaire 20 h 35 et contenu de marque inchangés.
+
+**Relecture indépendante (01/01, 09 h 51 à 09 h 54)** : VALIDÉ. Détail corrigé dans ce fichier : l’accroche compte 9 mots (et non 8). Le relecteur confirme que la version Budget Boost respecte la décision de Cindy du 21/12.

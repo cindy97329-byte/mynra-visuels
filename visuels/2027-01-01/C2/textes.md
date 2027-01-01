@@ -31,3 +31,5 @@ Le sourire au repas du Nouvel An, et le rouge que personne ne voit. Plus de 5 an
 - Fiche son : instrumental calme à choisir par Cindy dans la bibliothèque commerciale TikTok ; sinon sans son.
 - Horaire proposé : 17 h 35.
 - Brief d’origine et écarts : Brief 2 du 01/01/2027 (Agent 01, 08 h 55). Écarts : (1) slide 2 découpée en titre court « Le rouge, on le porte souvent seule. » et texte « derrière un « ça va », il y a souvent un découvert dont personne ne sait rien » (lisibilité, gabarit titre + texte) ; (2) slide 3 : titre « Seule, on décide dans l’urgence. » puis texte, même sens ; premier geste raccourci (« dis-le à une seule personne de confiance ») ; (3) slide 4 : titre « Ne plus porter ça seule. » puis texte. Pose, couleur, horaire et légende inchangés.
+
+**Relecture indépendante (01/01, 09 h 51 à 09 h 54)** : CORRECTIONS (1, appliquée) : slide 4 (et slide 2) : « ça va » protégé par des espaces insécables pour ne plus être coupé entre deux lignes. Pose 10 : aucune transparence ni halo constaté par le relecteur.
